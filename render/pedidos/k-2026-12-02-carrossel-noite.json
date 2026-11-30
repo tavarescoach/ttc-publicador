@@ -1,0 +1,127 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-02-carrossel-noite",
+ "data": "2026-12-02",
+ "quando": "2026-12-02T20:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "fundo",
+ "pauta": "Guia: pausas de força de 3 minutos para o dia sentado (Dempsey 2016), sem viver na academia",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "feminina",
+  "desejo": "resultado sem viver na academia",
+  "vilao": "o hábito de passar horas sem levantar da cadeira",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Dempsey e colegas (Diabetes Care, 2016): 24 adultos com diabetes tipo 2 passaram o dia sentados de três jeitos; pausas de 3 minutos a cada 30, com caminhada leve ou exercícios simples de força, baixaram a glicose depois das refeições",
+  "personagem_nome": "Dempsey",
+  "persona": "feminina",
+  "desejo": "resultado sem viver na academia",
+  "vilao": "o hábito de passar horas sem levantar da cadeira",
+  "problema_externo": "oito horas sentada e o treino da noite adiado",
+  "problema_interno": "cansada à tarde sem ter feito nada",
+  "causa": "pausas de 3 minutos a cada 30, caminhando ou com meio agachamento, ponta dos pés e elevação de joelho, baixaram a glicose depois das refeições (Dempsey 2016)",
+  "erro": "começar com tudo na segunda e sumir em 3 semanas",
+  "em_jogo": "o dia inteiro parado mesmo treinando à noite",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia a rotina, monta pausas e treino de força no calendário e acompanha",
+  "plano": [
+   "Avaliar a rotina e as horas sentada",
+   "Montar pausas e treino de força no calendário",
+   "Acompanhar e ajustar"
+  ],
+  "sucesso": "de quem guarda tudo para o fim de semana para quem tem leveza no meio do dia",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar e colocar o lembrete de 30 minutos agora",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Resultado sem ficar presa ao fitness",
+   "dor": "Medo de ficar grande com musculação",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Viajo bastante, vou perder aulas"
+  }
+ },
+ "legenda": "Eu prefiro três minutos de agachamento ao lado da mesa a uma promessa de uma hora que nunca sai do papel.\n\nNum estudo publicado na Diabetes Care, 24 adultos com diabetes tipo 2 passaram o dia sentados de três jeitos. Pausas de 3 minutos a cada meia hora, caminhando ou com meio agachamento, ponta dos pés e elevação de joelho, baixaram a glicose depois das refeições em relação ao dia sem levantar.\n\nVocê sente o cansaço chegar à tarde e atrapalhar o trabalho e a família, quer resultado sem ficar presa ao fitness, tem medo de ficar grande com musculação e costuma começar com tudo na segunda para sumir em três semanas.\n\nCom minhas alunas eu avalio a rotina, monto as pausas e o treino de força no calendário e acompanho o que ficou. Se você viaja bastante, as pausas vão junto, porque cabem no quarto do hotel.\n\nSalva este post e coloca o lembrete no celular agora. Me manda MÉTODO no direct.\n\n#tavarescoach #estilodevida #treinodeforca #copacabana #trabalhosentado",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Oito horas sentada? **3 minutos** mudam a conta.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-1.jpg",
+   "foco": "center 40%",
+   "layout": "recorte",
+   "fonte": "Dempsey et al., Diabetes Care (2016)",
+   "link_noticia": "https://pubmed.ncbi.nlm.nih.gov/27208318/"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Você levanta da cadeira **só para o café**.",
+   "texto": "Reunião, tela, almoço rápido e mais tela. No fim do dia você está cansada sem ter se mexido, e o treino da noite fica para amanhã."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "3",
+   "unidade": "minutos",
+   "titulo": "de pausa a cada **meia hora sentada**.",
+   "texto": "Vinte e quatro adultos com diabetes tipo 2 passaram o dia sentados de três jeitos. Pausas de 3 minutos a cada 30, caminhando ou com exercícios simples de força, baixaram a glicose depois das refeições.",
+   "fonte": "Dempsey et al., Diabetes Care (2016)"
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Cansada à tarde **sem ter feito nada**.",
+   "texto": "O cansaço chega à tarde e atrapalha o trabalho e a família. Você quer resultado sem ficar presa ao fitness, tem medo de ficar grande com musculação e uma hora de academia não cabe."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "Passo 1",
+   "titulo": "Lembrete **a cada 30 minutos**.",
+   "texto": "Coloque um alarme no celular ou no relógio. Quando tocar, levante, mesmo no meio do e-mail. A pausa funciona quando vira regra fixa do expediente."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Passo 2",
+   "titulo": "Três minutos **de força leve**.",
+   "texto": "Meio agachamento, ponta dos pés e elevação de joelho, um minuto de cada. São movimentos parecidos com os do estudo, sem carga, e cabem ao lado da mesa."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "Passo 3",
+   "titulo": "Mantenha **o treino da semana**.",
+   "texto": "As pausas cuidam das horas sentadas. O treino de força, duas ou três vezes por semana, continua sendo a base para músculo, osso e disposição."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que muda",
+   "titulo": "Você se mexe **sem viver na academia**.",
+   "texto": "**De quem guarda tudo para o fim de semana para quem tem leveza no meio do dia.** Começar com tudo na segunda costuma acabar na terceira semana. Começar pequeno deixa o hábito ficar."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com minhas alunas",
+   "titulo": "Eu monto as pausas **junto com o treino**.",
+   "texto": "Primeiro, avalio sua rotina e quantas horas você passa sentada. Depois, coloco as pausas e o treino de força no seu calendário, com uma versão para quando você viaja bastante. Por fim, acompanho o que ficou e ajusto.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-25/acervo-1.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Sua primeira pausa **começa hoje**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou conversa pelo direct se você mora em outra cidade. Salva este post e coloca o lembrete agora.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

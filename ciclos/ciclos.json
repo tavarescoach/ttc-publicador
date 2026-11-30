@@ -1393,6 +1393,33 @@
    }
   ],
   "escolhido_em": "2026-11-30T15:09-03:00",
-  "status": "escolhido"
+  "status": "pacote_pronto",
+  "pecas": [
+   "v2-2026-12-01-estatico",
+   "k-2026-12-01-carrossel",
+   "k-2026-12-01-foto",
+   "v2-2026-12-02-estatico",
+   "k-2026-12-02-carrossel",
+   "k-2026-12-02-carrossel-noite",
+   "v2-2026-12-03-estatico",
+   "k-2026-12-03-carrossel",
+   "k-2026-12-03-foto"
+  ],
+  "protagonistas": {
+   "2026-12-01": {
+    "tipo": "espelho",
+    "persona": "rafael"
+   },
+   "2026-12-02": {
+    "tipo": "alerta",
+    "persona": "rafael"
+   },
+   "2026-12-03": {
+    "tipo": "ponte",
+    "persona": "feminina"
+   }
+  },
+  "pacote_em": "2026-11-30T15:30-03:00",
+  "notas_pacote": "WebFetch indisponível nesta sessão: fatos das notícias conferidos pelo resumo da coleta do Radar e por título de segunda fonte. Estáticos de 01/12 e 02/12 já existiam e foram mantidos. Foto das 20h de 01/12 trocada (selfie sem camisa no espelho da academia) pela acervo-4. D3 sem meme: foto pessoal."
  }
 ]

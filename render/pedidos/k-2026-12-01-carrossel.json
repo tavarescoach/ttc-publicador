@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-01-carrossel",
+ "data": "2026-12-01",
+ "quando": "2026-12-01T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "Kadu Moliterno, 74, resgata foto de 2015: o corpo de daqui a 11 anos se constrói com rotina que cabe na agenda (espelho, Rafael)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "o hábito de treinar só quando sobra tempo",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Kadu Moliterno, 74, compartilhou uma foto de 2015 ao lado da esposa, Cristianne Rodriguez, 49, do início do relacionamento, numa trend do Instagram (Quem, 30/11/2026)",
+  "personagem_nome": "Kadu Moliterno",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "o hábito de treinar só quando sobra tempo",
+  "problema_externo": "treino que some da agenda em semanas de viagem e jantar",
+  "problema_interno": "antes era fácil e agora escapa",
+  "problema_filosofico": "quem cuida de tudo na empresa merece um plano que caiba na própria semana",
+  "causa": "um hábito novo levou em média 66 dias para ficar automático (18 a 254), e perder um dia isolado quase não atrapalhou (Lally 2010)",
+  "erro": "começar com tudo na segunda e sumir em 3 semanas",
+  "em_jogo": "mais uma foto sem vontade de mostrar",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia corpo e rotina, fixa três treinos na agenda com versão curta para viagem e acompanha com carga registrada",
+  "plano": [
+   "Avaliar corpo e rotina",
+   "Fixar três treinos na agenda com versão curta",
+   "Acompanhar a evolução com carga registrada"
+  ],
+  "sucesso": "de quem recomeça toda segunda para quem treina pelos próximos 30 anos",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar e marcar na agenda os três horários da semana",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Envelhecer forte, sem virar o pai que parou de se mexer aos 50",
+   "dor": "Sensação de ter perdido o controle de algo que antes era fácil",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  }
+ },
+ "legenda": "Eu quero chegar aos 74 com vontade de postar foto antiga. A sua de hoje vai envelhecer bem?\n\nKadu Moliterno, 74, compartilhou uma foto de 2015 ao lado da esposa, a criadora de conteúdo Cristianne Rodriguez, do começo do namoro. Num estudo da University College London com 96 voluntários, um hábito novo levou em média 66 dias para ficar automático, e perder um dia isolado quase não fez diferença.\n\nVocê começa com tudo na segunda, some em três semanas e fica com a sensação de ter perdido o controle de algo que antes era fácil. O plano é que era grande demais para a sua semana real.\n\nCom meus alunos eu avalio corpo e rotina, fixo três treinos na agenda com uma versão curta para a semana de viagem e acompanho a evolução com carga registrada. Se a sua agenda muda muito, é a versão curta que segura a semana.\n\nSalva e marca hoje os três horários da sua semana. Me manda MÉTODO no direct.\n\n#tavarescoach #estilodevida #treinodeforca #copacabana #rotina",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Kadu Moliterno, 74, resgatou uma foto de 2015. E você daqui a **11 anos**?",
+   "pessoa": "Kadu Moliterno",
+   "foto": "",
+   "foto_reproducao": "https://s2-quem.glbimg.com/2YzsVB8BJo-V6HsvKnMzjHRi2r0=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/K/E/l0A5OwS7WtZoEAcpId4A/befunky-collage-2026-11-30t095931.863.jpg",
+   "credito_reproducao": "Foto: Reprodução/Quem",
+   "origem_reproducao": "https://revistaquem.globo.com/noticias/noticia/2026/11/mudaram-muito-kadu-moliterno-resgata-foto-tirada-ha-11-anos-no-inicio-da-relacao.ghtml",
+   "fonte": "Quem, 30/11/2026",
+   "link_noticia": "https://revistaquem.globo.com/noticias/noticia/2026/11/mudaram-muito-kadu-moliterno-resgata-foto-tirada-ha-11-anos-no-inicio-da-relacao.ghtml",
+   "foco": "center 30%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer chegar lá **inteiro**.",
+   "texto": "Kadu Moliterno, 74, compartilhou uma foto de 2015 ao lado da esposa, do começo do namoro. Fica a pergunta para você: como vai estar o seu corpo quando a sua foto de hoje fizer 11 anos?",
+   "fonte": "Quem, 30/11/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Eu treino quando **sobrar tempo**.\"",
+   "texto": "Você trabalha, viaja e janta com cliente. O treino entra no espaço que sobra, e na maioria das semanas não sobra nada."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Antes era fácil. **Agora escapa.**",
+   "texto": "Você sente que perdeu o controle de algo que já foi simples. Já recomeçou tantas vezes que conhece de cor a segunda-feira cheia de promessa."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "66",
+   "unidade": "dias",
+   "titulo": "em média para um hábito **ficar automático**.",
+   "texto": "Pesquisadores da University College London acompanharam 96 voluntários criando um hábito novo. A média foi de 66 dias, com casos de 18 a 254. O que contou foi repetir no mesmo horário e lugar.",
+   "fonte": "Lally et al., European Journal of Social Psychology (2010)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Começar com tudo e **sumir em 3 semanas**.",
+   "texto": "Cinco treinos na primeira semana, dois na segunda, nenhum na terceira. No mesmo estudo, perder um dia isolado quase não atrapalhou. O que derruba é o plano grande demais para a sua semana real."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Mais uma foto **sem vontade de mostrar**.",
+   "texto": "A foto de hoje vira lembrança daqui a alguns anos. O corpo que aparece nela depende do que você repete agora, numa semana comum."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "O corpo de amanhã sai **da semana comum**.",
+   "texto": "**De quem recomeça toda segunda para quem treina pelos próximos 30 anos.** Três treinos que cabem na agenda, repetidos no mesmo horário, fazem mais do que a semana perfeita que nunca chega."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu começo pelo horário **que você consegue manter**.",
+   "texto": "Primeiro, avalio seu corpo e sua rotina. Depois, fixo três treinos na agenda, com uma versão curta para a semana de viagem, porque sei que a sua agenda muda muito. Por fim, acompanho a evolução com carga registrada.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-28/acervo-4.jpg",
+   "foco": "center 35%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu próximo treino **já tem horário**.",
+   "texto": "Avaliação Estratégica de 40 minutos no TTC, em Copacabana. Antes, salva este post e marca na agenda os três horários da sua semana.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

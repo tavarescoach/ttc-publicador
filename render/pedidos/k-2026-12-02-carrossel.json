@@ -1,0 +1,128 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-02-carrossel",
+ "data": "2026-12-02",
+ "quando": "2026-12-02T12:30:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "Estudo: 45 minutos de caminhada em blocos de 5 minutos seguram melhor a glicose de quem passa o dia sentado (alerta, Rafael)",
+ "protagonista": {
+  "tipo": "alerta",
+  "persona": "rafael",
+  "desejo": "energia até a noite",
+  "vilao": "a crença de que o treino do fim de semana compensa a semana sentado",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Num estudo de seis semanas com adultos sedentários, dividir uma caminhada rápida de 45 minutos em blocos de 5 minutos manteve a glicose mais estável do que uma sessão longa (Fox News, 29/11/2026; CNN, 24/11/2026)",
+  "personagem_nome": "seis semanas",
+  "persona": "rafael",
+  "desejo": "energia até a noite",
+  "vilao": "a crença de que o treino do fim de semana compensa a semana sentado",
+  "problema_externo": "oito horas sentado, glicose e pressão subindo devagar nos exames",
+  "problema_interno": "às 15h a energia acaba",
+  "causa": "5 minutos de caminhada leve a cada 30 minutos reduziram em 58% o pico de glicose depois das refeições em 8 horas sentado (Duran 2023)",
+  "erro": "achar que compensa no fim de semana com treino pesado ou corrida longa",
+  "em_jogo": "o exame que o médico já apontou volta todo ano",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia corpo, exames e horas sentado, encaixa força e pausas na agenda e acompanha",
+  "plano": [
+   "Avaliar corpo, exames e horas sentado",
+   "Encaixar treino de força e pausas de 5 minutos na agenda",
+   "Acompanhar a evolução"
+  ],
+  "sucesso": "de quem compensa no sábado para quem tem energia até a noite",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para o colega que passa o dia inteiro na cadeira",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Melhorar os exames (glicose, colesterol, pressão) que o médico já apontou",
+   "desejo": "Ter energia para trabalhar, brincar com os filhos e ainda render à noite",
+   "dor": "Cansaço que chega à tarde e atrapalha o trabalho e a família",
+   "erro": "Achar que vai compensar no fim de semana, com treino pesado ou corrida longa",
+   "objecao": "Posso fazer isso sozinho com um app"
+  }
+ },
+ "legenda": "Eu gosto do treino de sábado. Só não acredito que ele paga cinco dias de cadeira.\n\nNum estudo de seis semanas com adultos sedentários, uma caminhada rápida de 45 minutos dividida em blocos de 5 minutos manteve a glicose mais estável do que a mesma caminhada feita de uma vez. Em outro estudo, da Universidade Columbia, caminhar 5 minutos a cada meia hora cortou 58% do pico de glicose depois das refeições em quem ficou 8 horas sentado.\n\nVocê passa a semana em reunião, sente o cansaço chegar à tarde e atrapalhar o trabalho e a família, e acha que vai compensar no fim de semana com treino pesado ou corrida longa.\n\nCom meus alunos eu avalio corpo, exames e quantas horas eles passam sentados, encaixo o treino de força e as pausas na agenda e acompanho a evolução. Dá para tentar sozinho com um app, que lembra de levantar. Quem ajusta o plano quando a semana muda sou eu.\n\nManda este post para o colega que passa o dia inteiro na cadeira. Me manda MÉTODO no direct.\n\n#tavarescoach #estilodevida #treinodeforca #copacabana #trabalhosentado",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Seus 45 minutos de treino **não pagam** o dia sentado.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-2.jpg",
+   "foco": "center 40%",
+   "layout": "recorte",
+   "fonte": "Fox News, 29/11/2026; CNN, 24/11/2026",
+   "link_noticia": "https://www.foxnews.com/health/5-minute-walking-habit-beats-45-minute-workout-sit-all-day-study-finds"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **energia até a noite**.",
+   "texto": "Num estudo de seis semanas com adultos sedentários, uma caminhada rápida de 45 minutos dividida em blocos de 5 minutos manteve a glicose mais estável do que a mesma caminhada feita de uma vez.",
+   "fonte": "Fox News, 29/11/2026; CNN, 24/11/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Eu compenso **no fim de semana**.\"",
+   "texto": "Você passa a semana entre reunião, tela e carro. No sábado vem o treino pesado ou a corrida longa, como se desse para pagar cinco dias de cadeira numa manhã só."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Às 15h **a energia acaba**.",
+   "texto": "O cansaço chega à tarde e atrapalha o trabalho e a família. Você culpa a idade e o café fraco, depois de passar a manhã inteira quase sem levantar."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "58",
+   "unidade": "%",
+   "titulo": "a menos no pico de glicose com **5 minutos** de caminhada.",
+   "texto": "Onze adultos passaram 8 horas sentados em dias diferentes. Caminhando 5 minutos a cada meia hora, o pico de glicose depois das refeições caiu 58% em relação ao dia inteiro na cadeira.",
+   "fonte": "Duran et al., Medicine & Science in Sports & Exercise (2023)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Guardar o movimento **para um dia só**.",
+   "texto": "O treino do sábado ajuda e continua valendo. Só que o corpo também responde às horas sentadas da semana, e é ali que a glicose sobe e a energia cai."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "O exame que **o médico já apontou**.",
+   "texto": "Glicose, pressão e colesterol pioram devagar, sem aviso. Ninguém sente na hora, e por isso a mesma conversa volta ao consultório todo ano."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Movimento **espalhado pelo dia**.",
+   "texto": "**De quem compensa no sábado para quem tem energia até a noite.** O treino de força segue na agenda, e as pausas curtas cuidam das horas entre um treino e outro."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu coloco movimento **entre as reuniões**.",
+   "texto": "Primeiro, avalio seu corpo, seus exames e quantas horas você passa sentado. Depois, encaixo o treino de força e as pausas de 5 minutos na sua agenda. Por fim, acompanho a evolução. Sozinho com um app, ele lembra de levantar. Comigo, o plano muda quando a semana muda.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-21/acervo-4.jpg",
+   "foco": "center 45%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Sua próxima pausa **começa hoje**.",
+   "texto": "Avaliação Estratégica de 40 minutos no TTC, em Copacabana. Antes, manda este post para o colega que passa o dia inteiro na cadeira.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

@@ -604,7 +604,13 @@
   "rosto": "frente",
   "largura_px": 900,
   "nitidez": 760.9,
-  "dor_movimento": "bloqueada"
+  "dor_movimento": "bloqueada",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Numa piscina natural entre pedras escuras, Dois Irmãos de Noronha ao fundo; capa do carrossel de 02/12."
  },
  "1ltw7auGOikub8D9HorkwsXKCBG45J_XV": {
   "rosto": "sem_rosto",
@@ -742,7 +748,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1207.2,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Dentro do mar transparente com pedra grande atrás, fazendo joinha com as duas mãos; capa do carrossel noite de 02/12."
  },
  "15QrBDY4Z7QEUmMP5Aa0d2b44P4VhnzTk": {
   "rosto": "frente",
@@ -1204,7 +1216,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 220.5,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "treino",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": true,
+  "nota": "Selfie sem camisa no espelho do TTC, pose de exibição em academia; trocada na foto das 20h de 01/12 pela acervo-4."
  },
  "1lRDG--cwYq2sodaELDgSrYZRs3hl6nsN": {
   "rosto": "frente",
@@ -1306,7 +1324,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 510.3,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "ttc",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Selfie no espelho do TTC de jaqueta verde, fazendo V, parede 'Talento, raça e obrigação'; estático de 03/12."
  },
  "1MZ6tCkHIAqFTGOsgMapd2f2mux5qMza8": {
   "rosto": "frente",
@@ -1445,5 +1469,21 @@
   "largura_px": 1536,
   "nitidez": 497.5,
   "dor_movimento": "ok"
+ },
+ "1pxtFVOqP37s9qA01rtk9dEU7J1h2le2Z": {
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Sentado num barquinho de pedal na água verde-clara, paredão de pedra e mato ao fundo, óculos espelhados; foto das 20h de 03/12."
+ },
+ "1S4YTAevmGaC47HkNTviPLiVWg6r8khX1": {
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Na neve com prancha de snowboard, jaqueta branca e óculos de neve; foto das 20h de 01/12."
  }
 }
