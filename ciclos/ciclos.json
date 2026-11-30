@@ -1295,5 +1295,104 @@
    }
   },
   "pacote_em": "2026-11-27T12:30-03:00"
+ },
+ {
+  "id": "c-2026-12-01",
+  "inicio": "2026-12-01",
+  "fim": "2026-12-03",
+  "tema": "Estilo de vida",
+  "sigla": "EST",
+  "pontuacao": {
+   "EST": 4.581,
+   "LON": 4.289,
+   "FOR": 4.088,
+   "GLP": 2.046,
+   "ESP": 1.77,
+   "EMA": 1.44,
+   "MEN": 0.33,
+   "WEA": 0.113
+  },
+  "excluidos": [
+   "ESP",
+   "GLP"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "dafbea01f6360ae3",
+   "3b9e00da4a3e035c",
+   "78e0cae0d9997d61",
+   "c2a92fe59f3c6628",
+   "db79ab271ef81e7e",
+   "ed5c378df542083d",
+   "30aa4da29e9acfb5",
+   "8fc441a344e8c3de",
+   "a54e435a5669ba8b",
+   "fcd16a221ecfcc98",
+   "44fad0f93082a8cc",
+   "35e3d4c2e7bbec12",
+   "68ff73e902660e7d"
+  ],
+  "famosos": [
+   {
+    "nome": "Mayara Lima",
+    "noticia_id": "1937002214b1a34f",
+    "titulo": "Mayara Lima investe em cuidados antes de desfile do Paraíso do Tuiuti: 'Ser rainha exige muito'",
+    "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/11/mayara-lima-investe-em-cuidados-antes-de-desfile-do-paraiso-do-tuiuti-ser-rainha-exige-muito.ghtml",
+    "canal": "Globo",
+    "data": "2026-11-30T08:10:15+00:00",
+    "nota": 44,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/_WSh-7FpV3TSf__l5G90EYgnPCM=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/C/b/nBCyN6Q2KqJRKQO1BMOQ/whatsapp-image-2026-11-27-at-15.22.14.jpeg"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-01",
+    "quando": "2026-12-01T20:00:00-03:00",
+    "arquivo": "2026-12-01/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-01.jpg",
+    "drive_id": "1c7rr9SXCkz8n_F3JQadqeBDsyILzdHQk",
+    "nome": "IMG_3362.JPEG"
+   },
+   {
+    "dia": "2026-12-03",
+    "quando": "2026-12-03T20:00:00-03:00",
+    "arquivo": "2026-12-03/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-03.jpg",
+    "drive_id": "1pxtFVOqP37s9qA01rtk9dEU7J1h2le2Z",
+    "nome": "IMG_8032.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-01/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-01-acervo-1.jpg",
+    "drive_id": "1UQoIxdgtSaBydOm0FRMyIXdpKkp3_oUV",
+    "nome": "IMG_0657.JPEG"
+   },
+   {
+    "arquivo": "2026-12-01/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-01-acervo-2.jpg",
+    "drive_id": "12Z0l_S8Wpwf1Xc0LIDHrHD_mLxLwiNZz",
+    "nome": "4D2F5674-7358-4447-B57B-15F318FA6D4A.JPEG"
+   },
+   {
+    "arquivo": "2026-12-01/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-01-acervo-3.jpg",
+    "drive_id": "1qamfSJgPol3b9YDmFq9AyBX9yQZFnB-z",
+    "nome": "IMG_4370.JPEG"
+   },
+   {
+    "arquivo": "2026-12-01/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-01-acervo-4.jpg",
+    "drive_id": "1S4YTAevmGaC47HkNTviPLiVWg6r8khX1",
+    "nome": "IMG_7703.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-11-30T15:09-03:00",
+  "status": "escolhido"
  }
 ]
