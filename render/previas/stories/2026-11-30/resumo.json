@@ -1,0 +1,65 @@
+{
+ "data": "2026-11-30",
+ "ensaio": false,
+ "modelo": "v3",
+ "avisos": [],
+ "stories": [
+  {
+   "id": "2026-11-30-st-0730",
+   "tela": "abertura",
+   "quando": "2026-11-30T07:30:00-03:00",
+   "arquivo": "2026-11-30/story-0730.png",
+   "decisao": "agendado",
+   "texto": null,
+   "problemas": [],
+   "foto": "pernas-agachamento-kettlebell.jpg",
+   "partes": null
+  },
+  {
+   "id": "2026-11-30-st-1000",
+   "tela": "virada",
+   "quando": "2026-11-30T10:00:00-03:00",
+   "arquivo": "2026-11-30/story-1000.png",
+   "decisao": "agendado",
+   "texto": null,
+   "problemas": [],
+   "foto": "pernas-afundo-bulgaro.jpg",
+   "partes": null
+  },
+  {
+   "id": "2026-11-30-st-1205",
+   "tela": "post_novo",
+   "quando": "2026-11-30T12:05:00-03:00",
+   "arquivo": "2026-11-30/story-1205.png",
+   "decisao": "agendado",
+   "texto": null,
+   "problemas": [],
+   "foto": "academia-02.jpg",
+   "partes": null
+  },
+  {
+   "id": "2026-11-30-st-1300",
+   "tela": "resultado",
+   "quando": "2026-11-30T13:00:00-03:00",
+   "arquivo": "2026-11-30/story-1300.png",
+   "decisao": "precisa",
+   "texto": null,
+   "problemas": [
+    "Número na tela sem artigo verificado: troque por aplicação prática sem número ou ponha a fonte."
+   ],
+   "foto": "joelho-descida-step.jpg",
+   "partes": null
+  },
+  {
+   "id": "2026-11-30-st-2100",
+   "tela": "convite",
+   "quando": "2026-11-30T21:00:00-03:00",
+   "arquivo": "2026-11-30/story-2100.png",
+   "decisao": "agendado",
+   "texto": null,
+   "problemas": [],
+   "foto": "pernas-passada.jpg",
+   "partes": null
+  }
+ ]
+}
