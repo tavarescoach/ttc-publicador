@@ -1,27 +1,27 @@
 {
- "atualizado_em": "2026-11-30T00:27-03:00",
- "seguidores": 9773,
+ "atualizado_em": "2026-11-30T20:25-03:00",
+ "seguidores": 9769,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
-  "alcance": 385.0,
-  "valor": 9.5,
-  "taxa": 2.7
+  "alcance": 377,
+  "valor": 10,
+  "taxa": 2.6
  },
  "por_tipo": {
   "CARROSSEL": {
-   "posts": 18,
-   "alcance_medio": 371,
-   "valor_medio": 19.8
+   "posts": 19,
+   "alcance_medio": 388,
+   "valor_medio": 20.7
   },
   "IMAGEM": {
    "posts": 19,
-   "alcance_medio": 542,
-   "valor_medio": 33.5
+   "alcance_medio": 490,
+   "valor_medio": 32.1
   },
   "REELS": {
-   "posts": 3,
-   "alcance_medio": 425,
-   "valor_medio": 31.3
+   "posts": 2,
+   "alcance_medio": 319,
+   "valor_medio": 19.0
   }
  },
  "posts": [
@@ -30,12 +30,12 @@
    "titulo": "Vamos para onde? Vamos para onde tudo pode acontecer 💫✨",
    "tipo": "CARROSSEL",
    "quando": "2026-11-25",
-   "alcance": 1311,
-   "views": 3305,
+   "alcance": 1320,
+   "views": 3323,
    "salvos": 2,
    "compart": 1,
    "comentarios": 8,
-   "valor": 203,
+   "valor": 204,
    "taxa": 15.5,
    "parcial": false
   },
@@ -45,7 +45,7 @@
    "tipo": "IMAGEM",
    "quando": "2026-11-13",
    "alcance": 1117,
-   "views": 2307,
+   "views": 2309,
    "salvos": 4,
    "compart": 16,
    "comentarios": 6,
@@ -58,27 +58,27 @@
    "titulo": "Mar transparente até a coxa, uma pedra enorme no meio da água e um sorriso que saiu sem ensaio.",
    "tipo": "IMAGEM",
    "quando": "2026-11-28",
-   "alcance": 561,
-   "views": 1230,
+   "alcance": 603,
+   "views": 1312,
    "salvos": 1,
    "compart": 1,
    "comentarios": 5,
-   "valor": 99,
-   "taxa": 17.6,
-   "parcial": true
+   "valor": 100,
+   "taxa": 16.6,
+   "parcial": false
   },
   {
    "id": "18181294186433300",
    "titulo": "Hyrox é Hyrox.. eu já participei dessa hive! ⚡️⚡️⚡️",
    "tipo": "IMAGEM",
    "quando": "2026-11-22",
-   "alcance": 763,
-   "views": 1506,
+   "alcance": 769,
+   "views": 1511,
    "salvos": 0,
    "compart": 0,
    "comentarios": 6,
    "valor": 88,
-   "taxa": 11.5,
+   "taxa": 11.4,
    "parcial": false
   },
   {
@@ -86,13 +86,13 @@
    "titulo": "Fim de tarde na praia, com o morro de pedra lá atrás e a onda quebrando nas pedras.",
    "tipo": "IMAGEM",
    "quando": "2026-11-18",
-   "alcance": 520,
-   "views": 1029,
+   "alcance": 522,
+   "views": 1032,
    "salvos": 0,
    "compart": 0,
    "comentarios": 1,
    "valor": 81,
-   "taxa": 15.6,
+   "taxa": 15.5,
    "parcial": false
   },
   {
@@ -110,40 +110,40 @@
    "parcial": false
   },
   {
-   "id": "18123325258985764",
-   "titulo": "Eu treino sozinho, mas nunca treino em silêncio.",
-   "tipo": "REELS",
-   "quando": "2026-11-12",
-   "alcance": 640,
-   "views": 1035,
-   "salvos": 0,
-   "compart": 1,
-   "comentarios": 1,
-   "valor": 56,
-   "taxa": 8.8,
-   "parcial": false
-  },
-  {
    "id": "18170616877489875",
    "titulo": "Sexta-feira, Ipanema, o Dois Irmãos lá atrás e o sol de fim de semana chegando.",
    "tipo": "IMAGEM",
    "quando": "2026-11-27",
-   "alcance": 373,
-   "views": 782,
+   "alcance": 377,
+   "views": 790,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 44,
-   "taxa": 11.8,
+   "taxa": 11.7,
    "parcial": false
+  },
+  {
+   "id": "18086962772746141",
+   "titulo": "Barriga não some com abdominal nem com dieta de segunda-feira. Some quando a sua semana muda.",
+   "tipo": "CARROSSEL",
+   "quando": "2026-11-30",
+   "alcance": 621,
+   "views": 1379,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 37,
+   "taxa": 6.0,
+   "parcial": true
   },
   {
    "id": "18015580701002395",
    "titulo": "Dia 364.000 837.000 olhando na internet pra promover um aplicativo que eu fiz completo com a inteligência arti",
    "tipo": "REELS",
    "quando": "2026-11-18",
-   "alcance": 336,
-   "views": 493,
+   "alcance": 337,
+   "views": 494,
    "salvos": 0,
    "compart": 1,
    "comentarios": 3,
@@ -163,20 +163,6 @@
    "comentarios": 0,
    "valor": 24,
    "taxa": 7.1,
-   "parcial": false
-  },
-  {
-   "id": "18108809456288704",
-   "titulo": "Eu quando alguém usa o tio de 80 anos como plano de treino.",
-   "tipo": "IMAGEM",
-   "quando": "2026-11-11",
-   "alcance": 653,
-   "views": 1179,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 22,
-   "taxa": 3.4,
    "parcial": false
   },
   {
@@ -226,8 +212,8 @@
    "titulo": "Eu conferindo no espelho se o shape aguenta até os 80.",
    "tipo": "IMAGEM",
    "quando": "2026-11-20",
-   "alcance": 678,
-   "views": 1229,
+   "alcance": 679,
+   "views": 1230,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -254,8 +240,8 @@
    "titulo": "Sua postura merece atenção. E sua coluna também! 💪",
    "tipo": "REELS",
    "quando": "2026-11-24",
-   "alcance": 299,
-   "views": 429,
+   "alcance": 301,
+   "views": 434,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
@@ -268,27 +254,27 @@
    "titulo": "Eu não tenho nada contra a caneta. Tenho contra a caneta sozinha.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-28",
-   "alcance": 1006,
-   "views": 2128,
+   "alcance": 1048,
+   "views": 2247,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
    "valor": 12,
-   "taxa": 1.2,
-   "parcial": true
+   "taxa": 1.1,
+   "parcial": false
   },
   {
    "id": "18087964448345246",
    "titulo": "Eu queria que toda mulher que já desistiu na terceira semana visse o que a Ana Castela postou.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-27",
-   "alcance": 353,
-   "views": 641,
+   "alcance": 365,
+   "views": 662,
    "salvos": 0,
    "compart": 2,
    "comentarios": 0,
    "valor": 10,
-   "taxa": 2.8,
+   "taxa": 2.7,
    "parcial": false
   },
   {
@@ -296,13 +282,27 @@
    "titulo": "Eu já perdi a conta de quantos alunos chegaram dizendo \"já tentei de tudo\".",
    "tipo": "CARROSSEL",
    "quando": "2026-11-17",
-   "alcance": 404,
-   "views": 715,
+   "alcance": 406,
+   "views": 716,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
    "valor": 9,
    "taxa": 2.2,
+   "parcial": false
+  },
+  {
+   "id": "18115956560188176",
+   "titulo": "Eu escuto \"passei da idade\" toda semana, e os estudos discordam.",
+   "tipo": "CARROSSEL",
+   "quando": "2026-11-14",
+   "alcance": 170,
+   "views": 377,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 1,
+   "valor": 8,
+   "taxa": 4.7,
    "parcial": false
   }
  ]
