@@ -1,81 +1,26 @@
 {
- "atualizado_em": "2026-11-29T14:25:00-03:00",
+ "atualizado_em": "2026-11-30T06:45:00-03:00",
  "em_alta": [
   {
    "assunto": "black-friday-consumo",
-   "tema": "negocio",
-   "canais": 7,
-   "nota_max": 35,
-   "titulos": [
-    "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
-    "5 affordable sleep gifts designed to block noise and light for better rest",
-    "RP Strength: promoção de Black Friday dos apps, 'comente BUNDLE33'"
-   ]
-  },
-  {
-   "assunto": "fofoca-famosos",
    "tema": "cultura",
-   "canais": 5,
-   "nota_max": 10,
+   "canais": 7,
+   "nota_max": 34,
    "titulos": [
-    "Quem é César Ramos, novo affair de Virginia Fonseca?",
-    "DWTS’s Brandon Armstrong Got a Cut From Ezra Frech’s Freestyle",
-    "Britney Spears enjoys rare night out with son Sean Preston after reuniting with estranged family"
+    "5 affordable sleep gifts designed to block noise and light for better rest",
+    "RP Strength: promoção de Black Friday dos apps, 'comente BUNDLE33'",
+    "‘Rugged mountain types swear by these’: 31 winter walking essentials"
    ]
   },
   {
    "assunto": "glp1-canetas-brasil",
    "tema": "saude",
-   "canais": 4,
+   "canais": 3,
    "nota_max": 74,
    "titulos": [
     "'Overdose' de Mounjaro: por que aumentar a aplicação não acelera o emagrecimento e pode trazer riscos",
     "Por que o mesmo tratamento para obesidade funciona tão bem para uns e tão pouco para outros?",
-    "Mercado Farmacêutico de SP: Mounjaro Já Concentra 61% do Valor das Vendas de Canetas"
-   ]
-  },
-  {
-   "assunto": "politica-saude",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 30,
-   "titulos": [
-    "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-    "Sardinha de Michelle vira meme, mas não há evidência de relação entre dieta de Bolsonaro e obstrução",
-    "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’"
-   ]
-  },
-  {
-   "assunto": "divulgacao-cientifica",
-   "tema": "ciencia",
-   "canais": 3,
-   "nota_max": 72,
-   "titulos": [
-    "Perfil @marceloscience",
-    "Perfil @ofitfeed",
-    "The stone that helped Darwin study earthworms"
-   ]
-  },
-  {
-   "assunto": "caso-medico-raro",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 30,
-   "titulos": [
-    "Proteína pode explicar crises de asma desencadeadas por resfriados",
-    "College Student’s Extreme Fatigue and Weight Loss Was Sign of Rare Brain Tumor",
-    "Doctors uncover well-formed fetal skeleton inside 10-year-old boy suffering from stomach pain"
-   ]
-  },
-  {
-   "assunto": "mercado-ia",
-   "tema": "negocio",
-   "canais": 3,
-   "nota_max": 15,
-   "titulos": [
-    "Who will reap the riches of the AI Gilded Age?",
-    "Will AI kill the stop-motion star? This director says it’s up to you",
-    "What it’s like to be told AI wrote your story"
+    "Anvisa endurece regras após avanço de farmácias sem alvará para manipular canetas emagrecedoras"
    ]
   },
   {
@@ -120,6 +65,13 @@
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
   },
   {
+   "titulo": "Sabrina Sato diz que não se cobra por corpo no Carnaval: 'Barriga de mulher que acabou de parir'",
+   "canal": "Globo",
+   "assunto": "famosa-corpo-carnaval",
+   "nota": 80,
+   "gancho": "Sabrina Sato vai sambar com barriga pós-parto. E você ainda se cobra?"
+  },
+  {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
    "canal": "Sua referência",
    "assunto": "frio-calor-recuperacao",
@@ -141,11 +93,11 @@
    "gancho": "A meta-análise mais recente sobre séries por semana cabe em um gráfico."
   },
   {
-   "titulo": "Mari Saad mostra barrigão de 8 meses em treino: 'Sumo e vocês acham que estou parindo'",
-   "canal": "Globo",
-   "assunto": "famosa-treino-gestacao",
-   "nota": 78,
-   "gancho": "Mari Saad, 8 meses de barriga, foi treinar. Você parou por quê?"
+   "titulo": "Rafa Lund: \"tenho hérnia\", \"vou esperar a dor passar\" e as frases que travam a aluna",
+   "canal": "Instagram",
+   "assunto": "dor-lombar-cronica",
+   "nota": 80,
+   "gancho": "\"Tenho hérnia, vou esperar passar.\" Quantas vezes você já disse isso?"
   },
   {
    "titulo": "Gabrielle Lyon: bíceps maior, ereção melhor (estudo publicado)",
@@ -153,13 +105,6 @@
    "assunto": "biceps-erecao",
    "nota": 78,
    "gancho": "Braço forte tem a ver com desempenho na cama. Tem estudo"
-  },
-  {
-   "titulo": "Ronaldo Fenômeno joga tênis no Galácticos Open em SP",
-   "canal": "Globo",
-   "assunto": "ronaldo-tenis",
-   "nota": 76,
-   "gancho": "Ronaldo, 50, tá jogando torneio de tênis. Você tá parado por quê?"
   }
  ]
 }
