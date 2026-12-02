@@ -6,7 +6,11 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Selfie pós-treino na escada, rashguard preta e faixa roxa no ombro, rosto suado; usada na foto das 20h de 03/11."
+  "nota": "Selfie pós-treino na escada, rashguard preta e faixa roxa no ombro, rosto suado; usada na foto das 20h de 03/11.",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 576.6,
+  "dor_movimento": "ok"
  },
  "1n7mfg5FX2bJaou8_WYKwc2zcoesWtIFW": {
   "expressao": "neutro",
@@ -50,7 +54,11 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Selfie em Paris com a Torre Eiffel e os anéis olímpicos ao fundo, camiseta azul; usada no slide 8 do carrossel de 05/11."
+  "nota": "Selfie em Paris com a Torre Eiffel e os anéis olímpicos ao fundo, camiseta azul; usada no slide 8 do carrossel de 05/11.",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 338.2,
+  "dor_movimento": "ok"
  },
  "1O4Kh3N4qqBnMav0Ag4hTqlKtwB9mM2WU": {
   "expressao": "concentrado",
@@ -70,7 +78,11 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Sentado em café, blusa cinza de zíper, parede de tijolo, sorrindo; não está no bucket (só simulação), não deu para usar."
+  "nota": "Sentado em café, blusa cinza de zíper, parede de tijolo, sorrindo; não está no bucket (só simulação), não deu para usar.",
+  "rosto": "frente",
+  "largura_px": 958,
+  "nitidez": 65.4,
+  "dor_movimento": "bloqueada"
  },
  "1eZDxfpiK99sTB_izDz-0mtLg3F3P3UbO": {
   "expressao": "serio",
@@ -138,7 +150,11 @@
   "sem_camisa": true,
   "aluno": false,
   "evitar": false,
-  "nota": "De sunga dentro de um rio entre pedras e mata, sorrindo; contexto de vida; usada no meme de 08/11 (a única sem camisa do ciclo)."
+  "nota": "De sunga dentro de um rio entre pedras e mata, sorrindo; contexto de vida; usada no meme de 08/11 (a única sem camisa do ciclo).",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1576.4,
+  "dor_movimento": "ok"
  },
  "1ffXk5-oNjtSCdgatDg4pS1sZUCGnimCt": {
   "expressao": "rindo",
@@ -242,7 +258,11 @@
   "sem_camisa": false,
   "aluno": true,
   "evitar": false,
-  "nota": "Foto de grupo no TTC com a equipe de camisa TTC e alunos; ótima para 'o que eu faço', mas aparecem alunos sem autorização registrada; não usada."
+  "nota": "Foto de grupo no TTC com a equipe de camisa TTC e alunos; ótima para 'o que eu faço', mas aparecem alunos sem autorização registrada; não usada.",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 941.9,
+  "dor_movimento": "ok"
  },
  "1Dfr28gNCxkqFozDUFzfAhjqKoPqFTsFw": {
   "expressao": "rindo",
@@ -274,7 +294,11 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "De poncho e óculos espelhados nos gêiseres do altiplano (Atacama), céu azul; usada na capa do carrossel de 14/11."
+  "nota": "De poncho e óculos espelhados nos gêiseres do altiplano (Atacama), céu azul; usada na capa do carrossel de 14/11.",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1903.5,
+  "dor_movimento": "ok"
  },
  "1HHKqAEJUkjCmAmjK_94Zhons0ztMjzHS": {
   "expressao": "rindo",
@@ -402,7 +426,11 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Na porta de um prédio com mural colorido de casas, casaco caramelo e gorro, descendo o degrau; usada no slide 8 do carrossel de 18/11."
+  "nota": "Na porta de um prédio com mural colorido de casas, casaco caramelo e gorro, descendo o degrau; usada no slide 8 do carrossel de 18/11.",
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1932.4,
+  "dor_movimento": "ok"
  },
  "16Ms2FNXJhDVbstjfULS5FYEnYgFMANJP": {
   "expressao": "neutro",
@@ -1818,6 +1846,216 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 756.1,
+  "dor_movimento": "ok"
+ },
+ "1sEwRbraLPFhLbFeAB7m42kepyZUPTnF3": {
+  "rosto": "sem_rosto",
+  "largura_px": 1536,
+  "nitidez": 0.0,
+  "dor_movimento": "bloqueada"
+ },
+ "1zLN8lCixO_EHNqxexRmkFbwzz1B-ycoe": {
+  "rosto": "sem_rosto",
+  "largura_px": 1536,
+  "nitidez": 0.0,
+  "dor_movimento": "bloqueada"
+ },
+ "1FkYKrVkJ8CWHnKULQZWMXX38av_nULLC": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1320.6,
+  "dor_movimento": "ok"
+ },
+ "1ml2dPBa_RF_IW0rbpUn2DZ6kXrXmI6vp": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 2132.6,
+  "dor_movimento": "ok"
+ },
+ "14FEjssY4PgvmRGTikhnRPNdGWOTueLxR": {
+  "rosto": "frente",
+  "largura_px": 1772,
+  "nitidez": 591.9,
+  "dor_movimento": "ok"
+ },
+ "120GYBMAZRa95dLTwlysWaxs_n4I5QA_m": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 481.1,
+  "dor_movimento": "ok"
+ },
+ "1Y2b5pkd7XlMkfMI-OxowkdDBLfXKNtI5": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1077.6,
+  "dor_movimento": "ok"
+ },
+ "1vGOT3JxHQ9fH8c_TdvL01KUr3UDGbRKo": {
+  "rosto": "sem_rosto",
+  "largura_px": 1536,
+  "nitidez": 0.0,
+  "dor_movimento": "bloqueada"
+ },
+ "1WVV2r-APGjtaa0meMkrYrGyW_vk_0VJS": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 271.9,
+  "dor_movimento": "ok"
+ },
+ "1MrXmiePHnNg-kK-XoregaxOZNKG27VIz": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1504.7,
+  "dor_movimento": "ok"
+ },
+ "1RN5LgCCTTEP4p5Cj_yh055Rdl7cgX24Y": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1507.9,
+  "dor_movimento": "ok"
+ },
+ "1RK7SpGxWX2x2HeLseIOxeG87PXDwaUsr": {
+  "rosto": "frente",
+  "largura_px": 1978,
+  "nitidez": 1632.4,
+  "dor_movimento": "ok"
+ },
+ "1aSEm6ZF7HDqzTkl2Yti3iL_O-rUkF244": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 497.3,
+  "dor_movimento": "ok"
+ },
+ "13m81tRWoTrb6JyrFeFACLCFxjA9032F3": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 238.6,
+  "dor_movimento": "ok"
+ },
+ "1mHcYcgRk6OXTx1luKHmcS_9sm-ghxohh": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 139.8,
+  "dor_movimento": "ok"
+ },
+ "1STghMc9paZLOwfyzGonkuqhABors8olL": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 113.6,
+  "dor_movimento": "ok"
+ },
+ "1Skq0c2UylJNlbtaiq9drCtYYiQHWfinE": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1235.3,
+  "dor_movimento": "ok"
+ },
+ "1DO3k02-NTRGE0Gk7p9SGcmiFrR5w85AL": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 969.7,
+  "dor_movimento": "ok"
+ },
+ "1aOQZz3Dj7zPmGxXdXhjKNU-k83rYls40": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 443.8,
+  "dor_movimento": "ok"
+ },
+ "19F2qkpfLhdTWwazhL2n-u8braCcbG7DM": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 443.8,
+  "dor_movimento": "ok"
+ },
+ "1DOQRbgBaJw_3xb9Xh2IZqu1TUXJPwhw1": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 145.7,
+  "dor_movimento": "ok"
+ },
+ "1V-W2eXUJK8cIIf8uZXGi8SH8IcmCIlGz": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 333.8,
+  "dor_movimento": "ok"
+ },
+ "10PJVDyzIFrMQD3LxmPxTAbwBVDo-ee9D": {
+  "rosto": "frente",
+  "largura_px": 414,
+  "nitidez": 2322.5,
+  "dor_movimento": "bloqueada"
+ },
+ "1d_q-elq7SWfvH9UPCpI-G821K0ADORXA": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 370.0,
+  "dor_movimento": "ok"
+ },
+ "1vWqrbFNKMKP0bTum1vfI7JUGXtTFYh6n": {
+  "rosto": "frente",
+  "largura_px": 1700,
+  "nitidez": 6194.6,
+  "dor_movimento": "ok"
+ },
+ "1PVP6h2bc5DK9jrdMFSDKooknoUBOi-Za": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 934.6,
+  "dor_movimento": "ok"
+ },
+ "199gnn0dKKtjAcSEOMblbYlRFXv4P_VXw": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 275.7,
+  "dor_movimento": "ok"
+ },
+ "1s7cOy649pBlrACznnw54714LdyG4Tbk3": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 290.3,
+  "dor_movimento": "ok"
+ },
+ "11RubpgvJDoc0EiFHzj1StWDp8Qg6tKvf": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 144.1,
+  "dor_movimento": "ok"
+ },
+ "1QcFMfmiClTwLU1abIRtjkkIfuQ0sS4D2": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 304.2,
+  "dor_movimento": "ok"
+ },
+ "1XZBbz1GStT8kcm93sVhSUY2_egWGkHkz": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1860.7,
+  "dor_movimento": "ok"
+ },
+ "1YQg6iF6HyS3FblqTTN1_HutHW8g5sBPn": {
+  "rosto": "frente",
+  "largura_px": 1536,
+  "nitidez": 1860.7,
+  "dor_movimento": "ok"
+ },
+ "11Bdi3MAOlCE9T_eMnkx0eCUXqNmi7OgY": {
+  "rosto": "frente",
+  "largura_px": 1080,
+  "nitidez": 2859.6,
+  "dor_movimento": "ok"
+ },
+ "1d1GyihXrgoIpB67-C3xdWcam9ALgj5kM": {
+  "rosto": "frente",
+  "largura_px": 1200,
+  "nitidez": 194.1,
+  "dor_movimento": "ok"
+ },
+ "1qiXzctbsWT05eZlCpDhUgOvqRSKFwPSz": {
+  "rosto": "frente",
+  "largura_px": 1200,
+  "nitidez": 806.3,
   "dor_movimento": "ok"
  }
 }
