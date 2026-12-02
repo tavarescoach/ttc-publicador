@@ -4493,5 +4493,53 @@
     "status": "pendente",
     "origem": "painel",
     "tema": "EST"
+  },
+  {
+    "id": "2026-12-03-st-0730",
+    "quando": "2026-12-03T10:30:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-03/story-0730.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "EST"
+  },
+  {
+    "id": "2026-12-03-st-1000",
+    "quando": "2026-12-03T13:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-03/story-1000.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "EST"
+  },
+  {
+    "id": "2026-12-03-st-1205",
+    "quando": "2026-12-03T15:05:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-03/story-1205.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "EST"
+  },
+  {
+    "id": "2026-12-03-st-2100",
+    "quando": "2026-12-04T00:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-03/story-2100.png"
+    ],
+    "legenda": "Palavra do dia: FASE",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "EST"
   }
 ]
