@@ -4706,5 +4706,53 @@
     "status": "pendente",
     "origem": "painel",
     "tema": "Longevidade"
+  },
+  {
+    "id": "2026-12-04-st-0730",
+    "quando": "2026-12-04T10:30:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-04/story-0730.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-04-st-1000",
+    "quando": "2026-12-04T13:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-04/story-1000.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-04-st-2100",
+    "quando": "2026-12-05T00:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-04/story-2100.png"
+    ],
+    "legenda": "Palavra do dia: PELE",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-04-st-1205",
+    "quando": "2026-12-04T15:05:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-04/story-1205.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
   }
 ]
