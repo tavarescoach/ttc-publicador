@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-03T09:18:42.840495+00:00",
+ "coletado_em": "2026-12-03T10:43:24.297656+00:00",
  "itens": [
   {
    "id": "e79e1d658c731d7a",
@@ -7,7 +7,7 @@
    "titulo": "Tech companies issue urgent call for advanced security over AI threat",
    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
-   "publicado_em": "2026-12-03T08:15:21+00:00",
+   "publicado_em": "2026-12-03T10:39:34+00:00",
    "resumo": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
    "pre": 4.0
   },
@@ -92,16 +92,6 @@
    "pre": 1.0
   },
   {
-   "id": "194fff025ba892c2",
-   "canal": "Reuters",
-   "titulo": "A Ukrainian father survived 3 years in captivity. Coming home was another battle",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObnVSREZrWTlhVVFSV3lrWlF1UzB6am14RzBGV3FGc1EzSjVTTzZkODRac3FmUEhDWHV4NUlCYm9PRVBQcTdZTmZ0dWdvUlJROEg2a2VOdW9Ea0djOV9VMnBmcXZHZnJUcGxlMUFQQkRQZ0hwZFhtbkgtaEZ6bG1rb054WHN5c002NUNrcUFiSVFubjBVbWFrVllkZzZGS1p3TkJZOUN6UV92N0NDckR6V1gwUHFsaWYtR1U4TDVOZW53OFFwbExUdktsWVZ2Njgy?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-03T06:00:00+00:00",
-   "resumo": "A Ukrainian father survived 3 years in captivity. Coming home was another battle Reuters",
-   "pre": 2.0
-  },
-  {
    "id": "e2ce715da393ddd1",
    "canal": "Reuters",
    "titulo": "British drug-cost watchdog recommends use of Novo's Wegovy for liver disease",
@@ -132,6 +122,16 @@
    "pre": 2.0
   },
   {
+   "id": "c2115917b41f854c",
+   "canal": "Reuters",
+   "titulo": "India's Dr Reddy's resumes commercial supplies of semaglutide",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnBtdlppRnFEZGM4eURSaVpaV1hMcWpnNi02eElFdXRIX0xyZDMtMm1JRWoyOHN0MTVERG1DS1E4aWlGUTNaNWk2Q2Q3R21XRnpHM0VscEUyNU4yUkpXLWZ0SmVxcnlDZ0JyeWdaQ0dKd0E1Y3UwWVZpbXE1el9yR3Fob2V4UGs4R2diYjNNQ0R1SS1jZUc1WkFiYmFSTEVabFdJYzBPc3pyeEFxMkVjX29FUXNTcmR6YlEtWUNmWHQwdVQzbXN3?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-11-30T20:59:00+00:00",
+   "resumo": "India's Dr Reddy's resumes commercial supplies of semaglutide Reuters",
+   "pre": 2.0
+  },
+  {
    "id": "61f90caae59281de",
    "canal": "Reuters",
    "titulo": "China's central bank to assess AI impact, keep policy supportive, governor says",
@@ -139,16 +139,6 @@
    "imagem": null,
    "publicado_em": "2026-12-03T02:27:00+00:00",
    "resumo": "China's central bank to assess AI impact, keep policy supportive, governor says Reuters",
-   "pre": 1.0
-  },
-  {
-   "id": "a18d67b126e029cc",
-   "canal": "Reuters",
-   "titulo": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-03T00:04:00+00:00",
-   "resumo": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models Reuters",
    "pre": 1.0
   },
   {
@@ -182,13 +172,23 @@
    "pre": 1.0
   },
   {
-   "id": "548ebc1dd6a1fb06",
+   "id": "6025c2c7c3d80695",
    "canal": "Reuters",
-   "titulo": "Trump to sign energy permitting bill on Thursday, White House official says",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1F6MFZWXzNMZzAybFFSeEpSTGI1d2ItWFd5NlEyVmdCTG5xcHdWYU9pck9fYVRmVjNHWEx0M0dCMU90dDk4Y0JEUnpLbko0SjhfY0pDNkZJbktGekZpNk5wRGFrc3BNWGg5dlFpeXk0MU5OZ3g0RGd0T0tSSDI2cjRFc05TbDJvRTBHb3JvZjRlbHBQQUxGYXN0eWhrZnNaa01ZOGtRbEFiX1ZqbDJjWTBEcFNSOXE5TTlfai1n?oc=5",
+   "titulo": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
    "imagem": null,
-   "publicado_em": "2026-12-02T20:27:35+00:00",
-   "resumo": "Trump to sign energy permitting bill on Thursday, White House official says Reuters",
+   "publicado_em": "2026-12-02T19:03:44+00:00",
+   "resumo": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked Reuters",
+   "pre": 1.0
+  },
+  {
+   "id": "eb731b800b63e1ba",
+   "canal": "Reuters",
+   "titulo": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-02T18:19:41+00:00",
+   "resumo": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round Reuters",
    "pre": 1.0
   },
   {
@@ -252,16 +252,6 @@
    "pre": 2.0
   },
   {
-   "id": "a182f7467dd4d0e4",
-   "canal": "CNN",
-   "titulo": "America is running out of Uncrustables",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpVldIRFdELWtuVmh0amdqelN3VHl0ZG1vc1VvcHIzYXRyUm44dS1MQXE3ZG9QbDdXQkVfTVcwQWdvME4xSml3VkRrWmlCQzRiVEhJYlE3WFRKbGVBZFBrSmhZVXQwVTZQ?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-01T17:15:10+00:00",
-   "resumo": "America is running out of Uncrustables CNN",
-   "pre": 2.0
-  },
-  {
    "id": "3aac23b630e4cf5e",
    "canal": "CNN",
    "titulo": "25-year-old dies after collapsing during Philadelphia Marathon, the second such death this month",
@@ -292,6 +282,16 @@
    "pre": 1.0
   },
   {
+   "id": "e33330ff9a0c8d92",
+   "canal": "CNN",
+   "titulo": "Are AI chatbots ruining romance? Five women weigh in",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlExQ01vendvVTd6MHM1UVh4b1pBLTF5OHRnV0VLLURmUC0zeTdoRjJ5LXI1TTlPUTlkLS14MG5rZHI5VE1LSDRLRXc2Mm5STVlDLVBtX2dCMU1yM2pkN0d3YXVOU0RvR0ZxWkJValBFNUxKd0RMMklSeU1fZEQ1NVd1QlRvUQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-02T15:00:17+00:00",
+   "resumo": "Are AI chatbots ruining romance? Five women weigh in CNN",
+   "pre": 1.0
+  },
+  {
    "id": "0add2dd9ecccaf59",
    "canal": "The Guardian",
    "titulo": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
@@ -308,7 +308,7 @@
    "link": "https://www.theguardian.com/society/2026/dec/03/families-warning-dangers-cocaine-alcohol-suicide-campaign",
    "imagem": "https://i.guim.co.uk/img/media/de83c062cbfc57c781a5a362addfe5241b254314/457_0_5042_4032/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=b38ebf3a4836fa45b3407986c2c7008b",
    "publicado_em": "2026-12-03T09:00:46+00:00",
-   "resumo": "Link between suicide and cocaethylene is not talked about enough, say those who have lost loved ones Nicola Abraham’s son Jacob would spend most Saturday nights at the family home and only went out a few times a year, preferring to stay in and go to the gym the next morning. When the 24-year-old did socialise, which was only occasionally, his mothers says he would get into “party mode” and consume",
+   "resumo": "Link between suicide and cocaethylene is not talked about enough, say those who have lost loved ones Nicola Abraham’s son Jacob would spend most Saturday nights at the family home and only went out a few times a year, preferring to stay in and go to the gym the next morning. When the 24-year-old did socialise, which was only occasionally, his mother says he would get into “party mode” and consume ",
    "pre": 5.0
   },
   {
@@ -1092,6 +1092,16 @@
    "pre": 4.0
   },
   {
+   "id": "a54d1231002790f7",
+   "canal": "Estadão Saúde",
+   "titulo": "Vitamina de amora para começar o dia; veja benefícios",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWmZrR2hLTGtzQXpxalFvbEo3eWs2enoxQnpJYkFNckNLNnNybnRDbFo1MldlejVJaFlUdWZGZENxZVFvdElWdlBtY2xVbkNSQ21MWnpzX2xQVHRsa1BfV184WFVBY3ZTR01Nem9aSEJYbkFZWm1KVjdoRkROVFVRUmJhWlZqekVRUTN2RzBzbkVxNkpVOW9UTVh3VGtZbFE50gGgAUFVX3lxTE9aZmtHaEtMa3NBenFqUW9sSjd5azZ6ejFCekliQU1yQ0s2c3JudENsWjUyV2V6NUloWVR1ZkZkQ3FlUW90SVZ2UG1jbFVuQ1JDbUxaenNfbFBUdGxrUF9XXzhYVUFjdlNHTU16b1pIQlhuQVlabUpWN2hGRE5UVVFSYmFaVmp6RVFRM3ZHMHNuRXE2SlU5b1RNWHdUa1lsUTk?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-11-30T13:00:00+00:00",
+   "resumo": "Vitamina de amora para começar o dia; veja benefícios Estadão",
+   "pre": 4.0
+  },
+  {
    "id": "b97e9ad070afe5ab",
    "canal": "Estadão Saúde",
    "titulo": "7 atitudes que podem fazer sua relação com o exercício virar um caso de amor, segundo especialistas",
@@ -1109,16 +1119,6 @@
    "imagem": null,
    "publicado_em": "2026-12-02T08:30:00+00:00",
    "resumo": "Como construir uma relação de amor com o exercício? Estadão",
-   "pre": 3.0
-  },
-  {
-   "id": "6e72c03e5584b19a",
-   "canal": "Estadão Saúde",
-   "titulo": "F1: Antonelli lidera segundo treino livre do GP do Catar; Bortoleto é 11º, e Câmara, 17º",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYWJaYWttQi1sWjN4WnVuOGJZakhNN3kzRzNTUGtvRmtPVnRmV2N1aFRmN1VVcVdobHpXZktFZGN0UFF5OVZGUUNwN0xUNzVreEo1YW1fYzMtbHB5VzgxTmRPQ08tYUtVRXFlbG1fcWxOVzE4SkRES1kwTzZxNWlPTi02ZWFLcWJ4NmFfSG9KWVlaWXJQOGRadTFJMGg0Wl9WbFVnZzd5Rlk0MEJPdTVRSVNabS1IeTBsRmFKRTBicDlQMXZuRlZISWg3U0toVEh0QXJhdg?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-01T17:58:47+00:00",
-   "resumo": "F1: Antonelli lidera segundo treino livre do GP do Catar; Bortoleto é 11º, e Câmara, 17º Estadão",
    "pre": 3.0
   },
   {
@@ -1350,6 +1350,16 @@
    "publicado_em": "2026-12-01T20:28:30+00:00",
    "resumo": "Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.",
    "pre": 5.0
+  },
+  {
+   "id": "2f3ace322dbfb57c",
+   "canal": "NYT Well",
+   "titulo": "Are Therapists Encouraging Family Estrangement?",
+   "link": "https://www.nytimes.com/2026/12/03/well/mind/estrangement-therapy-boundaries-validation.html",
+   "imagem": "https://static01.nyt.com/images/2026/12/02/well/3Well-ATT-Boundaries/3Well-ATT-Boundaries-mediumSquareAt3X.jpg",
+   "publicado_em": "2026-12-03T10:03:15+00:00",
+   "resumo": "Our Ask the Therapist columnist, Lori Gottlieb, advises a reader whose daughter disowned her and who now wonders whether psychotherapy encourages parental estrangement.",
+   "pre": 3.0
   },
   {
    "id": "fe30f7a18a38362f",
@@ -1632,16 +1642,6 @@
    "pre": 2.0
   },
   {
-   "id": "ef6f4d797afbfb8b",
-   "canal": "Nytimes",
-   "titulo": "Who Gets the Top Bunk? More Hotels Are Offering Guests a Cheaper Sleeping Choice.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMTW9HUllxbUJLenJhMW5sN2hoOFE1WndqQ29RRjJHV2Z0dGlQdko1d2Y5U2F5UnlrUV9kd1I3eUJjbUF3ekFCN2QzZ2E3ektnVlVFNDM5R0pkR0M0TE9hLVQyVG9rRnQxajFFZ3RsNEJHSGpNb2d3UDgzWQ?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-11-30T10:02:36+00:00",
-   "resumo": "Who Gets the Top Bunk? More Hotels Are Offering Guests a Cheaper Sleeping Choice. The New York Times",
-   "pre": 2.0
-  },
-  {
    "id": "12dcdef59e473273",
    "canal": "Nytimes",
    "titulo": "At Miami Art Week, a Study of Music and Migration Lands on the Beach",
@@ -1649,6 +1649,16 @@
    "imagem": null,
    "publicado_em": "2026-12-02T20:03:11+00:00",
    "resumo": "At Miami Art Week, a Study of Music and Migration Lands on the Beach The New York Times",
+   "pre": 1.0
+  },
+  {
+   "id": "0dc742390103130a",
+   "canal": "Nytimes",
+   "titulo": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yeGlxS3VHY3hUSkF0X1UtUElGT0MxbGc0WkdTaUpYRTFRaXdZdnRaYVZFRzBtdjZvb05uUFo5dUM5WlhhcGM0WEd0NUlldDNHenF3WHJXS1ZIMDkwVEJHb0V2Ui1JNUp4c1FFN283TExlV1V1THJlX2JDQQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-02T16:56:03+00:00",
+   "resumo": "Independent Scientists Find No Lead Contamination After Iowa Army Blast The New York Times",
    "pre": 1.0
   },
   {
@@ -1882,26 +1892,6 @@
    "pre": 2.0
   },
   {
-   "id": "99c69d698521e59e",
-   "canal": "People",
-   "titulo": "Mike Love’s Life in Photos: From Young Beach Boys Member to Father of 8",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15WWUwZTNCbjdEeFM4V0F6ckZVdndmdW1VcUNON0p4WTdCMzRpWUVlcTVhSDhPVHE3RDRuOGFYdHRoSlEyWllpbUo1ZGcyODZmZHVkT0FueTJoaktwcHdRSE9n?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-11-30T22:30:00+00:00",
-   "resumo": "Mike Love’s Life in Photos: From Young Beach Boys Member to Father of 8 People.com",
-   "pre": 2.0
-  },
-  {
-   "id": "65daee75e5dad698",
-   "canal": "People",
-   "titulo": "Dolly Parton’s Niece Danielle on Her Cancer Journey: ‘Radiation Fatigue’ and 5 More Sessions to Endure",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85V3ZWSGhLWURlT01GUlNEbU5vZmpDb3FXRVp3bVY0Uk9ubm1lNHBtLXdLXzhrTkQwX2x4TmVGb3ZlcHMwSU1nNEp6VlhCdnVXWDA0eno5T2tvZS1KcWU1d2dIanVLbG5WQXFvSzhUMXp4dTMt?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-11-30T20:57:28+00:00",
-   "resumo": "Dolly Parton’s Niece Danielle on Her Cancer Journey: ‘Radiation Fatigue’ and 5 More Sessions to Endure People.com",
-   "pre": 2.0
-  },
-  {
    "id": "aac58744f76430cf",
    "canal": "People",
    "titulo": "Airline Booted a Man and His Dog from Flight. Now They’re Walking 1,036 Miles to Florida",
@@ -1909,6 +1899,26 @@
    "imagem": null,
    "publicado_em": "2026-11-30T19:56:55+00:00",
    "resumo": "Airline Booted a Man and His Dog from Flight. Now They’re Walking 1,036 Miles to Florida People.com",
+   "pre": 2.0
+  },
+  {
+   "id": "dd19668213bbc726",
+   "canal": "People",
+   "titulo": "Ann Wilson Cancels 2 Concerts After Suffering Freak Injury",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3NDbTNUZVpOT0p3TEhoVC1MaElyc29VbjN1TTM4WjlPUlU0QW5tdndUaDdMLWduUm1pcEg4MllqdjB2aS03MURhU0FWNzl2eHVYZ1JXT1Rta2pUYTZ0bDVZblhieDF6ZG9CUnNXRmdGQUNSRzQtTmVnNlJMLWZ4V0Zjd0c?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-11-30T14:56:08+00:00",
+   "resumo": "Ann Wilson Cancels 2 Concerts After Suffering Freak Injury People.com",
+   "pre": 2.0
+  },
+  {
+   "id": "6477b53ff3b1f04d",
+   "canal": "People",
+   "titulo": "High School Students Offered Opportunity to Study for an AI Qualification in ‘Once in a Generation’ Overhaul",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVJIUE90ZmtZa1pWVTNKUHZVX01UcEZ6YV9rS3RIazZjWDdQTDVqdklxbm5Ba3J5YjNPQmNhQ2M3OXAtV1l1R1R1d3N5YVJlQWtydUlPdHk5NVJ0X0xzY09pU0xxcTBscUNZbW4wMVh3UGo3QmttYVJubzR4M2M2elZfSV9hMXlZSkhSdnJFWTRuaWFIYnc?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-11-30T14:39:57+00:00",
+   "resumo": "High School Students Offered Opportunity to Study for an AI Qualification in ‘Once in a Generation’ Overhaul People.com",
    "pre": 2.0
   },
   {
@@ -1972,6 +1982,16 @@
    "pre": 0.0
   },
   {
+   "id": "127c033111e8409d",
+   "canal": "Pagesix",
+   "titulo": "‘Walking Dead’ child actor Kien Michael Spiller found safe after he’s reported missing in New Orleans",
+   "link": "https://pagesix.com/2026/12/03/celebrity-news/walking-dead-child-star-kien-spiller-found-safe-after-hes-reported-missing-in-new-orleans/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkien-michael-spiller-arrives-walking-150817518.jpg?w%3D683",
+   "publicado_em": "2026-12-03T10:06:50+00:00",
+   "resumo": "The circumstances surrounding his disappearance have not been disclosed.",
+   "pre": 2.0
+  },
+  {
    "id": "76090bce99725821",
    "canal": "Pagesix",
    "titulo": "Leonardo DiCaprio spotted with mystery injury at Art Basel Miami",
@@ -2019,16 +2039,6 @@
    "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-r-chris-kirkpatrick-jc-150775436.jpg?w%3D1024",
    "publicado_em": "2026-12-03T02:17:22+00:00",
    "resumo": "The \"Cry Me a River\" singer reportedly pulled a bait-and-switch on his former bandmates.",
-   "pre": 0.0
-  },
-  {
-   "id": "2ec5130e54852dcd",
-   "canal": "Pagesix",
-   "titulo": "Elle Fanning engaged to magazine exec Gus Wenner after 3 years of dating",
-   "link": "https://pagesix.com/2026/12/02/celebrity-news/elle-fanning-engaged-to-boyfriend-gus-wenner-after-3-years-of-dating/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Felle-fanning-announces-engagement-gus-150768358.jpg",
-   "publicado_em": "2026-12-03T01:13:41+00:00",
-   "resumo": "Wenner and Fanning were first romantically linked back in 2023.",
    "pre": 0.0
   },
   {
