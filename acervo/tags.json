@@ -892,7 +892,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 22.7,
-  "dor_movimento": "bloqueada"
+  "dor_movimento": "bloqueada",
+  "expressao": "neutro",
+  "contexto": "natureza",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Sem camisa no alto da Pedra Bonita com a Pedra da Gávea ao fundo, olhando para baixo; parecida com a do slide 9 de 03/12; não usada."
  },
  "1i4W9UKNQvsftYX3phhWkFJsWL2kX6Kzf": {
   "rosto": "frente",
@@ -1150,7 +1156,13 @@
   "rosto": "sem_rosto",
   "largura_px": 1536,
   "nitidez": 0.0,
-  "dor_movimento": "bloqueada"
+  "dor_movimento": "bloqueada",
+  "expressao": "neutro",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Deitado numa piscina natural encostado na pedra, de sunga e óculos, dois morros no mar ao fundo (parece Noronha); contexto de vida; foto das 20h de 06/12."
  },
  "1Zht30stJA0hoCglNky8jk_VU-6bEhn62": {
   "rosto": "frente",
@@ -1192,7 +1204,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 459.4,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "ttc",
+  "sem_camisa": false,
+  "aluno": true,
+  "evitar": false,
+  "nota": "Selfie no TTC de polo Tavares Coach com uma mulher de top preto (provável aluna, sem autorização registrada); não usada."
  },
  "1615Kj-XnHROl17tg1nY8F3edDpf6uzqg": {
   "rosto": "frente",
@@ -1378,7 +1396,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 166.1,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "No aeroporto de mochila, camiseta branca e jeans, polegar para cima, ao lado de um homem mais velho de blazer azul; foto das 20h de 04/12."
  },
  "1nqdzHQO1xIfvy_OdxTlsjxXGHNfUala9": {
   "rosto": "frente",
@@ -1654,7 +1678,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1216.0,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "serio",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Rua de cidade antiga (França), camiseta bege, jeans e óculos escuros, diante de porta em arco e painel pintado; já usada no Dor → Movimento de 04/12, por isso não foi a foto das 20h."
  },
  "1JT8jjF_T74VvHcxnA1vURCMgJYTrbD8I": {
   "rosto": "frente",
@@ -1738,7 +1768,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 2025.0,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Lagoa congelada no altiplano, jaqueta caramelo, gorro e óculos espelhados, sorrindo; slide 9 do carrossel de 05/12."
  },
  "13z3VCVjgYyHNASI0KYOlauFEYdv9tAaQ": {
   "rosto": "frente",

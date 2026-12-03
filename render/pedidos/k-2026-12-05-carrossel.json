@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-05-carrossel",
+ "data": "2026-12-05",
+ "quando": "2026-12-05T12:30:00-03:00",
+ "tema": "Longevidade",
+ "funil": "fundo",
+ "pauta": "Mateus Carrieri, quase 60, mostra meses de musculação e esteira: força de pegada e envelhecimento (ponte, rafael)",
+ "protagonista": {
+  "tipo": "ponte",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que envelhecer bem é sorte de genética",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Mateus Carrieri, perto de completar 60 anos, mostrou nas redes o resultado de meses de musculação e esteira e disse: \"Não quero parecer 20, 30, 40\" (GazetaWeb e Ativa Notícias, 03/12/2026)",
+  "personagem_nome": "Mateus Carrieri",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que envelhecer bem é sorte de genética",
+  "problema_externo": "força de pernas e de pegada caindo aos poucos depois dos 40",
+  "problema_interno": "tenho medo de parar de me mexer como meu pai",
+  "problema_filosofico": "",
+  "causa": "em quase 140 mil adultos de 17 países, cada 5 kg a menos de força de preensão se associou a 16% mais risco de morte por qualquer causa (Leong 2015)",
+  "erro": "achar que vai compensar no fim de semana com corrida longa ou treino pesado",
+  "em_jogo": "a força do dia a dia indo embora uma semana de cada vez",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan mede força e pegada na avaliação, monta dois ou três treinos de força na agenda e registra a carga",
+  "plano": [
+   "Avaliar força, pegada e rotina",
+   "Montar dois ou três treinos de força na agenda real",
+   "Registrar a carga e reavaliar"
+  ],
+  "sucesso": "de quem culpa a genética para quem treina a força que vai usar na velhice",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar e marcar na agenda o primeiro treino de força",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Recuperar força perdida nos últimos anos e treinar sem dor nas costas ou no ombro",
+   "desejo": "Envelhecer forte, sem virar o pai que parou de se mexer aos 50",
+   "dor": "Medo de um problema de saúde sério, reforçado por exame ou caso na família",
+   "erro": "Achar que vai compensar no fim de semana, com treino pesado ou corrida longa",
+   "objecao": "6 meses de compromisso é muito tempo"
+  }
+ },
+ "legenda": "Eu gosto de ver um cara de quase 60 dizendo que não quer parecer ter 40. Envelhecer bem dá trabalho, e ele mostrou o trabalho.\n\nMateus Carrieri mostrou o resultado de meses de musculação e esteira e disse: \"Não quero parecer 20, 30, 40.\" Num estudo publicado na The Lancet com quase 140 mil adultos de 17 países, cada 5 kg a menos na força de preensão da mão se associou a 16% mais risco de morte por qualquer causa.\n\nVocê tem medo de um problema de saúde sério, reforçado por exame ou caso na família, e deixa a resposta para o fim de semana, com corrida longa ou treino pesado. O fôlego agradece, e a força continua pedindo estímulo de força ao longo da semana.\n\nCom meus alunos eu meço força e pegada na avaliação, monto dois ou três treinos que cabem na agenda e registro a carga. Se seis meses de compromisso parecem muito tempo, a primeira reavaliação mostra o que mudou antes de você decidir continuar.\n\nSalva e marca na agenda o primeiro treino de força. Me manda MÉTODO no direct.\n\n#tavarescoach #longevidade #treinodeforca #copacabana #depoisdos40",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Mateus Carrieri, quase 60, mostrou o corpo de **meses de treino**. O que eu faria no seu lugar?",
+   "pessoa": "Mateus Carrieri",
+   "foto": "",
+   "foto_reproducao": "https://cdn.gazetaweb.com/img/inline/950000/aos-60-anos-gala-da-decada-de-noventa-surpreende-a-00953316-385c83d99fe10129dd40b330b2295534.jpg?xid=2148255",
+   "credito_reproducao": "Foto: Reprodução/GazetaWeb",
+   "origem_reproducao": "https://www.gazetaweb.com/noticias/diversao-variedades/aos-60-anos-gala-da-decada-de-noventa-surpreende-ao-exibir-corpo-sarado-953316",
+   "fonte": "GazetaWeb, 03/12/2026",
+   "link_noticia": "https://www.gazetaweb.com/noticias/diversao-variedades/aos-60-anos-gala-da-decada-de-noventa-surpreende-ao-exibir-corpo-sarado-953316",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **chegar aos 60 inteiro**.",
+   "texto": "Perto de completar 60 anos, Mateus Carrieri mostrou o resultado de meses de musculação e esteira e avisou: \"Não quero parecer 20, 30, 40.\"",
+   "fonte": "GazetaWeb e Ativa Notícias, 03/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Envelhecer bem **é sorte de genética**.\"",
+   "texto": "Você olha o pai, o tio, o exame do ano passado, e conclui que o destino já está escrito. Aí o treino vira coisa de quem nasceu com sorte."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você tem medo de **parar de se mexer aos 50**.",
+   "texto": "Um exame alterado ou um caso na família acende o alerta. Você quer envelhecer forte e sente que o tempo está correndo."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "5",
+   "unidade": "kg",
+   "titulo": "a menos de pegada, **16% mais risco**.",
+   "texto": "Num estudo com quase 140 mil adultos de 35 a 70 anos em 17 países, cada 5 kg a menos na força de preensão da mão se associou a 16% mais risco de morte por qualquer causa.",
+   "fonte": "Leong et al., The Lancet (2015)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Deixar tudo para **o fim de semana**.",
+   "texto": "Corrida longa ou treino pesado no sábado cuidam do fôlego e do humor. A força pede estímulo de força ao longo da semana, e sem ele pernas e pegada seguem perdendo terreno."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A força que **carrega a sua rotina**.",
+   "texto": "Subir escada com a mala, levantar o filho, abrir o pote sem pedir ajuda. É essa força que você mantém ou perde, uma semana de cada vez."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "A genética dá a largada. **O treino decide o caminho**.",
+   "texto": "**De quem culpa a genética para quem treina a força que vai usar na velhice.** O processo que ele mostrou, na escala da sua agenda, começa com poucos treinos bem feitos por semana."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu começo medindo **a força que você tem hoje**.",
+   "texto": "Primeiro, avalio força, pegada e rotina. Depois, monto dois ou três treinos de força que cabem na sua agenda real. Por fim, registro a carga e reavalio para você ver a evolução. Se compromisso longo parece muito tempo, a reavaliação mostra o que mudou antes de você decidir continuar.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-04/acervo-1.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Sua força de amanhã **começa nesta semana**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou conversa pelo direct se você mora em outra cidade. Salva este post e marca na agenda o primeiro treino de força.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

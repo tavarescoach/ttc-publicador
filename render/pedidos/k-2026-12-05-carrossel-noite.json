@@ -1,0 +1,128 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-05-carrossel-noite",
+ "data": "2026-12-05",
+ "quando": "2026-12-05T20:00:00-03:00",
+ "tema": "Longevidade",
+ "funil": "fundo",
+ "pauta": "Guia: 30 a 60 minutos de força por semana (Momma 2022) em duas sessões que cabem na agenda",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "rafael",
+  "desejo": "ter a saúde sob controle",
+  "vilao": "a crença de que treino de força exige horas por semana",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Momma e colegas (British Journal of Sports Medicine, 2022): revisão de 16 estudos; 30 a 60 minutos semanais de exercícios de força se associaram a 10% a 20% menos risco de morte por qualquer causa, doença cardiovascular e câncer",
+  "personagem_nome": "Momma",
+  "persona": "rafael",
+  "desejo": "ter a saúde sob controle",
+  "vilao": "a crença de que treino de força exige horas por semana",
+  "problema_externo": "agenda cheia e treino que nunca encaixa",
+  "problema_interno": "chego cansado à tarde e não sobra tempo para nada",
+  "problema_filosofico": "",
+  "causa": "30 a 60 minutos por semana de exercícios de força se associaram a 10% a 20% menos risco de morte por qualquer causa, doença cardiovascular e câncer (Momma 2022)",
+  "erro": "começar com tudo na segunda e sumir em três semanas",
+  "em_jogo": "mais um mês esperando a agenda abrir",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia força e rotina, monta duas ou três sessões curtas com versão para hotel e acompanha a carga",
+  "plano": [
+   "Avaliar força e rotina",
+   "Montar duas ou três sessões curtas na agenda",
+   "Acompanhar a carga e ajustar"
+  ],
+  "sucesso": "de quem espera a agenda abrir para quem tem a saúde sob controle em sessões curtas",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar e marcar os dois horários agora",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Sentir que tem a saúde sob controle, como tem a empresa",
+   "dor": "Cansaço que chega à tarde e atrapalha o trabalho e a família",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  }
+ },
+ "legenda": "Eu prefiro duas sessões de 30 minutos que acontecem a cinco de uma hora que ficam no papel.\n\nUma revisão de 16 estudos publicada no British Journal of Sports Medicine encontrou 10% a 20% menos risco de morte por qualquer causa, doença cardiovascular e câncer em quem fazia de 30 a 60 minutos de exercícios de força por semana.\n\nVocê começa com tudo na segunda e some em três semanas, porque o plano pedia uma hora por dia. O cansaço da tarde ganha, e a saúde que você queria ter sob controle fica para o mês que vem.\n\nCom meus alunos eu avalio força e rotina, monto duas ou três sessões curtas com uma versão para hotel e acompanho a carga. Quando a agenda muda, muda o horário, e o treino continua.\n\nSalva e marca os dois horários agora. Me manda MÉTODO no direct.\n\n#tavarescoach #longevidade #treinodeforca #copacabana #rotina",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "30 a 60 minutos de força **por semana**. Cabe na sua agenda?",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-06/acervo-1.jpg",
+   "foco": "center 40%",
+   "layout": "recorte",
+   "fonte": "Momma et al., Br J Sports Med (2022)",
+   "link_noticia": "https://pubmed.ncbi.nlm.nih.gov/35228201/"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Você acha que força **pede uma hora por dia**.",
+   "texto": "Começa com tudo na segunda, treino longo todo dia. Na terceira semana a agenda aperta e o plano inteiro some."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "60",
+   "unidade": "minutos",
+   "titulo": "de força por semana, **somando as sessões**.",
+   "texto": "Uma revisão de 16 estudos encontrou 10% a 20% menos risco de morte por qualquer causa, doença cardiovascular e câncer em quem fazia de 30 a 60 minutos semanais de exercícios de força.",
+   "fonte": "Momma et al., Br J Sports Med (2022)"
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Cansado à tarde e **sem tempo para nada**.",
+   "texto": "O cansaço chega à tarde e atrapalha o trabalho e a família. Você quer a saúde sob controle, como tem a empresa, e uma hora por dia não existe na sua agenda."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "Passo 1",
+   "titulo": "Duas sessões **de 30 minutos**.",
+   "texto": "Marque dois horários na agenda como se fossem reunião. Se a semana for boa, entra uma terceira. A base são as duas."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Passo 2",
+   "titulo": "Quatro movimentos **que cobrem o corpo**.",
+   "texto": "Um empurrar, um puxar, um agachar e um levantar do chão, como supino, remada, agachamento e terra. Três séries de cada, com carga que você controla."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "Passo 3",
+   "titulo": "Anote a carga **toda vez**.",
+   "texto": "Quando terminar as repetições com folga, suba um pouco o peso na sessão seguinte. Sem registro, você repete o mesmo treino por meses sem perceber."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que muda",
+   "titulo": "Força que cabe **na semana real**.",
+   "texto": "**De quem espera a agenda abrir para quem tem a saúde sob controle em sessões curtas.** O benefício apareceu já nessa faixa de tempo, e acima dela o ganho extra ficou incerto."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu monto o treino **na agenda que você tem**.",
+   "texto": "Primeiro, avalio sua força e sua rotina de viagens e reuniões. Depois, monto duas ou três sessões curtas, com uma versão para hotel quando a agenda muda muito. Por fim, acompanho a carga e ajusto.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-03/acervo-3.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seus dois horários **cabem nesta semana**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou conversa pelo direct se você mora em outra cidade. Salva este post e marca os dois horários agora.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-06-carrossel",
+ "data": "2026-12-06",
+ "quando": "2026-12-06T12:00:00-03:00",
+ "tema": "Longevidade",
+ "funil": "fundo",
+ "pauta": "DonnaJean Wilde, 61, segura prancha por 5 horas depois de começar com o punho quebrado: repetir com critério (ponte, thiago)",
+ "protagonista": {
+  "tipo": "ponte",
+  "persona": "thiago",
+  "desejo": "sentir que sabe o que está fazendo no treino",
+  "vilao": "a crença de que treino bom é treino diferente toda semana",
+  "nivel_consciencia": 4
+ },
+ "narrativa": {
+  "personagem": "DonnaJean Wilde, 61, canadense, começou a fazer prancha há cerca de 15 anos, quando quebrou o punho, porque dava para fazer com gesso; em outubro de 2026 segurou a prancha por 5 horas nos Huntsman World Senior Games, acima do recorde feminino anterior de 4h30min11s (NPR, 12/10/2026; NBC, 18/10/2026; The Guardian, 30/11/2026)",
+  "personagem_nome": "DonnaJean",
+  "persona": "thiago",
+  "desejo": "sentir que sabe o que está fazendo no treino",
+  "vilao": "a crença de que treino bom é treino diferente toda semana",
+  "problema_externo": "carga parada e dor no joelho ou no ombro sem explicação",
+  "problema_interno": "treino há anos e não sei se estou fazendo certo",
+  "problema_filosofico": "",
+  "causa": "em 12 semanas, homens treinados que seguiram o programa de força com supervisão direta levantaram cargas maiores e ganharam mais força no agachamento e no supino do que os que treinaram sozinhos (Mazzetti 2000)",
+  "erro": "trocar de treino toda semana seguindo o vídeo do momento",
+  "em_jogo": "mais um ano treinando sem saber se evolui",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia técnica e dores, monta uma rotina estável de 45 a 60 minutos e corrige a execução por vídeo",
+  "plano": [
+   "Avaliar técnica e dores",
+   "Montar uma rotina estável que caiba na semana",
+   "Corrigir a execução por vídeo e ajustar a carga"
+  ],
+  "sucesso": "de quem copia o treino do momento para quem sabe o que está fazendo e por quê",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para o amigo que troca de treino toda semana",
+  "ficha_persona": {
+   "consciencia": 4,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Sentir que sabe o que está fazendo na academia, sem copiar o cara do lado",
+   "dor": "Medo de se machucar e ter que parar",
+   "erro": "Trocar de treino toda semana seguindo vídeo do momento",
+   "objecao": "Tem treino de graça no YouTube"
+  }
+ },
+ "legenda": "Eu aprendo mais com uma avó de 61 anos segurando prancha do que com qualquer treino novo da semana.\n\nA canadense DonnaJean Wilde começou a fazer prancha há cerca de 15 anos, depois de quebrar o punho, porque era um exercício possível com gesso. Em outubro, aos 61, segurou a posição por 5 horas, acima do recorde feminino anterior. Num estudo com homens já treinados, quem seguiu 12 semanas de treino de força com supervisão terminou com mais força no agachamento e no supino do que quem fez o mesmo programa sozinho.\n\nVocê treina sozinho há anos, troca de treino toda semana seguindo o vídeo do momento e tem medo de se machucar e ter que parar. Sem repetir, não dá para saber se evoluiu.\n\nCom meus alunos eu avalio técnica e dores, monto uma rotina que cabe em 45 a 60 minutos e corrijo a execução por vídeo. Treino de graça no YouTube ajuda a conhecer exercício, mas ele não olha o seu agachamento nem ajusta a sua carga.\n\nManda para o amigo que troca de treino toda semana. Me manda MÉTODO no direct.\n\n#tavarescoach #longevidade #treinodeforca #treinoonline #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "DonnaJean Wilde, 61, segurou a prancha por **5 horas**. O que eu faria depois dos 30?",
+   "pessoa": "DonnaJean Wilde",
+   "foto": "",
+   "foto_reproducao": "https://media.guim.co.uk/c619a7c71e4fd6c8f9487525dcdbdc2f0bb376f6/364_0_3621_2900/1000.jpg",
+   "credito_reproducao": "Foto: Reprodução/The Guardian",
+   "origem_reproducao": "https://www.theguardian.com/lifeandstyle/2026/nov/30/a-new-start-after-60-planking-61-world-record",
+   "fonte": "The Guardian, 30/11/2026",
+   "link_noticia": "https://www.theguardian.com/lifeandstyle/2026/nov/30/a-new-start-after-60-planking-61-world-record",
+   "foco": "center 30%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **treinar sabendo o que faz**.",
+   "texto": "A canadense DonnaJean Wilde começou a fazer prancha há cerca de 15 anos, quando quebrou o punho e precisava de um exercício possível com gesso. Em outubro, aos 61, segurou a posição por 5 horas.",
+   "fonte": "NPR, 12/10/2026; The Guardian, 30/11/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Treino bom é **treino novo**.\"",
+   "texto": "Você abre o celular e sempre aparece um exercício que promete mais. Variar parece progresso, e o básico parece pouco."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Anos treinando e **medo de se machucar**.",
+   "texto": "Você treina sozinho, não sabe se a técnica está certa e sente o joelho ou o ombro reclamar. O medo é ter que parar de vez."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "12",
+   "unidade": "semanas",
+   "titulo": "com supervisão, **mais força no fim**.",
+   "texto": "Homens já treinados seguiram o mesmo programa de força, com e sem supervisão direta. Quem treinou supervisionado levantou cargas maiores e terminou com mais força no agachamento e no supino.",
+   "fonte": "Mazzetti et al., Med Sci Sports Exerc (2000)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Trocar de treino **toda semana**.",
+   "texto": "Seguir o vídeo do momento muda exercício, ordem e carga sem critério. Sem repetir, você não consegue medir se evoluiu, e a dor que aparece fica sem explicação."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Mais um ano **treinando sem saber se evolui**.",
+   "texto": "Enquanto o treino muda toda semana, a carga fica no mesmo lugar e a dúvida sobre a técnica continua. É assim que muita gente desiste antes de ver resultado."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Ela achou o exercício possível **e repetiu**.",
+   "texto": "**De quem copia o treino do momento para quem sabe o que está fazendo e por quê.** Na sua escala, o processo é o mesmo: um plano possível, repetido com critério e ajustado quando o corpo pede."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu monto um plano **para você repetir**.",
+   "texto": "Primeiro, avalio sua técnica e as dores que aparecem. Depois, monto uma rotina que cabe na sua semana e fica igual tempo suficiente para medir. Por fim, você me manda vídeo da execução e eu corrijo. Treino de graça no YouTube não vê o seu joelho; eu vejo.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-09/acervo-3.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu plano começa **pelo que dá para repetir**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online se você mora em outra cidade. Manda este post para o amigo que troca de treino toda semana.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
