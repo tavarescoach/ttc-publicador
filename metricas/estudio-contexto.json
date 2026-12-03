@@ -1,26 +1,26 @@
 {
- "atualizado_em": "2026-12-02T05:00-03:00",
- "seguidores": 9763,
+ "atualizado_em": "2026-12-03T09:38-03:00",
+ "seguidores": 9760,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
-  "alcance": 390,
-  "valor": 9,
-  "taxa": 2.7
+  "alcance": 340,
+  "valor": 7,
+  "taxa": 2.6
  },
  "por_tipo": {
   "CARROSSEL": {
-   "posts": 19,
-   "alcance_medio": 411,
-   "valor_medio": 22.4
+   "posts": 18,
+   "alcance_medio": 393,
+   "valor_medio": 20.2
   },
   "IMAGEM": {
-   "posts": 19,
-   "alcance_medio": 489,
-   "valor_medio": 32.2
+   "posts": 20,
+   "alcance_medio": 426,
+   "valor_medio": 21.9
   },
   "REELS": {
    "posts": 2,
-   "alcance_medio": 322,
+   "alcance_medio": 324,
    "valor_medio": 19.0
   }
  },
@@ -30,27 +30,13 @@
    "titulo": "Vamos para onde? Vamos para onde tudo pode acontecer 💫✨",
    "tipo": "CARROSSEL",
    "quando": "2026-11-25",
-   "alcance": 1341,
-   "views": 3347,
+   "alcance": 1349,
+   "views": 3368,
    "salvos": 2,
    "compart": 1,
    "comentarios": 9,
-   "valor": 208,
-   "taxa": 15.5,
-   "parcial": false
-  },
-  {
-   "id": "18441983464178300",
-   "titulo": "Sauna e recovery em Copacabana é no @tavarescoachtrainingcenter",
-   "tipo": "IMAGEM",
-   "quando": "2026-11-13",
-   "alcance": 1119,
-   "views": 2312,
-   "salvos": 4,
-   "compart": 16,
-   "comentarios": 6,
-   "valor": 189,
-   "taxa": 16.9,
+   "valor": 210,
+   "taxa": 15.6,
    "parcial": false
   },
   {
@@ -58,13 +44,13 @@
    "titulo": "Mar transparente até a coxa, uma pedra enorme no meio da água e um sorriso que saiu sem ensaio.",
    "tipo": "IMAGEM",
    "quando": "2026-11-28",
-   "alcance": 631,
-   "views": 1381,
+   "alcance": 660,
+   "views": 1431,
    "salvos": 2,
    "compart": 1,
    "comentarios": 5,
    "valor": 105,
-   "taxa": 16.6,
+   "taxa": 15.9,
    "parcial": false
   },
   {
@@ -72,13 +58,13 @@
    "titulo": "Hyrox é Hyrox.. eu já participei dessa hive! ⚡️⚡️⚡️",
    "tipo": "IMAGEM",
    "quando": "2026-11-22",
-   "alcance": 781,
-   "views": 1534,
+   "alcance": 789,
+   "views": 1546,
    "salvos": 0,
    "compart": 0,
    "comentarios": 6,
    "valor": 89,
-   "taxa": 11.4,
+   "taxa": 11.3,
    "parcial": false
   },
   {
@@ -86,8 +72,8 @@
    "titulo": "Fim de tarde na praia, com o morro de pedra lá atrás e a onda quebrando nas pedras.",
    "tipo": "IMAGEM",
    "quando": "2026-11-18",
-   "alcance": 526,
-   "views": 1039,
+   "alcance": 527,
+   "views": 1045,
    "salvos": 0,
    "compart": 0,
    "comentarios": 1,
@@ -96,45 +82,31 @@
    "parcial": false
   },
   {
-   "id": "17974148436178058",
-   "titulo": "Packzinho de abs para vocês.",
-   "tipo": "CARROSSEL",
-   "quando": "2026-11-14",
-   "alcance": 484,
-   "views": 1164,
-   "salvos": 5,
-   "compart": 1,
-   "comentarios": 0,
-   "valor": 64,
-   "taxa": 13.2,
-   "parcial": false
-  },
-  {
    "id": "18086962772746141",
    "titulo": "Barriga não some com abdominal nem com dieta de segunda-feira. Some quando a sua semana muda.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-30",
-   "alcance": 786,
-   "views": 1865,
+   "alcance": 807,
+   "views": 1950,
    "salvos": 0,
    "compart": 1,
    "comentarios": 4,
-   "valor": 57,
-   "taxa": 7.3,
-   "parcial": true
+   "valor": 58,
+   "taxa": 7.2,
+   "parcial": false
   },
   {
    "id": "18170616877489875",
    "titulo": "Sexta-feira, Ipanema, o Dois Irmãos lá atrás e o sol de fim de semana chegando.",
    "tipo": "IMAGEM",
    "quando": "2026-11-27",
-   "alcance": 390,
-   "views": 810,
+   "alcance": 393,
+   "views": 814,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 44,
-   "taxa": 11.3,
+   "taxa": 11.2,
    "parcial": false
   },
   {
@@ -164,6 +136,20 @@
    "valor": 20,
    "taxa": 3.1,
    "parcial": false
+  },
+  {
+   "id": "18108884864004611",
+   "titulo": "Neve até a canela, prancha do lado e o sorriso de quem ainda vai cair algumas vezes na descida.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-01",
+   "alcance": 250,
+   "views": 504,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 2,
+   "valor": 20,
+   "taxa": 8.0,
+   "parcial": true
   },
   {
    "id": "18116966822115092",
@@ -198,8 +184,8 @@
    "titulo": "Eu conferindo no espelho se o shape aguenta até os 80.",
    "tipo": "IMAGEM",
    "quando": "2026-11-20",
-   "alcance": 681,
-   "views": 1232,
+   "alcance": 682,
+   "views": 1234,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -208,26 +194,26 @@
    "parcial": false
   },
   {
-   "id": "18137193064738195",
-   "titulo": "Eu não preciso que você treine como o Wolverine, só de dois horários fixos na sua agenda.",
+   "id": "18652922170013630",
+   "titulo": "Platô quase nunca é falta de esforço. É falta de plano.",
    "tipo": "CARROSSEL",
-   "quando": "2026-11-13",
-   "alcance": 581,
-   "views": 1336,
+   "quando": "2026-12-02",
+   "alcance": 391,
+   "views": 852,
    "salvos": 0,
-   "compart": 3,
+   "compart": 2,
    "comentarios": 0,
    "valor": 15,
-   "taxa": 2.6,
-   "parcial": false
+   "taxa": 3.8,
+   "parcial": true
   },
   {
    "id": "18037049903886284",
    "titulo": "Sua postura merece atenção. E sua coluna também! 💪",
    "tipo": "REELS",
    "quando": "2026-11-24",
-   "alcance": 303,
-   "views": 441,
+   "alcance": 307,
+   "views": 448,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
@@ -236,26 +222,12 @@
    "parcial": false
   },
   {
-   "id": "18108884864004611",
-   "titulo": "Neve até a canela, prancha do lado e o sorriso de quem ainda vai cair algumas vezes na descida.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-01",
-   "alcance": 192,
-   "views": 373,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 2,
-   "valor": 14,
-   "taxa": 7.3,
-   "parcial": true
-  },
-  {
    "id": "18148384096589472",
    "titulo": "Eu não tenho nada contra a caneta. Tenho contra a caneta sozinha.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-28",
-   "alcance": 1088,
-   "views": 2321,
+   "alcance": 1102,
+   "views": 2347,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
@@ -268,13 +240,13 @@
    "titulo": "Eu queria que toda mulher que já desistiu na terceira semana visse o que a Ana Castela postou.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-27",
-   "alcance": 374,
-   "views": 680,
+   "alcance": 378,
+   "views": 686,
    "salvos": 0,
    "compart": 2,
    "comentarios": 0,
    "valor": 10,
-   "taxa": 2.7,
+   "taxa": 2.6,
    "parcial": false
   },
   {
@@ -292,18 +264,46 @@
    "parcial": false
   },
   {
+   "id": "18109845650198040",
+   "titulo": "Eu acho caro mesmo é treinar um ano sem saber se saiu do lugar.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-03",
+   "alcance": 142,
+   "views": 296,
+   "salvos": 1,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 9,
+   "taxa": 6.3,
+   "parcial": true
+  },
+  {
    "id": "17958745851334818",
    "titulo": "Eu quero que você termine a caneta mais leve e mais forte, as duas coisas.",
    "tipo": "CARROSSEL",
    "quando": "2026-11-29",
-   "alcance": 256,
-   "views": 522,
+   "alcance": 260,
+   "views": 530,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 8,
    "taxa": 3.1,
    "parcial": false
+  },
+  {
+   "id": "18052262957823731",
+   "titulo": "Eu quero chegar aos 74 com vontade de postar foto antiga. A sua de hoje vai envelhecer bem?",
+   "tipo": "CARROSSEL",
+   "quando": "2026-12-01",
+   "alcance": 435,
+   "views": 842,
+   "salvos": 1,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 7,
+   "taxa": 1.6,
+   "parcial": true
   }
  ]
 }
