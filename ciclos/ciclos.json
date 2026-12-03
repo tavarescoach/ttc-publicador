@@ -1421,5 +1421,138 @@
   },
   "pacote_em": "2026-11-30T15:30-03:00",
   "notas_pacote": "WebFetch indisponível nesta sessão: fatos das notícias conferidos pelo resumo da coleta do Radar e por título de segunda fonte. Estáticos de 01/12 e 02/12 já existiam e foram mantidos. Foto das 20h de 01/12 trocada (selfie sem camisa no espelho da academia) pela acervo-4. D3 sem meme: foto pessoal."
+ },
+ {
+  "id": "c-2026-12-04",
+  "inicio": "2026-12-04",
+  "fim": "2026-12-06",
+  "tema": "Longevidade",
+  "sigla": "LON",
+  "pontuacao": {
+   "LON": 5.514,
+   "EST": 4.585,
+   "EMA": 3.736,
+   "FOR": 3.058,
+   "ESP": 2.953,
+   "GLP": 2.621,
+   "WEA": 1.088,
+   "MEN": 0.68
+  },
+  "excluidos": [
+   "GLP",
+   "EST"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "53781a7ad7e77bbb",
+   "71a75e147dcb7987",
+   "98806716ee918033",
+   "f7f8a66a395772bc",
+   "1733263e953801aa",
+   "02054bb611858a39",
+   "a57bd632dbf068e2",
+   "de9469f7f0416d63",
+   "c518fc3a09d855b0",
+   "2bb88568167945a3",
+   "71f8ad8d30277a5f",
+   "40345e74d52e2e7f",
+   "7e832cd6f9932305",
+   "fa3e50557aab6659"
+  ],
+  "famosos": [
+   {
+    "nome": "Samara Felippo",
+    "noticia_id": "c518fc3a09d855b0",
+    "titulo": "Samara Felippo passa por rejuvenescimento corporal; compare",
+    "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/samara-felippo-passa-por-rejuvenescimento-corporal-video.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-03T01:07:53+00:00",
+    "nota": 70,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/saU6s4JQD-dK1C3CHGGsGEjFr8Q=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/E/g/po1AeOQkiylKCqHN9sLQ/samara.jpg"
+   },
+   {
+    "nome": "Leonardo",
+    "noticia_id": "033e5270dc74c3f6",
+    "titulo": "Leonardo diz que foi difícil ver ator caracterizado de Leandro: 'Coração quase saiu pela boca'",
+    "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/leonardo-fala-como-foi-ver-ator-caracterizado-como-leandro.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-03T14:05:41+00:00",
+    "nota": 15,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/YI45MNXFiKuwqxluc7SuXNlhOsk=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/j/G/TXG4QaSACEHAP1YAU5SQ/befunky-collage-2026-12-03t113531.752.jpg"
+   },
+   {
+    "nome": "Geisy Arruda",
+    "noticia_id": "7dfb951ec63ded0c",
+    "titulo": "Geisy Arruda diz que atende pedidos de conteúdo adulto: 'Como meus namorados'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/geisy-arruda-sobre-produzir-conteudo-adulto-entre-o-sagrado-e-o-profano-existe-uma-mulher-livre.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-03T12:47:16+00:00",
+    "nota": 3,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/O5T4ZI44ASXJJ0GAQTbd7rgsoPM=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/K/e/xtEMXdQVAVcu4VIKUBRQ/befunky-collage-2026-12-03t103734.272.jpg"
+   },
+   {
+    "nome": "Warren Buffett",
+    "noticia_id": "71f8ad8d30277a5f",
+    "titulo": "How Warren Buffett stayed mentally sharp all the way to age 96, according to experts",
+    "link": "https://www.foxnews.com/health/how-warren-buffett-stayed-mentally-sharp-age-96-according-experts",
+    "canal": "Fox News Health",
+    "data": "2026-12-03T10:57:10+00:00",
+    "nota": 52,
+    "pessoa_br": false,
+    "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/warren-buffett-speaking.jpg?ve=1&tl=1"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-04",
+    "quando": "2026-12-04T20:00:00-03:00",
+    "arquivo": "2026-12-04/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-04.jpg",
+    "drive_id": "1PwLjzEsEmJzYETP59A_RVrNCsO_EOznL",
+    "nome": "IMG_7714.JPEG"
+   },
+   {
+    "dia": "2026-12-06",
+    "quando": "2026-12-06T20:00:00-03:00",
+    "arquivo": "2026-12-06/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-06.jpg",
+    "drive_id": "12BPkMXiTI2YZvt2Ejy7nOunV-UOkDg5X",
+    "nome": "IMG_2504.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-04/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-04-acervo-1.jpg",
+    "drive_id": "1nAoeTfGxfceR-TDY_ut_eN5iw7JmehX5",
+    "nome": "IMG_8149.JPEG"
+   },
+   {
+    "arquivo": "2026-12-04/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-04-acervo-2.jpg",
+    "drive_id": "1-gT3MMnokP9g3HGWUVjCIz7Qrh20GuU6",
+    "nome": "IMG_0975.JPEG"
+   },
+   {
+    "arquivo": "2026-12-04/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-04-acervo-3.jpg",
+    "drive_id": "1n7GM78ja34Uqwbt60KuvxOnzF3dIwfv8",
+    "nome": "IMG_2600.JPEG"
+   },
+   {
+    "arquivo": "2026-12-04/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-04-acervo-4.jpg",
+    "drive_id": "1grqpbqLPicH3wOl2GsJHVKWFVqu_NvkP",
+    "nome": "IMG_4002.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-03T15:09-03:00",
+  "status": "escolhido"
  }
 ]
