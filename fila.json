@@ -4724,9 +4724,12 @@
       "2026-12-04/story-0730.png"
     ],
     "legenda": "",
-    "status": "pendente",
+    "status": "publicado",
     "origem": "painel",
-    "tema": "LON"
+    "tema": "LON",
+    "media_id": "18123128111065878",
+    "publicado_em": "2026-12-04T07:31-03:00",
+    "permalink": "https://www.instagram.com/stories/tavarescoach/4044653394505334333"
   },
   {
     "id": "2026-12-04-st-1000",
@@ -4760,6 +4763,54 @@
       "2026-12-04/story-1205.png"
     ],
     "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-05-st-0730",
+    "quando": "2026-12-05T10:30:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-05/story-0730.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-05-st-1000",
+    "quando": "2026-12-05T13:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-05/story-1000.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-05-st-1205",
+    "quando": "2026-12-05T15:05:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-05/story-1205.png"
+    ],
+    "legenda": "",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "LON"
+  },
+  {
+    "id": "2026-12-05-st-2100",
+    "quando": "2026-12-06T00:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-05/story-2100.png"
+    ],
+    "legenda": "Palavra do dia: PEGADA",
     "status": "pendente",
     "origem": "painel",
     "tema": "LON"
