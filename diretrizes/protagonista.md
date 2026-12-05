@@ -127,7 +127,7 @@ a levantar peso, não escrever que ela "trocou o cardio pelo peso").
 **Estático das 7h (pilar Conexão):** foto do personagem e um título que termina no leitor. Sem MÉTODO e sem oferta na arte.
 
 **Legenda (carrossel):**
-1. Primeira linha: opinião do Luan, já virada para o leitor.
+1. Primeira linha: opinião do Luan, já virada para o leitor, sem abrir com "Eu" (auditoria de 05/12/2026).
 2. Um parágrafo com o fato e a Causa.
 3. Um parágrafo com a cena do leitor e o erro.
 4. Um parágrafo com o guia: o que o Luan faz com os alunos.

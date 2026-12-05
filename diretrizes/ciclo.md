@@ -5,13 +5,19 @@ Vale para toda sessão que mexa em pacote, feed, stories ou revisão. Estado da 
 ## Decisões do Luan (24/10/2026)
 - Um tema por ciclo de 3 dias, escolhido por fórmula fixa (abaixo), sem IA.
 - FAM sai do sorteio: a pessoa conhecida do dia vai na capa do carrossel das 12h (desde 26/11/2026 o estático não usa famoso; veja `estatico.md`). Concorrem 8 temas: FOR, EMA, EST, ESP (centrais) e GLP, LON, MEN, WEA (cruzados).
-- 20h: carrossel no dia 2 do ciclo; foto pessoal nos dias 1 e 3.
+- 20h: ~~carrossel no dia 2 do ciclo~~ (fora desde 05/12/2026); foto pessoal nos dias 1, 2 e 3 (meme no D3).
 - Stories: desde 26/11/2026 valem os stories v3 (abertura 7h30, virada 10h, post novo 12h05, resultado 13h, convite 21h; bloco v3 de diretrizes/stories.md). A tabela abaixo (6h, 8h, 10h, 12h30) é o modelo v2, só para voltar atrás.
 - (v2) Stories automáticos novos (6h, 8h, 10h, 12h30) substituem os automáticos antigos. Stories com sticker (enquete, caixinha, quiz) viram opcionais na Tela Hoje: nada trava se o Luan não postar.
 - Reels suspensos (sem editor de vídeo).
 - Publicação sem aprovação prévia: o que passa na revisão entra agendado; o Luan só veta. Isso inclui temas de saúde (GLP-1, hormônio, suplemento, lesão, saúde mental), com a revisão de saúde mais rígida (abaixo).
 - Foto de terceiros só com licença que permite uso comercial (Wikimedia Commons CC BY, CC BY-SA ou domínio público). Sem foto liberada, a arte sai tipográfica.
 - Dados de saúde: só afirmações defensáveis, baseadas em evidência, com fonte.
+
+## Decisões do Luan (05/12/2026, auditoria; detalhes em diretrizes/conteudo.md, "Grade e conversão")
+- Feed com 3 posts por dia, sempre: 07h estático (ou Dor → Movimento no dia dele) · 12h carrossel · 20h foto pessoal ou meme.
+- Carrossel das 20h do D2 saiu: o D2 também tem foto pessoal (`foto_dias` [1, 2, 3] em `ciclo/config.json`; o meme do D3 ocupa a foto do D3).
+- Estático só com foto do Luan, às 07h. Capa do carrossel de notícia com o famoso. Legenda de estático e carrossel sem abrir com "Eu"; convite com motivo.
+- Alarme: a faixa de saúde do painel avisa quando hoje (ou amanhã, depois das 18h) não tem 3 posts de feed.
 
 ## Decisões do Luan (02/11/2026, diretrizes/conteudo.md)
 - Pilares: 07h conexão (famoso brasileiro), 12h autoridade (carrossel com "o que eu faço" e foto do Luan), 20h desejo (foto pessoal ou meme).
@@ -51,12 +57,12 @@ Escolha, nesta ordem:
 | Hora | Formato | Aponta para | Saída |
 |---|---|---|---|
 | 06:00 | Story: time-lapse de trabalho + frase de bom dia | respostas | auto |
-| 07:00–11:00 | Estático v2 (`estatico.md`): ideia completa da ficha da persona, sem famoso e sem chamar o carrossel; horário decidido pelo engajamento | — | auto |
+| 07:00 | Estático v2 (`estatico.md`): ideia completa da ficha da persona, foto do Luan, sem famoso e sem chamar o carrossel. No dia do Dor → Movimento, ele ocupa este horário | — | auto |
 | 08:00 | Story: arte do post das 7h + "post novo no perfil" | post das 7h | auto (compartilhar pelo app é opcional) |
 | 10:00 | Story: time-lapse de treino + CTA MÉTODO | direct | auto |
 | 12:00 | Carrossel Decodificado (diretrizes/carrossel.md) | — | auto |
 | 12:30 | Story: capa do carrossel + "deslize no perfil" | carrossel | auto |
-| 20:00 | Dia 2: carrossel · dia 1: foto pessoal · dia 3: meme (ou foto pessoal) | — | auto |
+| 20:00 | Dias 1 e 2: foto pessoal · dia 3: meme (ou foto pessoal). Carrossel à noite saiu em 05/12/2026 | — | auto |
 
 Robô de publicação roda aos :07 e :37: o story das 6h sai às 6h07.
 
@@ -85,7 +91,7 @@ Rotação dos time-lapses:
 - Barrou: card em "Precisa de você" com o motivo.
 
 ## 6. Pacote do ciclo
-Tarefa agendada única (substitui o pacote de sábado), todo dia às 15h07. Se não é véspera de ciclo em `ciclos/ciclos.json`, encerra. Na véspera, escreve os 3 dias de uma vez: 3 estáticos, 4 carrosséis, 2 legendas de foto, textos dos stories, `render/fontes/` de cada peça. Tudo com `tema`.
+Tarefa agendada única (substitui o pacote de sábado), todo dia às 15h07. Se não é véspera de ciclo em `ciclos/ciclos.json`, encerra. Na véspera, escreve os 3 dias de uma vez: 3 estáticos (menos os dias de Dor → Movimento), 3 carrosséis, 2 legendas de foto + meme, textos dos stories, `render/fontes/` de cada peça. Tudo com `tema`.
 
 ## Implementação
 - [x] Etapa 1: especificação (este arquivo).

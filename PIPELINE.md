@@ -237,17 +237,17 @@ Escreve o conteúdo dos 3 dias do ciclo temático (diretrizes/ciclo.md). Ningué
      última linha vermelha com o desfecho), passa nos dois testes (vale sozinha; o leitor se reconhece ou manda para
      alguém), uma ideia só, vilão é crença ou hábito, nada de número com prazo. Comece pelo banco da seção 13 do doc ou
      escreva uma nova a partir da ficha da persona; não repita frase usada nos últimos 10 ciclos.
-     Foto: do `acervo` do Luan ou de banco, escura, ligada ao assunto da frase (URL do bucket, como no slide 9). Nunca
-     a foto do famoso. Horário (seção 9 do doc): janela 06h–11h; até a escolha do padrão, alterne 07:00, 09:00 e 11:00
-     pelos dias do ciclo. Se o estático cair às 11:00, o carrossel do dia vai para 12:30.
+     **Foto: só do Luan, com o rosto visível** (auditoria de 05/12/2026): `acervo` ou `fotos` do ciclo (URL do bucket,
+     como no slide 9) ou `drive:<id>`, nunca foto de banco nem de aluno sem autorização, nunca a foto do famoso, e
+     diferente das outras peças do ciclo. **Horário: sempre 07:00.** No dia do Dor → Movimento não há estático.
      Pedido: `{"formato": "estatico_v2", "id", "data", "quando", "tema", "funil": "topo", "pauta" (a frase inteira),
      "funcao": "dor|erro|crenca|objecao|valor", "persona", "campo_ficha" (item da ficha, palavra por palavra),
      "angulo_complementar" (o que ele diz que o carrossel do dia não diz), "frase_branca" (até 3 linhas, com \n),
-     "frase_vermelha" (última linha), "foto", "foco", "legenda"}`. Legenda: 1ª linha opinião do Luan, Cena, Causa (com
-     fonte se for afirmação científica), Movimento, CTA de transição + "me manda <PALAVRA> no direct" (palavra ligada ao
-     tema, nunca MÉTODO) + 3 a 5 hashtags.
-   - **Dor → Movimento (extra, desde 26/11/2026, `diretrizes/dor-movimento.md`):** fora do ciclo, de manhã, em dias
-     úteis alternados (`d-<dia>-<tema>`, `"formato": "dor_movimento"`). Tela dividida: dor em cima, movimento embaixo,
+     "frase_vermelha" (última linha), "foto", "foco", "legenda"}`. Legenda: 1ª linha voz do Luan sem abrir com "Eu", Cena, Causa
+     (com fonte se for afirmação científica), Movimento, CTA de transição + "me manda <PALAVRA> no direct que…" com o
+     motivo (palavra ligada ao tema, nunca MÉTODO) + 3 a 5 hashtags.
+   - **Dor → Movimento (desde 26/11/2026, `diretrizes/dor-movimento.md`):** às 07:00 no lugar do estático (05/12/2026:
+     nunca como 4º post do dia), em dias úteis alternados (`d-<dia>-<tema>`, `"formato": "dor_movimento"`). Tela dividida: dor em cima, movimento embaixo,
      6 a 8 pares + guia + CTA. **Só fotos do acervo com `dor_movimento: "ok"` em `acervo/tags.json`** (rosto visível,
      original com 1080 px ou mais, nítida), sempre como `drive:<id>`. A revisão barra foto sem rosto, rosto cortado ou
      coberto, foto ampliada e rosto sem nitidez.
@@ -268,18 +268,17 @@ Escreve o conteúdo dos 3 dias do ciclo temático (diretrizes/ciclo.md). Ningué
      uma foto do `acervo` do ciclo (abra as `previa` com Read, escolha a que combina e use
      `https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/<arquivo>`). Nunca a mesma foto do
      acervo em dois posts do ciclo.
-   - **Carrossel 20h** do D2 (`k-<D2>-carrossel-noite`, quando 20:00): outro ângulo do tema (guia, aplicação, objeção),
-     falando com a mesma persona do D2 em "você", Cena → Causa → Movimento e slide do guia com foto do Luan. Se partir de
-     outra notícia, segue o Formato Protagonista completo.
+   - ~~Carrossel 20h do D2~~: saiu da grade em 05/12/2026 (mediana 211). O D2 tem foto pessoal às 20h. A revisão barra
+     carrossel marcado a partir das 18h.
    - **Meme 20h** do D3 (`k-<D3>-meme`, no lugar da foto pessoal do D3): frase de situação de treino com até 8 palavras,
      de preferência ecoando a notícia do ciclo; foto do `acervo` com a expressão certa (URL do bucket como acima).
      Pedido: `{"formato": "meme", "id", "data", "quando": "<D3>T20:00:00-03:00", "tema", "pauta", "frase", "foto",
-     "foco" (opcional), "legenda"}`. Legenda: 1 linha de humor + 1–2 de ensinamento + "Me manda MÉTODO no direct." +
-     3 hashtags. Sem foto adequada no acervo, faça a foto pessoal do D3 no lugar.
-   - **Foto pessoal 20h** do D1 (e do D3 se não houver meme) (`k-<dia>-foto`): use `fotos` do ciclo. Sem camisa: só em
+     "foco" (opcional), "legenda"}`. Legenda: 1 linha de humor + 1–2 de ensinamento + "Me manda MÉTODO no direct que…"
+     com o motivo + 3 hashtags. Sem foto adequada no acervo, faça a foto pessoal do D3 no lugar.
+   - **Foto pessoal 20h** do D1, do D2 (e do D3 se não houver meme) (`k-<dia>-foto`): use `fotos` do ciclo. Sem camisa: só em
      contexto de vida (praia, viagem, natureza) e no máximo uma vez por ciclo; se vier outra, troque por uma do `acervo`. Abra a `previa` com Read e escreva a
      legenda: 2 a 4 linhas curtas, só o que a foto mostra (não invente lugar, aluno nem história), a ligação com o
-     tema do ciclo, "Me manda MÉTODO no direct." e 3 hashtags. Pedido: `{"formato": "foto", "id", "data", "quando",
+     tema do ciclo, "Me manda MÉTODO no direct que…" com o motivo (o que a pessoa recebe) e 3 hashtags. Pedido: `{"formato": "foto", "id", "data", "quando",
      "arquivo", "tema", "pauta", "legenda"}`.
    - Escreva `render/fontes/<id>.json` para estáticos e carrosséis (diretrizes/carrossel.md, seção Fontes).
    - Stories (v3, desde 26/11/2026): escreva o plano de cada dia do ciclo em `ciclos/stories/<dia>.json` (formato e
@@ -287,6 +286,9 @@ Escreve o conteúdo dos 3 dias do ciclo temático (diretrizes/ciclo.md). Ningué
      sem "Hoje:"), virada com artigo verificado (DOI ou PubMed), resultado com critério mensurável. O robô "Preparar
      stories" monta as 5 telas sozinho às 18h da véspera. Sem plano, só sai o Post novo.
 4. Rode `python render/revisar.py render/pedidos/<id>.json` em cada pedido e corrija todo "problema".
+   Desde 05/12/2026 (auditoria, `revisar_auditoria_1205`) barra também: estático sem foto do Luan, sem rosto ou fora
+   das 07:00; legenda de estático, carrossel ou Dor → Movimento abrindo com "Eu"; convite "Me manda <PALAVRA> no
+   direct." sem motivo; carrossel marcado a partir das 18h; capa do carrossel do ciclo sem `pessoa`.
    Desde 28/11/2026 a revisão também barra (seção 10 de `diretrizes/protagonista.md`): carrossel do ciclo
    sem `protagonista`, `narrativa` ou `ficha_persona`; item da ficha fora da persona; personagem em mais de 3 slides;
    nenhum "você" nos slides 2 a 4; slide 9 sem foto do Luan; promessa com número e prazo nos slides 8 a 10; fala de

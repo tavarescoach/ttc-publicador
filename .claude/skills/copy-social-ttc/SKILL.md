@@ -15,7 +15,8 @@ Leia `diretrizes/conteudo.md`. Em resumo:
 - **Pilares:** todo post serve a um de três: conexão (famoso brasileiro com o mesmo problema do leitor), autoridade (ciência + o que o Luan aplica com os alunos) ou desejo (saúde, resultado, corpo bonito).
 - **Voz:** informal no gancho e na legenda, do jeito que o Luan fala; gíria e humor liberados ("Eita ferro", "Confia, pae", "meti o shape"). "Calma = autoridade" passa a valer só para o miolo técnico.
 - **Gancho:** nome conhecido + fato concreto + vontade de saber o resto. Nada abstrato ou de estudo sem personagem.
-- **Legenda:** a 1ª linha é opinião do Luan, em primeira pessoa.
+- **Legenda:** a 1ª linha é a voz e a opinião do Luan, mas não abre com "Eu" (auditoria de 05/12/2026: mediana 224 × 408). Abra com a cutucada, uma pergunta, o fato do famoso ou o contraste. "Eu…" só na foto pessoal e no meme.
+- **Convite:** nunca "Me manda MÉTODO no direct." seco; diga o que a pessoa recebe ("…que eu te digo por onde começar na sua rotina").
 - **Meme:** frase de até 8 palavras; o porquê vai na legenda.
 - Os vícios de IA da seção 4 continuam proibidos no miolo.
 

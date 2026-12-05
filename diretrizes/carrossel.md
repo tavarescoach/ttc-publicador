@@ -54,7 +54,7 @@ com os alunos, com foto dele do acervo (autoridade) → o resultado possível (d
 - A capa é editorial: nada de MÉTODO, oferta ou logo em posição de parceria. Nunca sugerir que a pessoa usa ou recomenda o método. Sem montagem nem filtro que altere o corpo. Sobre corpo e saúde da pessoa, só o que a notícia afirmou. Notícia negativa: tom informativo e passa pelo Luan. Menor de idade nunca vai na capa.
 
 ## Legenda
-1ª linha: opinião do Luan em primeira pessoa (v2), diferente da capa; "Decodificando [tema]." pode abrir quando o caso for uma história. Depois 2 parágrafos curtos com os fatos + 1 parágrafo de lição + CTA do funil + "Me manda MÉTODO no direct." + 3–5 hashtags (nicho e bairro).
+1ª linha: voz do Luan, diferente da capa e **sem abrir com "Eu"** (05/12/2026: cutucada, pergunta ou fato do famoso); "Decodificando [tema]." pode abrir quando o caso for uma história. Depois 2 parágrafos curtos com os fatos + 1 parágrafo de lição + CTA do funil + "Me manda MÉTODO no direct que…" com o motivo + 3–5 hashtags (nicho e bairro).
 
 ## Fontes (aparecem no painel, na janela do conteúdo)
 Junto com o pedido, escreva `render/fontes/<id>.json` (mesmo id do pedido) com TODAS as referências usadas, com link clicável:

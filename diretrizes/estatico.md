@@ -32,24 +32,27 @@ A persona alterna por ciclo (Rafael, Thiago; variação feminina em ~30% dos cic
 - Nada de número com prazo, aluno inventado, alarme de saúde ou escassez falsa. Sem travessão.
 - Voz informal liberada (é o gancho do post).
 
+## Foto e horário (auditoria de 05/12/2026)
+- **Só foto do Luan, com o rosto visível**, do acervo (`midia/<dia>/acervo-N.jpg`, `foto-pessoal.jpg` do ciclo ou `drive:<id>`). Foto de banco, de costas, sem rosto ou de aluno sem autorização barra. Os 7 estáticos v2 sem rosto fizeram mediana 87; o único com o Luan, 530.
+- **Sempre às 07:00.** O teste de 07h/09h/11h terminou: 09h e 11h fizeram mediana 82.
+- No dia do Dor → Movimento, ele ocupa as 07h e não há estático.
+
 ## Arte (padrão aprovado: post "ERRO")
 - Fade da foto para o marinho #07112A (27/11/2026), igual às capas do carrossel; nunca para preto puro.
 
-Modelo `render/estatico-v2.html`, 1080×1350: foto de fundo inteira (escura, azul-marinho, ligada ao assunto; do
-acervo ou de banco), logo LT no alto à esquerda, bloco no terço inferior com traço vermelho, etiqueta da função,
+Modelo `render/estatico-v2.html`, 1080×1350: foto de fundo inteira (do Luan, com o rosto; o fade escurece a parte
+de baixo), logo LT no alto à esquerda, bloco no terço inferior com traço vermelho, etiqueta da função,
 linhas brancas em Roboto Condensed e a última linha em vermelho; @tavarescoach no rodapé. A fonte se ajusta sozinha
 para caber. Referência no Canva: "Estáticos v2 — 6 exemplos (padrão ERRO)" (DAHcD3ZeCV0).
 
 ## Legenda
 
-1ª linha: opinião do Luan. Depois Cena, Causa (com fonte se for afirmação científica), Movimento. Fecha com CTA de
-transição ("salva…", "manda para…") + "me manda <PALAVRA> no direct" (palavra ligada ao tema, nunca MÉTODO) + 3 a 5 hashtags.
+1ª linha: voz do Luan, sem abrir com "Eu" (05/12/2026). Depois Cena, Causa (com fonte se for afirmação científica), Movimento. Fecha com CTA de
+transição ("salva…", "manda para…") + "me manda <PALAVRA> no direct que…" com o motivo (palavra ligada ao tema, nunca MÉTODO) + 3 a 5 hashtags.
 
 ## Horário
 
-Janela 06h–11h. Fase de teste: alternar 07:00, 09:00 e 11:00 por 3 ciclos (9 estáticos). O horário com mais
-salvamentos + compartilhamentos por mil de alcance vira o padrão; reavaliar todo mês. Estático às 11:00 empurra o
-carrossel do dia para 12:30.
+07:00 fixo desde 05/12/2026 (fim do teste de horário: 07h mediana 267, 09h e 11h mediana 82).
 
 ## Pedido
 
@@ -65,7 +68,8 @@ carrossel do dia para 12:30.
 
 Barra: campo obrigatório vazio, função fora da lista, sem foto, frase com mais de 12 palavras, referência a outro post
 ("veja", "às 12h", "no próximo post", "arrasta", "no carrossel"), MÉTODO na arte ou na legenda, número com prazo na
-frase, famoso no pedido. Avisa: frase com duas ideias.
+frase, famoso no pedido. Desde 05/12/2026 (`revisar_auditoria_1205`): foto que não é do Luan, foto sem rosto ou de
+aluno sem autorização, horário diferente de 07:00, legenda abrindo com "Eu", convite sem motivo. Avisa: frase com duas ideias.
 
 ## Medição
 

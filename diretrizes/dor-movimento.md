@@ -5,10 +5,10 @@ Aprovado pelo Luan em 26/11/2026. Versão completa, com o banco de pares e o his
 Revisão: `revisar_dor_movimento` em `render/revisar.py` e `render/foto_qualidade.py`.
 
 ## Onde entra
-- Publicação **extra**, fora do ciclo de 3 dias. Não substitui o estático nem o carrossel das 12h.
+- Desde 05/12/2026 (auditoria): **não é mais um 4º post.** Nos dias dele, ocupa as **07h no lugar do estático**
+  (o feed fica com 3 posts: Dor → Movimento 07h · carrossel 12h · foto ou meme 20h). Foi o melhor formato do robô
+  no período 20/11–04/12 (3 posts, mediana 433, o único seguidor).
 - Dias úteis alternados: semana A segunda, quarta e sexta; semana B terça e quinta.
-- Manhã, a pelo menos 90 min do estático e do carrossel das 12h. Durante o teste de horário do estático:
-  estático 7h → extra 9h; estático 9h → extra 7h; estático 11h → extra 7h30.
 - Teste de 3 semanas: salvamentos + compartilhamentos por mil de alcance, seguidores e palavra no direct.
 
 ## Conteúdo
@@ -58,7 +58,7 @@ corrigido à mão para `perfil` ou `costas` (costas bloqueia).
              "foto_dor": "drive:<id>", "foto_movimento": "drive:<id>"}],
   "guia": {"titulo": "Barriga não sai", "titulo_vermelho": "no improviso.", "texto": "No TTC, …", "foto": "drive:<id>"},
   "cta": {"titulo": "Quer isso com", "titulo_vermelho": "plano e direção?", "texto": "…", "palavra": "MÉTODO", "foto": "drive:<id>"},
-  "legenda": "opinião do Luan\n\npar + causa (com fonte)…\n\no que eu faço com os alunos\n\nSalva pra usar essa semana. Me manda MÉTODO no direct.\n#…"
+  "legenda": "opinião do Luan\n\npar + causa (com fonte)…\n\no que eu faço com os alunos\n\nSalva pra usar essa semana. E me manda MÉTODO no direct que eu monto o primeiro passo com você.\n#…"
 }
 ```
 Teste local: `python render/render.py <pedido>.json --local` (gera os PNGs em `render/_saida/` e a revisão, sem subir nada).

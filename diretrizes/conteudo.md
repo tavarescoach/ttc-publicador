@@ -16,6 +16,16 @@ Isso leva à venda (MÉTODO no direct).
 - Notícia de famoso dá alcance mas não seguidor quando o Luan não aparece (Simone Mendes: 12 mil visualizações, 1 seguidor).
 - O que trouxe seguidor foi o Luan na foto (carrossel da Bahia: 242 seguidores, 74 toques no link).
 
+## Grade e conversão (auditoria de 05/12/2026, aprovada pelo Luan)
+Números do período 20/11–04/12 no doc "Auditoria do Instagram @tavarescoach — 05/12/2026" (Claude Docs).
+- **3 posts de feed por dia, nem mais nem menos:** 07h estático (ou Dor → Movimento no dia dele) · 12h carrossel · 20h foto pessoal ou meme. O robô "Sincronizar painel" mostra alerta na faixa de saúde quando hoje (ou amanhã, depois das 18h) não tem 3.
+- **Estático só com foto do Luan, com o rosto, às 07h.** Foto de banco sem rosto fez mediana 87 em 7 posts; o único com o Luan, 530. Às 09h e 11h, mediana 82.
+- **Carrossel da noite saiu da grade** (mediana 211): 20h é foto pessoal ou meme todos os dias.
+- **Capa do carrossel de notícia leva o famoso** (mediana 380 × 217 com o Luan na capa). O Luan aparece no slide 9 e brilha na foto das 20h.
+- **Legenda:** 1ª linha da legenda: voz e opinião do Luan, **sem abrir com "Eu"** (auditoria de 05/12/2026): abre com a cutucada, uma pergunta, o fato do famoso ou o contraste. "Eu…" só na foto pessoal e no meme.
+- **Convite com motivo: "Me manda MÉTODO no direct" sozinho não vale; diga o que a pessoa recebe ("…que eu te digo por onde começar na sua rotina").**
+- A revisão (`render/revisar.py`, `revisar_auditoria_1205`) barra tudo isso.
+
 ## Os três pilares no ciclo de 3 dias
 | Pilar | Formato | Entrega |
 |---|---|---|
@@ -34,7 +44,8 @@ Arco do carrossel: famoso (conexão) → o que a ciência diz → o que eu faço
 
 ## 2. Texto
 - Voz informal no gancho e na legenda, como o Luan fala ("Eita ferro", "Confia, pae", "meti o shape"): gíria e humor liberados. O miolo continua informativo, com fonte.
-- 1ª linha da legenda é uma opinião do Luan, em primeira pessoa, não um resumo da notícia.
+- 1ª linha da legenda: voz e opinião do Luan, **sem abrir com "Eu"** (auditoria de 05/12/2026): abre com a cutucada, uma pergunta, o fato do famoso ou o contraste. "Eu…" só na foto pessoal e no meme. Nunca um resumo da notícia.
+- Convite com motivo: "Me manda MÉTODO no direct" sozinho não vale; diga o que a pessoa recebe ("…que eu te digo por onde começar na sua rotina").
 - Continuam proibidos: os vícios de IA da skill copy-social-ttc (seção 4), promessa com prazo, culpa, escassez falsa.
 
 ## 3. Gancho
@@ -63,7 +74,7 @@ Arco do carrossel: famoso (conexão) → o que a ciência diz → o que eu faço
 - **Até 8 palavras** na frase (leitura em 2 segundos). O contexto, o porquê e a ciência ficam na legenda.
 - Exemplos: "Aluno na segunda: 'comi pouco no churrasco'" · "Eu lendo o LDL do marido da Simone" · "Eu vendo aluno pular o dia de perna".
 - Uma vez por ciclo, no lugar de uma das fotos pessoais das 20h. Pode ecoar a notícia do ciclo.
-- Legenda: 1 linha de humor + 1 a 2 linhas de ensinamento + "Me manda MÉTODO no direct." + 3 hashtags.
+- Legenda: 1 linha de humor + 1 a 2 linhas de ensinamento + "Me manda MÉTODO no direct que…" (com o motivo) + 3 hashtags.
 
 ## Público e anúncios
 - Correção prática atrai o homem-alvo (92% homens, 73% entre 25 e 44). A mulher 30–50 quase não aparece: toda semana, pelo menos uma pauta pensada para ela.

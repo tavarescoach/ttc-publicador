@@ -137,6 +137,35 @@ def checar_fila():
             "proximo": resumo(proximos[0] if proximos else None)}
 
 
+def checar_grade():
+    """Grade de 3 posts de feed por dia (decisão do Luan em 06/11; alarme pedido na auditoria de 05/12/2026).
+
+    Hoje sempre; amanhã a partir das 18h (o pacote do ciclo sai às 15h07). Dia com menos ou mais de 3 vira alerta.
+    """
+    with open(os.path.join(PASTA, "fila.json"), encoding="utf-8") as f:
+        fila = json.load(f)
+    def dia(i):
+        try:
+            return dt.datetime.fromisoformat(i["quando"]).astimezone(BRT).date()
+        except (KeyError, ValueError, TypeError):
+            return None
+    feed = [i for i in fila if i.get("tipo") != "STORY" and i.get("status", "pendente") in ("pendente", "publicado")]
+    hoje = AGORA.date()
+    dias = [hoje] + ([hoje + dt.timedelta(days=1)] if AGORA.hour >= 18 else [])
+    itens, ruins = [], []
+    for d in dias:
+        n = sum(1 for i in feed if dia(i) == d)
+        itens.append({"dia": d.isoformat(), "posts": n})
+        if n != 3:
+            ruins.append(f"{d:%d/%m} com {n}")
+    if ruins:
+        msg = "Grade fora de 3 posts: " + ", ".join(ruins) + ". Confira o pacote do ciclo."
+        print(f"::warning::{msg}")
+    else:
+        msg = "Grade ok: " + ", ".join(f"{i['dia'][8:]}/{i['dia'][5:7]} com 3" for i in itens) + "."
+    return {"ok": not ruins, "msg": msg, "itens": itens}
+
+
 def enviar(status):
     url = os.environ.get("SUPABASE_URL", "").rstrip("/")
     key = os.environ.get("SUPABASE_SERVICE_KEY", "")
@@ -154,7 +183,8 @@ def enviar(status):
 
 def main():
     partes = {}
-    for nome, fn in (("pacote", checar_pacote), ("robos", checar_robos), ("token", checar_token), ("fila", checar_fila)):
+    for nome, fn in (("pacote", checar_pacote), ("robos", checar_robos), ("token", checar_token), ("fila", checar_fila),
+                     ("grade", checar_grade)):
         try:
             partes[nome] = fn()
         except Exception as e:

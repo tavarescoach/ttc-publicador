@@ -179,6 +179,11 @@ def main():
                   "seguindo": p.get("follows_count"), "posts": p.get("media_count")},
         "posts": posts(), "diario": diario(), "publico": publico(), "avisos": avisos,
     }
+    try:  # link da bio (auditoria de 05/12/2026: cliques no link caíram 90% com visitas caindo 39%)
+        b = api("me", fields="website,biography")
+        dados["conta"].update(website=b.get("website"), bio=b.get("biography"))
+    except Exception as e:
+        avisos.append(f"link da bio não lido: {e}")
     os.makedirs(SAIDA, exist_ok=True)
     for nome in (AGORA.date().isoformat() + ".json", "ultimo.json"):
         with open(os.path.join(SAIDA, nome), "w", encoding="utf-8") as f:
