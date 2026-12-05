@@ -326,6 +326,11 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
                 avisos.append("Três slides seguidos com o mesmo fundo.")
                 break
 
+    # Auditoria de 05/12/2026 (diretrizes/conteudo.md, seção "Grade e conversão"): grade de 3, abertura, convite
+    pr, av = revisar_auditoria_1205(p, legenda, q)
+    problemas += pr
+    avisos += av
+
     # Formato Protagonista e ficha da persona (diretrizes/protagonista.md, seção 10)
     pr, av = revisar_protagonista(p)
     problemas += pr
@@ -359,6 +364,90 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
         "quando": quando,
         "revisado_em": agora.isoformat(timespec="minutes"),
     }
+
+
+FORMATOS_SEM_CARROSSEL = {"foto", "meme", "reels", "estatico", "estatico_v2", "dor_movimento"}
+HORA_ESTATICO = 7  # 09h e 11h: mediana 82 de alcance (auditoria de 05/12/2026)
+HORA_NOITE = 18  # carrossel a partir daqui é o "carrossel da noite", fora da grade desde 05/12/2026
+CONVITE_SECO = re.compile(r"^(?:e\s+)?(?:me\s+)?manda\s+\S+\s+no\s+direct[.!]?$", re.I)
+FOTO_LUAN = re.compile(r"(?:^drive:[\w-]+$|/midia/\d{4}-\d{2}-\d{2}/(?:acervo-\d+|foto-pessoal)\.jpg$)")
+ID_CARROSSEL_CICLO = re.compile(r"^k-\d{4}-\d{2}-\d{2}-carrossel$")
+
+
+def _tags_da_foto(foto, raiz=None):
+    """Etiquetas de acervo/tags.json da foto do bucket (via ciclos/ciclos.json) ou de drive:<id>. {} se não achar."""
+    raiz = raiz or os.path.dirname(AQUI)
+    try:
+        tags = json.load(open(os.path.join(raiz, "acervo", "tags.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if foto.startswith("drive:"):
+        return tags.get(foto.split(":", 1)[1]) or {}
+    arq = foto.split("/midia/", 1)[-1]
+    try:
+        ciclos = json.load(open(os.path.join(raiz, "ciclos", "ciclos.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    for c in ciclos:
+        for a in (c.get("acervo") or []) + (c.get("fotos") or []):
+            if a.get("arquivo") == arq:
+                return tags.get(a.get("drive_id")) or {}
+    return {}
+
+
+def revisar_auditoria_1205(p, legenda, q):
+    """Regras da auditoria de 05/12/2026, aprovadas pelo Luan no mesmo dia. Devolve (problemas, avisos).
+
+    1. Estático só com foto do Luan (acervo), com rosto, às 07h. Foto de banco sem rosto: mediana 87 em 7 posts.
+    2. Legenda de estático, carrossel e Dor → Movimento não abre com "Eu" (mediana 224 × 408 das outras aberturas).
+       Foto pessoal e meme podem.
+    3. O convite tem motivo: "Me manda MÉTODO no direct." sozinho barra; diga o que a pessoa ganha ao mandar.
+    4. Carrossel não sai à noite (mediana 211); 20h é foto pessoal ou meme.
+    5. Capa do carrossel de notícia do ciclo leva a pessoa conhecida (famoso 380 × Luan 217 de mediana).
+    """
+    out, av = [], []
+    formato = p.get("formato")
+    if formato == "reels" or str(p.get("id", "")).startswith(("teste", "e-teste")):
+        return out, av
+    # 1. estático com o Luan, às 07h
+    if formato == "estatico_v2":
+        foto = str(p.get("foto") or "")
+        if foto and not FOTO_LUAN.search(foto):
+            out.append("Estático sem foto do Luan: use uma foto do acervo dele com o rosto visível "
+                       "(midia/<dia>/acervo-N.jpg, foto-pessoal.jpg ou drive:<id>), nunca foto de banco.")
+        elif foto:
+            t = _tags_da_foto(foto)
+            if t.get("aluno") and not t.get("autorizado"):
+                out.append("Foto do estático com aluno sem autorização registrada.")
+            if t.get("rosto") in ("sem_rosto", "costas"):
+                out.append("Foto do estático sem o rosto do Luan.")
+            if t.get("evitar"):
+                out.append("Foto do estático marcada como \"evitar\" no acervo.")
+        if q and q.astimezone(BRT).hour != HORA_ESTATICO:
+            out.append(f"Estático às {q.astimezone(BRT):%H:%M}: desde 05/12/2026 o estático sai às 07:00.")
+    # 2. abertura sem "Eu" (estático, carrossel e Dor → Movimento)
+    if formato not in ("foto", "meme"):
+        primeira = next((l.strip() for l in legenda.splitlines() if l.strip()), "")
+        if re.match(r"^eu\b", primeira, re.I):
+            out.append("Legenda abrindo com \"Eu…\": abra com a cutucada, uma pergunta, o fato do famoso ou o "
+                       "contraste (\"Eu…\" fica para a foto pessoal e o meme).")
+    # 3. convite com motivo
+    for frase in re.split(r"(?<=[.!?])\s+|\n+", legenda):
+        if CONVITE_SECO.match(frase.strip()):
+            out.append(f"Convite sem motivo (\"{frase.strip()}\"): diga o que a pessoa recebe ao mandar a palavra "
+                       "(ex.: \"Me manda MÉTODO no direct que eu te digo por onde começar na sua rotina.\").")
+            break
+    # 4. carrossel da noite
+    carrossel = formato not in FORMATOS_SEM_CARROSSEL
+    if carrossel and q and q.astimezone(BRT).hour >= HORA_NOITE:
+        out.append(f"Carrossel às {q.astimezone(BRT):%H:%M}: desde 05/12/2026 a noite é de foto pessoal ou meme.")
+    # 5. capa de notícia com famoso
+    slides = p.get("slides") or []
+    if carrossel and ID_CARROSSEL_CICLO.match(str(p.get("id", ""))) and slides and slides[0].get("tipo") == "capa" \
+            and not slides[0].get("pessoa"):
+        out.append("Capa do carrossel do ciclo sem pessoa conhecida (`pessoa`): a capa de notícia leva o famoso; "
+                   "o Luan entra no slide 9.")
+    return out, av
 
 
 FUNCOES_V2 = {"dor", "erro", "crenca", "objecao", "valor"}
