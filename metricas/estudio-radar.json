@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-04T06:40:00-03:00",
+ "atualizado_em": "2026-12-04T14:50:00-03:00",
  "em_alta": [
   {
    "assunto": "alcool-beber-menos",
    "tema": "saude",
-   "canais": 6,
+   "canais": 5,
    "nota_max": 82,
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
@@ -13,20 +13,9 @@
    ]
   },
   {
-   "assunto": "ia-empresas",
-   "tema": "negocio",
-   "canais": 4,
-   "nota_max": 10,
-   "titulos": [
-    "“Projeto de IA Tem Que Ter Objetivo e Dar Retorno”, Diz Marcelo Braga, Presidente da IBM Brasil",
-    "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-    "Anthropic to launch applied frontier AI lab in India in early 2027"
-   ]
-  },
-  {
    "assunto": "glp1-canetas-brasil",
    "tema": "saude",
-   "canais": 3,
+   "canais": 4,
    "nota_max": 64,
    "titulos": [
     "Pacientes de projeto do SUS com canetas emagrecedoras registram perda média de 4 kg após 30 dias",
@@ -35,25 +24,25 @@
    ]
   },
   {
-   "assunto": "nvidia-huang",
-   "tema": "negocio",
+   "assunto": "glp1-cancer-mama",
+   "tema": "saude",
    "canais": 3,
-   "nota_max": 8,
+   "nota_max": 65,
    "titulos": [
-    "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
-    "Rep. Ro Khanna reacts to Jensen Huang's marathon closed-door questioning lasting 11+ hours",
-    "Nvidia CEO Jensen Huang Visits Congress for Questioning on China Ties—Twice—and Takes a Victory Lap in Between"
+    "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
+    "Estudo indica que GLP-1 reduz recorrência após câncer de mama",
+    "Taking Ozempic after common cancer surgery tied to lower recurrence risk"
    ]
   },
   {
-   "assunto": "criptografia-ia",
+   "assunto": "ia-empresas",
    "tema": "negocio",
    "canais": 3,
-   "nota_max": 5,
+   "nota_max": 10,
    "titulos": [
-    "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
-    "Bitcoin hits two-year low over AI encryption fears",
-    "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption"
+    "“Projeto de IA Tem Que Ter Objetivo e Dar Retorno”, Diz Marcelo Braga, Presidente da IBM Brasil",
+    "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+    "Rethinking governance for AI at scale"
    ]
   }
  ],
@@ -122,11 +111,11 @@
    "gancho": "Seu Wrapped de treino de 2026 tem quantas semanas seguidas?"
   },
   {
-   "titulo": "Priscilla Katzmair, musa da Estácio de Sá, detalha desafios na preparação para Carnaval: ‘Não basta estar bonita’",
-   "canal": "Globo",
-   "assunto": "carnaval-2027-preparacao",
+   "titulo": "Instagram",
+   "canal": "Sua referência",
+   "assunto": "tutorial-exercicio",
    "nota": 74,
-   "gancho": "Musa da Estácio já tá treinando pro Carnaval 2027. E você?"
+   "gancho": "Ombro que dói no supino costuma começar na posição do cotovelo."
   }
  ]
 }
