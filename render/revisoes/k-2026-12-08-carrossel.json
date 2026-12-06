@@ -1,0 +1,24 @@
+{
+ "id": "k-2026-12-08-carrossel",
+ "data": "2026-12-08",
+ "fotos": [
+  {
+   "slide": 1,
+   "hash": "7f3f391b0e0d2571"
+  },
+  {
+   "slide": 9,
+   "hash": "f878686decf0f8e4"
+  }
+ ],
+ "decisao": "precisa",
+ "problemas": [
+  "Texto cortado no slide 9.",
+  "Slide 1: a mesma imagem já saiu em k-2026-11-27-carrossel. Troque por outra foto.",
+  "Slide 9: a mesma imagem já saiu em d-2026-12-02-pla. Troque por outra foto."
+ ],
+ "atencao": [],
+ "avisos": [],
+ "quando": "2026-12-08T12:00:00-03:00",
+ "revisado_em": "2026-12-06T15:34-03:00"
+}
