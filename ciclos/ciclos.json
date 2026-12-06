@@ -1580,5 +1580,119 @@
    }
   },
   "pacote_em": "2026-12-03T15:35-03:00"
+ },
+ {
+  "id": "c-2026-12-07",
+  "inicio": "2026-12-07",
+  "fim": "2026-12-09",
+  "tema": "Treino de força",
+  "sigla": "FOR",
+  "pontuacao": {
+   "LON": 5.011,
+   "EST": 3.132,
+   "FOR": 2.704,
+   "GLP": 1.984,
+   "EMA": 0.967,
+   "WEA": 0.708,
+   "ESP": 0.522,
+   "MEN": 0.0
+  },
+  "excluidos": [
+   "EST",
+   "LON"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "826eee12832d8455",
+   "4f36b700c5c03a3e",
+   "2e300c5d0ca6f7df",
+   "ig-b505724a42a542",
+   "53427f59dfac38be",
+   "c9884c7ad5eaa299",
+   "ig-f55ba0e464d722",
+   "b9f6703bbcaf3dc7",
+   "ig-ff78685d71ed18"
+  ],
+  "famosos": [
+   {
+    "nome": "Ana Castela",
+    "noticia_id": "b9f6703bbcaf3dc7",
+    "titulo": "Ana Castela exibe abdômen trincado e coxas musculosas; foto",
+    "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-05T17:42:27+00:00",
+    "nota": 74,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/X8sAut5LpmTcxEIny-J14lcwpo8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/S/k7kbHCSBWOCcTfhnATwQ/fotojet-2-.jpg"
+   },
+   {
+    "nome": "Carla Silva",
+    "noticia_id": "c9884c7ad5eaa299",
+    "titulo": "Musa da Barroca Zona Sul, Carla Silva adota rotina de 'bumbum care' para Carnaval",
+    "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/musa-da-barroca-zona-sul-carla-silva-adota-rotina-de-bumbum-care-para-carnaval.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-05T10:27:53+00:00",
+    "nota": 55,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/bT0ek0BnA0KMFJ4riSq_Q7nv6MI=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/g/jwvzz0QIGBuhKiahVt1Q/abre-carla-silva.jpg"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-07",
+    "quando": "2026-12-07T20:00:00-03:00",
+    "arquivo": "2026-12-07/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-07.jpg",
+    "drive_id": "1mjRfSXeijXgUpAuUPBx23f1znlDzn4GS",
+    "nome": "IMG_8299.JPEG"
+   },
+   {
+    "dia": "2026-12-08",
+    "quando": "2026-12-08T20:00:00-03:00",
+    "arquivo": "2026-12-08/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-08.jpg",
+    "drive_id": "1cXqO4rj-c7ttri2Z-TnKJB7RyWRTIYJA",
+    "nome": "IMG_2374.JPEG"
+   },
+   {
+    "dia": "2026-12-09",
+    "quando": "2026-12-09T20:00:00-03:00",
+    "arquivo": "2026-12-09/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-09.jpg",
+    "drive_id": "1xmT86WusjgP0EK1z33Dxr8GV5Ak5twWa",
+    "nome": "IMG_3901.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-07/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-07-acervo-1.jpg",
+    "drive_id": "1aNDLr570ezw9IBYuU73yt5Ih-f82uFw0",
+    "nome": "IMG_4457.JPEG"
+   },
+   {
+    "arquivo": "2026-12-07/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-07-acervo-2.jpg",
+    "drive_id": "19koL9j7766zHhGOY4uznhj7naYGLMjGD",
+    "nome": "IMG_1827.JPEG"
+   },
+   {
+    "arquivo": "2026-12-07/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-07-acervo-3.jpg",
+    "drive_id": "1lRDG--cwYq2sodaELDgSrYZRs3hl6nsN",
+    "nome": "IMG_3363.JPEG"
+   },
+   {
+    "arquivo": "2026-12-07/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-07-acervo-4.jpg",
+    "drive_id": "1aSEm6ZF7HDqzTkl2Yti3iL_O-rUkF244",
+    "nome": "IMG_9067.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-06T15:09-03:00",
+  "status": "escolhido"
  }
 ]
