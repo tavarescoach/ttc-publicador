@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T14:45:00-03:00",
+ "atualizado_em": "2026-12-06T14:28:09-03:00",
  "em_alta": [
   {
    "assunto": "alcool-beber-menos",
@@ -9,13 +9,13 @@
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
     "Benefícios do vinho para o coração podem não estar ligados ao álcool, sugere estudo",
-    "Benefícios do vinho para o coração podem não estar ligados ao álcool, sugere estudo"
+    "Your go-to hangover food could be making you feel worse - four swaps to try instead"
    ]
   },
   {
    "assunto": "glp1-cancer-mama",
    "tema": "saude",
-   "canais": 4,
+   "canais": 3,
    "nota_max": 65,
    "titulos": [
     "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
@@ -24,18 +24,25 @@
    ]
   },
   {
-   "assunto": "ia-empresas",
-   "tema": "negocio",
-   "canais": 4,
-   "nota_max": 10,
+   "assunto": "ia-criptografia-alerta",
+   "tema": "tecnologia",
+   "canais": 3,
+   "nota_max": 8,
    "titulos": [
-    "“Projeto de IA Tem Que Ter Objetivo e Dar Retorno”, Diz Marcelo Braga, Presidente da IBM Brasil",
-    "Why AI technology is like going to the moon | CNN Business",
-    "OpenAI trails internal fourth-quarter revenue targets, WSJ reports"
+    "‘Do not ignore this’: tech giants sound alarm over AI encryption threat",
+    "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "Computação Quântica Ameaça Segurança do Bitcoin e Pressiona Desenvolvedores"
    ]
   }
  ],
  "top": [
+  {
+   "titulo": "Fernanda Torres mostra habilidade na luta durante treino e impressiona pela concentração: 'Treino vira arte'",
+   "canal": "Globo",
+   "assunto": "fernanda-torres-treino",
+   "nota": 84,
+   "gancho": "Fernanda Torres, 61, não pula um treino de luta. Tarde pra você?"
+  },
   {
    "titulo": "A Low Resting Heart Rate Is the New Fitness Flex",
    "canal": "Sua referência",
@@ -98,13 +105,6 @@
    "assunto": "retrospectiva-treino-2026",
    "nota": 76,
    "gancho": "Seu Wrapped de treino de 2026 tem quantas semanas seguidas?"
-  },
-  {
-   "titulo": "Instagram",
-   "canal": "Sua referência",
-   "assunto": "tutorial-exercicio",
-   "nota": 74,
-   "gancho": "Ombro que dói no supino costuma começar na posição do cotovelo."
   }
  ]
 }
