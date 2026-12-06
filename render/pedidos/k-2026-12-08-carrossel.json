@@ -51,14 +51,17 @@
    "fundo": "marinho",
    "titulo": "Ana Castela mostrou as **coxas musculosas**. O que eu faria depois dos 30?",
    "pessoa": "Ana Castela",
-   "foto": "",
+   "foto": "https://s2-quem.glbimg.com/X8sAut5LpmTcxEIny-J14lcwpo8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/S/k7kbHCSBWOCcTfhnATwQ/fotojet-2-.jpg",
    "foto_reproducao": "https://s2-quem.glbimg.com/X8sAut5LpmTcxEIny-J14lcwpo8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/S/k7kbHCSBWOCcTfhnATwQ/fotojet-2-.jpg",
    "credito_reproducao": "Foto: Reprodução/Quem",
    "origem_reproducao": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml",
    "fonte": "Quem, 05/12/2026",
    "link_noticia": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml",
    "foco": "center 25%",
-   "layout": "recorte"
+   "layout": "recorte",
+   "licenca": "reproducao",
+   "credito": "Foto: Reprodução/Quem",
+   "pagina_origem": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml"
   },
   {
    "tipo": "texto_foto",
@@ -87,8 +90,8 @@
    "fundo": "marinho",
    "rotulo": "A causa",
    "numero": "2",
-   "unidade": "vezes por semana",
-   "titulo": "por músculo deram **mais ganho** que uma.",
+   "unidade": "x",
+   "titulo": "por semana em cada músculo deram **mais ganho** que 1x.",
    "texto": "Numa revisão de 10 estudos, treinar cada grupo muscular duas vezes por semana, com o mesmo volume total, gerou mais ganho de músculo do que treinar uma vez.",
    "fonte": "Schoenfeld, Ogborn e Krieger, Sports Medicine (2016)"
   },
@@ -118,9 +121,9 @@
    "fundo": "preto",
    "rotulo": "O que eu faço com meus alunos",
    "titulo": "Eu monto **o plano da sua semana**.",
-   "texto": "Primeiro, avalio sua técnica, suas dores e quanto tempo você tem. Depois, divido o treino para cada músculo trabalhar duas vezes na semana, em 45 a 60 minutos. Por fim, você me manda vídeo da execução e eu ajusto a carga. A diferença para qualquer personal da internet é essa conferência toda semana.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-08/foto-pessoal.jpg",
-   "foco": "center 30%"
+   "texto": "Primeiro, avalio técnica, dores e o seu tempo. Depois, divido a semana para cada músculo treinar duas vezes, em 45 a 60 minutos. Por fim, corrijo a sua execução por vídeo toda semana. Isso um vídeo solto na internet não faz.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-09/acervo-4.jpg",
+   "foco": "center 45%"
   },
   {
    "tipo": "cta",
