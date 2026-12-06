@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-08-carrossel",
+ "data": "2026-12-08",
+ "quando": "2026-12-08T12:00:00-03:00",
+ "tema": "Treino de força",
+ "funil": "fundo",
+ "pauta": "Ana Castela e o treino dividido com foco em pernas: cada músculo duas vezes por semana na escala de quem treina sozinho (ponte, thiago)",
+ "protagonista": {
+  "tipo": "ponte",
+  "persona": "thiago",
+  "desejo": "ter um corpo que mostre que treina",
+  "vilao": "a crença de que mais dias de treino trazem mais resultado",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "Ana Castela exibiu abdômen trincado e coxas musculosas em foto (Quem, 05/12/2026); o personal dela, André Perez, contou ao gshow que o treino de musculação é dividido em três etapas com foco em pernas e que ela chegou a treinar até sete vezes por semana (Uai, 22/08/2026)",
+  "personagem_nome": "Ana Castela",
+  "persona": "thiago",
+  "desejo": "ter um corpo que mostre que treina",
+  "vilao": "a crença de que mais dias de treino trazem mais resultado",
+  "problema_externo": "carga parada e corpo igual depois de anos de academia",
+  "problema_interno": "treino quase todo dia e me comparo com quem começou depois",
+  "problema_filosofico": "",
+  "causa": "numa meta-análise de 10 estudos, treinar cada grupo muscular duas vezes por semana, com volume igual, gerou mais hipertrofia do que uma vez (Schoenfeld 2016)",
+  "erro": "treinar sempre até a falha, sem descanso nem progressão",
+  "em_jogo": "mais um ano no mesmo corpo",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia técnica e tempo disponível, divide a semana para cada músculo trabalhar duas vezes e corrige a execução por vídeo",
+  "plano": [
+   "Avaliar técnica, dores e tempo disponível",
+   "Dividir a semana para cada músculo treinar duas vezes",
+   "Corrigir a execução por vídeo e ajustar a carga"
+  ],
+  "sucesso": "de quem treina até cansar para quem sabe o que está fazendo e por quê",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para o amigo que treina todo dia e não sai do lugar",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Ter um corpo que mostre que ele treina",
+   "dor": "Comparação com quem começou depois e está melhor",
+   "erro": "Treinar sempre até a falha, sem descanso nem progressão",
+   "objecao": "Como sei que é diferente de qualquer outro personal da internet?"
+  }
+ },
+ "legenda": "Treinar sete dias por semana parece o caminho. Para quem treina sozinho, quase nunca é.\n\nAna Castela mostrou o abdômen trincado e as coxas musculosas numa foto. O personal dela já contou que o treino é dividido em três etapas, com foco em pernas. Numa revisão de 10 estudos, treinar cada músculo duas vezes por semana, com o mesmo volume, deu mais ganho de massa do que treinar uma vez (Schoenfeld, Sports Medicine, 2016).\n\nVocê se compara com quem começou depois, vai até a falha em toda série e não sabe se a carga subiu. O cansaço virou a medida do treino.\n\nCom meus alunos do online eu avalio técnica e tempo disponível, divido a semana para cada músculo trabalhar duas vezes e corrijo a execução por vídeo. Essa conferência toda semana é o que separa um plano de um vídeo solto na internet.\n\nManda para o amigo que treina todo dia e não sai do lugar. E me manda MÉTODO no direct que eu te mostro como dividir a sua semana.\n\n#tavarescoach #treinodeforca #treinoonline #musculacao #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Ana Castela mostrou as **coxas musculosas**. O que eu faria depois dos 30?",
+   "pessoa": "Ana Castela",
+   "foto": "",
+   "foto_reproducao": "https://s2-quem.glbimg.com/X8sAut5LpmTcxEIny-J14lcwpo8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/S/k7kbHCSBWOCcTfhnATwQ/fotojet-2-.jpg",
+   "credito_reproducao": "Foto: Reprodução/Quem",
+   "origem_reproducao": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml",
+   "fonte": "Quem, 05/12/2026",
+   "link_noticia": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ana-castela-exibe-abdomen-trincado-e-coxas-musculosas-foto.ghtml",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **um corpo que mostre que treina**.",
+   "texto": "A cantora mostrou o abdômen trincado e as coxas musculosas numa foto. Em agosto, o personal dela contou que o treino é dividido em três etapas, com foco em pernas, e que ela chegou a treinar sete vezes por semana.",
+   "fonte": "Quem, 05/12/2026; Uai, 22/08/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Mais dias de treino, **mais resultado**.\"",
+   "texto": "Você vê a rotina de quem treina todo dia e conclui que o seu problema é frequência. Aí treina até não aguentar, sem descanso e sem saber se a carga subiu."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Quem começou depois **já está melhor que você**.",
+   "texto": "Você treina há anos, se compara com o cara que entrou na academia no ano passado e sente que perdeu tempo. A dúvida é se você está fazendo alguma coisa certa."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "2",
+   "unidade": "vezes por semana",
+   "titulo": "por músculo deram **mais ganho** que uma.",
+   "texto": "Numa revisão de 10 estudos, treinar cada grupo muscular duas vezes por semana, com o mesmo volume total, gerou mais ganho de músculo do que treinar uma vez.",
+   "fonte": "Schoenfeld, Ogborn e Krieger, Sports Medicine (2016)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Treinar sempre **até a falha**.",
+   "texto": "Ir ao limite em toda série, todo dia, sem descanso nem progressão, enche o treino de cansaço e não deixa a carga subir. O músculo se reconstrói no intervalo entre um treino e outro."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Mais um ano **no mesmo corpo**.",
+   "texto": "Enquanto o treino depende de vontade e exaustão, a carga fica parada e a comparação continua. É assim que muita gente desiste perto de ver resultado."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Divisão e repetição **vencem o excesso**.",
+   "texto": "**De quem treina até cansar para quem sabe o que está fazendo e por quê.** Na sua escala, o processo é o mesmo: um plano dividido, cada músculo duas vezes por semana e a carga anotada."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu monto **o plano da sua semana**.",
+   "texto": "Primeiro, avalio sua técnica, suas dores e quanto tempo você tem. Depois, divido o treino para cada músculo trabalhar duas vezes na semana, em 45 a 60 minutos. Por fim, você me manda vídeo da execução e eu ajusto a carga. A diferença para qualquer personal da internet é essa conferência toda semana.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-08/foto-pessoal.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu corpo muda quando **o plano se repete**.",
+   "texto": "Acompanhamento online para quem treina sozinho, ou Avaliação Estratégica no TTC, em Copacabana. Manda este post para o amigo que treina todo dia e não sai do lugar.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
