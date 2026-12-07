@@ -1,15 +1,26 @@
 {
- "atualizado_em": "2026-12-06T14:28:09-03:00",
+ "atualizado_em": "2026-12-07T06:33:46-03:00",
  "em_alta": [
   {
    "assunto": "alcool-beber-menos",
    "tema": "saude",
-   "canais": 6,
+   "canais": 4,
    "nota_max": 82,
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
-    "Benefícios do vinho para o coração podem não estar ligados ao álcool, sugere estudo",
+    "Jovens são os que menos sabem que álcool pode causar câncer, diz pesquisa",
     "Your go-to hangover food could be making you feel worse - four swaps to try instead"
+   ]
+  },
+  {
+   "assunto": "ia-criptografia-alerta",
+   "tema": "tecnologia",
+   "canais": 4,
+   "nota_max": 8,
+   "titulos": [
+    "‘Do not ignore this’: tech giants sound alarm over AI encryption threat",
+    "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "Computação Quântica Ameaça Segurança do Bitcoin e Pressiona Desenvolvedores"
    ]
   },
   {
@@ -21,17 +32,6 @@
     "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
     "Estudo indica que GLP-1 reduz recorrência após câncer de mama",
     "Estudo liga uso de GLP-1 a menos mortes e recidivas após câncer de mama"
-   ]
-  },
-  {
-   "assunto": "ia-criptografia-alerta",
-   "tema": "tecnologia",
-   "canais": 3,
-   "nota_max": 8,
-   "titulos": [
-    "‘Do not ignore this’: tech giants sound alarm over AI encryption threat",
-    "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "Computação Quântica Ameaça Segurança do Bitcoin e Pressiona Desenvolvedores"
    ]
   }
  ],
@@ -93,18 +93,18 @@
    "gancho": "\"Tenho hérnia, vou esperar passar.\" Quantas vezes você já disse isso?"
   },
   {
-   "titulo": "Aumentar a carga é sempre o melhor para ganhar massa? O volume responde",
-   "canal": "Instagram",
-   "assunto": "erros-hipertrofia",
+   "titulo": "Luz baixa, pouca tela e óculos do sono: o plano do Palmeiras para reduzir cansaço em viagem ao Catar",
+   "canal": "Estadão Saúde",
+   "assunto": "palmeiras-sono-viagem",
    "nota": 78,
-   "gancho": "Subir o peso toda semana? Às vezes você tá regredindo."
+   "gancho": "O Palmeiras planejou até a luz do quarto. E você na viagem?"
   },
   {
-   "titulo": "RP Strength publica o \"Gym Wrapped\" de 2026, a retrospectiva do ano de treino",
+   "titulo": "Ready State: artrose depois dos 40 pede ajuste no treino, não aposentadoria",
    "canal": "Instagram",
-   "assunto": "retrospectiva-treino-2026",
-   "nota": 76,
-   "gancho": "Seu Wrapped de treino de 2026 tem quantas semanas seguidas?"
+   "assunto": "artrose-treino",
+   "nota": 75,
+   "gancho": "O joelho reclamou na escada e você já aposentou o agachamento?"
   }
  ]
 }
