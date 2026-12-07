@@ -1,37 +1,48 @@
 {
- "atualizado_em": "2026-12-07T06:33:46-03:00",
+ "atualizado_em": "2026-12-07T14:28:37-03:00",
  "em_alta": [
   {
-   "assunto": "alcool-beber-menos",
+   "assunto": "retatrutida-mounjaro",
+   "tema": "saude",
+   "canais": 5,
+   "nota_max": 75,
+   "titulos": [
+    "Retatrutida provoca perda de peso maior que do Mounjaro e tem mais efeitos colaterais, diz farmacêutica",
+    "Pacientes que usaram retatrutida perderam 6kg a mais do que quem usou Mounjaro; veja comparativo",
+    "Retatrutida demonstra perda de peso maior do que Mounjaro em estudo de comparação direta"
+   ]
+  },
+  {
+   "assunto": "anvisa-semaglutida-nacional",
    "tema": "saude",
    "canais": 4,
+   "nota_max": 71,
+   "titulos": [
+    "Anvisa aprova mais duas canetas para obesidade e diabetes tipo 2",
+    "Caneta nacional de semaglutida recebe aval contra a obesidade e pode entrar no páreo para o SUS",
+    "Anvisa aprova duas novas canetas de semaglutida para diabetes e obesidade"
+   ]
+  },
+  {
+   "assunto": "alcool-beber-menos",
+   "tema": "comportamento",
+   "canais": 3,
    "nota_max": 82,
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
     "Jovens são os que menos sabem que álcool pode causar câncer, diz pesquisa",
-    "Your go-to hangover food could be making you feel worse - four swaps to try instead"
+    "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows"
    ]
   },
   {
    "assunto": "ia-criptografia-alerta",
    "tema": "tecnologia",
-   "canais": 4,
+   "canais": 3,
    "nota_max": 8,
    "titulos": [
     "‘Do not ignore this’: tech giants sound alarm over AI encryption threat",
     "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "Computação Quântica Ameaça Segurança do Bitcoin e Pressiona Desenvolvedores"
-   ]
-  },
-  {
-   "assunto": "glp1-cancer-mama",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 65,
-   "titulos": [
-    "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
-    "Estudo indica que GLP-1 reduz recorrência após câncer de mama",
-    "Estudo liga uso de GLP-1 a menos mortes e recidivas após câncer de mama"
+    "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work"
    ]
   }
  ],
@@ -100,11 +111,11 @@
    "gancho": "O Palmeiras planejou até a luz do quarto. E você na viagem?"
   },
   {
-   "titulo": "Ready State: artrose depois dos 40 pede ajuste no treino, não aposentadoria",
-   "canal": "Instagram",
-   "assunto": "artrose-treino",
+   "titulo": "Retatrutida provoca perda de peso maior que do Mounjaro e tem mais efeitos colaterais, diz farmacêutica",
+   "canal": "Folha Equilíbrio",
+   "assunto": "retatrutida-mounjaro",
    "nota": 75,
-   "gancho": "O joelho reclamou na escada e você já aposentou o agachamento?"
+   "gancho": "Saiu caneta mais forte que o Mounjaro. E o seu músculo nessa conta?"
   }
  ]
 }
