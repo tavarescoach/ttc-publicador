@@ -1,6 +1,17 @@
 {
- "atualizado_em": "2026-12-07T14:28:37-03:00",
+ "atualizado_em": "2026-12-08T06:33:09-03:00",
  "em_alta": [
+  {
+   "assunto": "dor-lombar-cronica",
+   "tema": "saude",
+   "canais": 5,
+   "nota_max": 80,
+   "titulos": [
+    "Rafa Lund: \"tenho hérnia\", \"vou esperar a dor passar\" e as frases que travam a aluna",
+    "Almost one in 10 people affected by lower back pain, global study shows",
+    "Low Back Pain Hits Women Harder Than Men. But Why?"
+   ]
+  },
   {
    "assunto": "retatrutida-mounjaro",
    "tema": "saude",
@@ -22,44 +33,22 @@
     "Caneta nacional de semaglutida recebe aval contra a obesidade e pode entrar no páreo para o SUS",
     "Anvisa aprova duas novas canetas de semaglutida para diabetes e obesidade"
    ]
-  },
-  {
-   "assunto": "alcool-beber-menos",
-   "tema": "comportamento",
-   "canais": 3,
-   "nota_max": 82,
-   "titulos": [
-    "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
-    "Jovens são os que menos sabem que álcool pode causar câncer, diz pesquisa",
-    "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows"
-   ]
-  },
-  {
-   "assunto": "ia-criptografia-alerta",
-   "tema": "tecnologia",
-   "canais": 3,
-   "nota_max": 8,
-   "titulos": [
-    "‘Do not ignore this’: tech giants sound alarm over AI encryption threat",
-    "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work"
-   ]
   }
  ],
  "top": [
-  {
-   "titulo": "Fernanda Torres mostra habilidade na luta durante treino e impressiona pela concentração: 'Treino vira arte'",
-   "canal": "Globo",
-   "assunto": "fernanda-torres-treino",
-   "nota": 84,
-   "gancho": "Fernanda Torres, 61, não pula um treino de luta. Tarde pra você?"
-  },
   {
    "titulo": "A Low Resting Heart Rate Is the New Fitness Flex",
    "canal": "Sua referência",
    "assunto": "fc-repouso-status",
    "nota": 84,
    "gancho": "Tem gente mostrando a frequência cardíaca de repouso no app de namoro."
+  },
+  {
+   "titulo": "Após perder mais de 30kg, Alvaro fala sobre processo de emagrecimento e autoestima; veja antes e depois",
+   "canal": "Globo",
+   "assunto": "alvaro-30kg",
+   "nota": 82,
+   "gancho": "Alvaro perdeu mais de 30 kg. E você, já perdeu e ganhou de novo?"
   },
   {
    "titulo": "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
@@ -104,18 +93,18 @@
    "gancho": "\"Tenho hérnia, vou esperar passar.\" Quantas vezes você já disse isso?"
   },
   {
+   "titulo": "Almost one in 10 people affected by lower back pain, global study shows",
+   "canal": "The Guardian",
+   "assunto": "dor-lombar-cronica",
+   "nota": 78,
+   "gancho": "635 milhões de pessoas com dor na lombar. Você levantou da cadeira hoje?"
+  },
+  {
    "titulo": "Luz baixa, pouca tela e óculos do sono: o plano do Palmeiras para reduzir cansaço em viagem ao Catar",
    "canal": "Estadão Saúde",
    "assunto": "palmeiras-sono-viagem",
    "nota": 78,
    "gancho": "O Palmeiras planejou até a luz do quarto. E você na viagem?"
-  },
-  {
-   "titulo": "Retatrutida provoca perda de peso maior que do Mounjaro e tem mais efeitos colaterais, diz farmacêutica",
-   "canal": "Folha Equilíbrio",
-   "assunto": "retatrutida-mounjaro",
-   "nota": 75,
-   "gancho": "Saiu caneta mais forte que o Mounjaro. E o seu músculo nessa conta?"
   }
  ]
 }
