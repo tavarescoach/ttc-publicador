@@ -44,6 +44,7 @@ Decisão do Luan em 06/11/2026, depois da auditoria (`auditoria/relatorios/2026-
 | Abriu a latinha e alguém já gritou que isso vai te matar? (Of Fit Feed, 11,9x) | Tomou energético antes do treino e o colega te olhou torto? | 9 |
 | Casais que dormem juntos tiveram mais sono REM. (Of Fit Feed, 15,4x; estudo com 12 casais) | Dorme melhor sozinho ou acompanhado? Chuta antes de ler. | 7 |
 | Fêmur comprido explica menos do agachamento do que se pensa. (The Ready State, 11x, com CTA de comentário) | Agachamento travado e a culpa é do fêmur? Testa o tornozelo. | 1 |
+| Todo mundo pergunta quantas barras, quase ninguém pergunta a carga. (Mind Pump, 21,5x) | Quantas barras você faz? E com quanto peso? | 2 |
 
 ## CTA por palavra no comentário (para testar)
 Vários dos posts mais comentados do Radar pedem uma palavra no comentário ("comente QUERO", "comente CHAMP"). Testar "Comenta MÉTODO" ao lado de "Me manda MÉTODO no direct": comentário também empurra o post para mais gente. Responder cada comentário no direct (à mão por enquanto).
