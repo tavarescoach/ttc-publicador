@@ -1720,5 +1720,191 @@
    }
   },
   "pacote_em": "2026-12-06T16:45-03:00"
+ },
+ {
+  "id": "c-2026-12-10",
+  "inicio": "2026-12-10",
+  "fim": "2026-12-12",
+  "tema": "Estilo de vida",
+  "sigla": "EST",
+  "pontuacao": {
+   "LON": 4.679,
+   "EST": 4.59,
+   "FOR": 3.715,
+   "EMA": 2.996,
+   "GLP": 2.211,
+   "MEN": 0.726,
+   "WEA": 0.549,
+   "ESP": 0.0
+  },
+  "excluidos": [
+   "LON",
+   "FOR"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "1783b595b4568ddb",
+   "3241e0b607849b6e",
+   "82c843cf1a3a8d21",
+   "20f45d458aaf50de",
+   "90b44a6069a7ef63",
+   "aaa5ce751091d6f8",
+   "4c49b80c5e4d9e97",
+   "89507d40adba2805",
+   "75424be00dee5d32",
+   "04eb94a4209ce696",
+   "b147cee087a77787",
+   "47af7c8b247a921a",
+   "e3fda723defc299a",
+   "bbbef1e4dd4b58cc",
+   "ff1839bab6e5a9c6"
+  ],
+  "famosos": [
+   {
+    "nome": "Laura Fernandez",
+    "noticia_id": "20f45d458aaf50de",
+    "titulo": "Laura Fernandez comemora três semanas de sobriedade e avalia chance de voltar a beber",
+    "link": "https://revistaquem.globo.com/saude/noticia/2026/12/laura-fernandez-comemora-tres-semanas-de-sobriedade-e-avalia-possibilidade-de-voltar-a-beber.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-08T09:56:04+00:00",
+    "nota": 76,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/MLnFBivh9bd9w-ECYlHTg_PTw3c=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/R/q/BkwPALQRKV0AN0ss0mKQ/whatsapp-image-2026-12-08-at-06.51.16-1-.jpeg"
+   },
+   {
+    "nome": "Richarlison",
+    "noticia_id": "e8841456d74a3b61",
+    "titulo": "Tio do Bebê sobre sucesso da Família Richarlison: 'Fiz o que a Kris Jenner fez com as Kardashians'",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/tio-do-bebe-sobre-sucesso-da-familia-de-richarlison-e-amanda-araujo-eu-fiz-o-que-a-kris-jenner-fez-com-as-kardashians.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-07T09:11:32+00:00",
+    "nota": 14,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/KUKJHwnnPx9pcbkaL1TJoIVOLiU=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/6/Z/JULAoaThywi7qEB8JAWA/antes-10-.png"
+   },
+   {
+    "nome": "Mel Breia",
+    "noticia_id": "a059e666dc4fe9fb",
+    "titulo": "Miss Bumbum posta na UFRJ e fala de estudos: 'Você é algo além daquilo'; vídeo",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/miss-bumbum-posa-na-ufrj-e-fala-de-estudos-voce-e-algo-alem-daquilo-video.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-08T05:49:18+00:00",
+    "nota": 12,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/PKtcrkQJ5lPpGHEe6OH-68vFHoE=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/r/j/V1qfHZS7AoLSWwfhTunQ/mel2.jpg"
+   },
+   {
+    "nome": "Kelsey Grammer",
+    "noticia_id": "720dc8d979826f93",
+    "titulo": "Kelsey Grammer’s ‘Frasier’ co-star recalls staging ‘intervention’ during actor’s addiction struggles",
+    "link": "https://pagesix.com/2026/12/07/celebrity-news/kelsey-grammers-frasier-co-star-recalls-staging-intervention-during-actors-addiction-struggles/",
+    "canal": "Pagesix",
+    "data": "2026-12-07T16:28:19+00:00",
+    "nota": 18,
+    "pessoa_br": false,
+    "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwatch-happens-live-andy-cohen-151318200.jpg"
+   },
+   {
+    "nome": "Taylor Swift",
+    "noticia_id": "44148632b0ef135d",
+    "titulo": "Taylor Swift swaps baggy sweater for body-con Alaia at ‘Toy Story 5’ event",
+    "link": "https://pagesix.com/2026/12/07/style/taylor-swift-swaps-baggy-sweater-for-body-con-alaia-at-toy-story-5-event/",
+    "canal": "Pagesix",
+    "data": "2026-12-07T16:30:24+00:00",
+    "nota": 8,
+    "pessoa_br": false,
+    "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ftaylor-swift-attends-toy-story-151284113.jpg?w%3D699"
+   },
+   {
+    "nome": "Pedro Pascal",
+    "noticia_id": "98bbdd591d1c17f3",
+    "titulo": "Pedro Pascal Has Been Living in an Airbnb Since 2020",
+    "link": "https://www.vanityfair.com/story/pedro-pascal-airbnb",
+    "canal": "Vanityfair",
+    "data": "2026-12-07T20:10:51+00:00",
+    "nota": 8,
+    "pessoa_br": false,
+    "imagem": "https://media.vanityfair.com/photos/6b16e2cdb6f36427d014668f/master/pass/2226853035"
+   },
+   {
+    "nome": "Aurelio Montes Jr.",
+    "noticia_id": "d2dd5b66dee232c8",
+    "titulo": "Os Passos do Chileno Aurelio Montes Jr. para Levar Vinícola da Família Ao Pódio Mundial",
+    "link": "https://forbes.com.br/forbes-agro/2026/12/os-passos-do-chileno-aurelio-montes-jr-para-levar-vinicola-da-familia-ao-podio-mundial/",
+    "canal": "Forbes",
+    "data": "2026-12-07T08:00:00+00:00",
+    "nota": 6,
+    "pessoa_br": false,
+    "imagem": null
+   },
+   {
+    "nome": "AJ Dybantsa",
+    "noticia_id": "b27fa3c1424e4669",
+    "titulo": "AJ Dybantsa Made His MSG Debut in Head-to-Toe Margiela",
+    "link": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
+    "canal": "Gq",
+    "data": "2026-12-07T20:51:39+00:00",
+    "nota": 6,
+    "pessoa_br": false,
+    "imagem": "https://media.gq.com/photos/6b171c035515fc9bb2ebfca2/master/pass/2308036767"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-10",
+    "quando": "2026-12-10T20:00:00-03:00",
+    "arquivo": "2026-12-10/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-10.jpg",
+    "drive_id": "1r4ACAv8R61oif3BxAfDMrQq7pVcs-gwx",
+    "nome": "IMG_0654.JPEG"
+   },
+   {
+    "dia": "2026-12-11",
+    "quando": "2026-12-11T20:00:00-03:00",
+    "arquivo": "2026-12-11/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-11.jpg",
+    "drive_id": "1YF6217_9ZHtYixJeihZem-U_TKLZc3yF",
+    "nome": "IMG_3289.JPEG"
+   },
+   {
+    "dia": "2026-12-12",
+    "quando": "2026-12-12T20:00:00-03:00",
+    "arquivo": "2026-12-12/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-12.jpg",
+    "drive_id": "11Bdi3MAOlCE9T_eMnkx0eCUXqNmi7OgY",
+    "nome": "ac4933bf-2e8d-4d06-a003-2969d28f1317.jpg"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-10/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-10-acervo-1.jpg",
+    "drive_id": "1q1xwiRVsAaymGU_9dPX1dtcOkWA-JyN-",
+    "nome": "IMG_2586.JPEG"
+   },
+   {
+    "arquivo": "2026-12-10/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-10-acervo-2.jpg",
+    "drive_id": "1ptiX7Tv26cSSSJBNioLsXO_V79_T7wTh",
+    "nome": "6C7C8B5C-F7BA-4F07-8EE5-7B95EE0851AC.jpg"
+   },
+   {
+    "arquivo": "2026-12-10/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-10-acervo-3.jpg",
+    "drive_id": "1DeftJylOjX2yN0J3ynLZQEqOfx2nZaU3",
+    "nome": "IMG_6531.JPEG"
+   },
+   {
+    "arquivo": "2026-12-10/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-10-acervo-4.jpg",
+    "drive_id": "1upVDdsmiTuz3yXudnkZYOoeWxu2xQHKT",
+    "nome": "FullSizeRender.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-09T19:20-03:00",
+  "status": "escolhido"
  }
 ]
