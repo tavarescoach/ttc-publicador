@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-11-carrossel",
+ "data": "2026-12-11",
+ "quando": "2026-12-11T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "Palmeiras apaga a luz e restringe telas antes do voo ao Catar: sono e rotina na escala de quem viaja a trabalho (ponte, rafael)",
+ "protagonista": {
+  "tipo": "ponte",
+  "persona": "rafael",
+  "desejo": "energia",
+  "vilao": "a crença de que semana de viagem é semana sem treino",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Elenco do Palmeiras, de Abel Ferreira: depois da final da Copa do Brasil, foi submetido a pouca luz, uso de telas restrito e óculos para induzir o sono antes do voo de cerca de 14 horas a Doha, 6 horas à frente de Brasília (Gazeta Esportiva, 07/12/2026)",
+  "personagem_nome": "Palmeiras",
+  "persona": "rafael",
+  "desejo": "energia",
+  "vilao": "a crença de que semana de viagem é semana sem treino",
+  "problema_externo": "sono ruim no hotel, jantar tarde e treino que some nas semanas de viagem",
+  "problema_interno": "chego cansado na reunião da tarde e sinto que perdi o controle da rotina",
+  "problema_filosofico": "",
+  "causa": "luz comum de quarto antes de dormir encurtou em cerca de 90 minutos a duração da melatonina (Gooley 2011)",
+  "erro": "começar com tudo na volta da viagem e sumir de novo",
+  "em_jogo": "a energia que sobra para a família",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan monta o plano a partir do calendário de viagens, com versão de hotel, e ajusta a carga quando a agenda muda",
+  "plano": [
+   "Avaliar rotina, sono e calendário de viagens",
+   "Montar três treinos por semana com versão de hotel",
+   "Acompanhar a carga e ajustar quando a agenda muda"
+  ],
+  "sucesso": "de quem perde a semana na viagem para quem leva a rotina na mala",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar para a próxima viagem",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Ter energia para trabalhar, brincar com os filhos e ainda render à noite",
+   "dor": "Cansaço que chega à tarde e atrapalha o trabalho e a família",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Viajo bastante, vou perder aulas"
+  }
+ },
+ "legenda": "Time de elite cuida do sono do elenco até antes do avião. E você embarca direto da última reunião, de olho no celular.\n\nDepois da final da Copa do Brasil, o Palmeiras colocou o elenco em ambiente de pouca luz, restringiu as telas e usou óculos para induzir o sono antes de cerca de 14 horas de voo até Doha. Num estudo com voluntários saudáveis, a luz comum de um quarto antes de deitar encurtou em cerca de 90 minutos a melatonina da noite (Gooley et al., J Clin Endocrinol Metab, 2011).\n\nVocê viaja, dorme mal no hotel, chega cansado na reunião da tarde e volta querendo treinar todo dia para compensar. Na viagem seguinte, a rotina some de novo.\n\nCom meus alunos eu monto o plano a partir do calendário de viagens: três treinos por semana, uma versão de hotel e a carga acompanhada. Viajar bastante deixa de ser motivo para perder a semana.\n\nSalva este post para a próxima mala. E me manda MÉTODO no direct que eu te mostro como montar a sua versão de hotel.\n\n#tavarescoach #estilodevida #sono #copacabana #executivo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "O Palmeiras apagou a luz antes do voo ao Catar. **E a sua viagem?**",
+   "pessoa": "Abel Ferreira",
+   "foto": "",
+   "foto_reproducao": "https://static.gazetaesportiva.com/uploads/2026/12/HY8oECqWgAALRPy.webp",
+   "credito_reproducao": "Foto: Divulgação/Palmeiras",
+   "origem_reproducao": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-embarca-catar-adaptacao-intercontinental/",
+   "fonte": "Gazeta Esportiva, 07/12/2026",
+   "link_noticia": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-embarca-catar-adaptacao-intercontinental/",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **chegar inteiro** na reunião.",
+   "texto": "Depois da final da Copa do Brasil, o elenco ficou em ambiente de pouca luz, com telas restritas e óculos para induzir o sono. Pela frente, cerca de 14 horas de voo até Doha, 6 horas à frente de Brasília.",
+   "fonte": "Gazeta Esportiva, 07/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Semana de viagem **não dá para treinar**.\"",
+   "texto": "Você embarca, dorme mal no hotel e janta tarde com cliente. Aí decide que a rotina volta quando você voltar, e a próxima viagem já está marcada."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você chega cansado **na reunião da tarde**.",
+   "texto": "O cansaço aparece às 15h, atrapalha o trabalho e chega em casa junto com você. Uma rotina que antes era fácil agora parece fora do seu controle."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "90",
+   "unidade": "min",
+   "titulo": "a menos de melatonina com **luz acesa antes de dormir**.",
+   "texto": "Num estudo com voluntários saudáveis, a luz comum de um quarto antes de deitar encurtou em cerca de 90 minutos a duração da melatonina, o hormônio que avisa o corpo que é noite.",
+   "fonte": "Gooley et al., J Clin Endocrinol Metab (2011)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Voltar com tudo e **sumir de novo**.",
+   "texto": "Você volta da viagem, treina cinco dias seguidos para compensar e some na viagem seguinte. Com esse vai e volta, a carga nunca sai do lugar."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A energia que **sobra para a sua família**.",
+   "texto": "O que resta de você depois do trabalho é o que os seus filhos recebem à noite. Uma rotina que só existe em semana sem viagem deixa pouco para eles."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Time de elite planeja **o sono da viagem**.",
+   "texto": "**De quem perde a semana na viagem para quem leva a rotina na mala.** O clube tratou luz e telas como parte da preparação. Na sua escala, isso cabe num quarto de hotel."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu monto o treino **para a sua agenda real**.",
+   "texto": "Primeiro, avalio a sua rotina, o seu sono e o calendário de viagens. Depois, monto três treinos por semana, com uma versão de hotel. Por fim, acompanho a carga e ajusto quando a agenda muda. Viajar bastante deixa de ser motivo para parar.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-15/acervo-4.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Sua próxima viagem pode ter **treino e sono**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online quando você estiver fora. Salva este post para a próxima mala.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

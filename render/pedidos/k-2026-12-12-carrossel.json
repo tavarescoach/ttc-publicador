@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-12-carrossel",
+ "data": "2026-12-12",
+ "quando": "2026-12-12T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "fundo",
+ "pauta": "Ingrid Guimarães, 53, fala da névoa mental da menopausa: sono, força e uma rotina que cabe na agenda (espelho, feminina)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "feminina",
+  "desejo": "segurança",
+  "vilao": "a crença de que a menopausa é só aguentar",
+  "nivel_consciencia": 4
+ },
+ "narrativa": {
+  "personagem": "Ingrid Guimarães, 53, contou no podcast 40 Perguntas que a menopausa trouxe névoa mental, que às vezes esquece palavras simples como microfone e que tem medo de esquecer o texto no monólogo que estreia em janeiro (Meionews e Terra/Bons Fluidos, 09/12/2026)",
+  "personagem_nome": "Ingrid",
+  "persona": "feminina",
+  "desejo": "segurança",
+  "vilao": "a crença de que a menopausa é só aguentar",
+  "problema_externo": "noites picadas, calor à noite e falhas de memória no dia",
+  "problema_interno": "meu corpo mudou e eu não sei por onde começar",
+  "problema_filosofico": "",
+  "causa": "65 mulheres na pós-menopausa fizeram musculação 3 vezes por semana por 15 semanas e melhoraram mais os sintomas de calor e os problemas de sono do que o grupo controle (Berin 2022)",
+  "erro": "tentar resolver só com dieta radical",
+  "em_jogo": "a segurança no próprio corpo",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia força, sono e as orientações do médico e monta três treinos com versão curta para semana corrida",
+  "plano": [
+   "Avaliar força, sono e as orientações do seu médico",
+   "Montar três treinos por semana com versão curta",
+   "Acompanhar a evolução e ajustar quando a rotina muda"
+  ],
+  "sucesso": "de quem aguenta a fase para quem treina a favor dela",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para a amiga que anda esquecendo as palavras",
+  "ficha_persona": {
+   "consciencia": 4,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Segurança",
+   "dor": "Corpo que mudou depois da gravidez ou perto da menopausa",
+   "erro": "Dieta radical ou jejum por conta própria, seguida de efeito sanfona",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  }
+ },
+ "legenda": "Esqueceu a palavra no meio da frase e achou que era só com você? A Ingrid Guimarães também.\n\nAos 53, a atriz contou no podcast 40 Perguntas que a menopausa trouxe uma névoa mental e que tem medo de esquecer o texto no monólogo que estreia em janeiro. Num estudo com 65 mulheres na pós-menopausa, quem fez musculação três vezes por semana durante 15 semanas melhorou mais os fogachos e os problemas de sono do que quem não treinou (Berin et al., Climacteric, 2022).\n\nO corpo mudou perto da menopausa e a reação mais comum é cortar comida, tentar jejum por conta própria e ver o peso voltar. A noite continua picada e falta energia para o treino.\n\nCom minhas alunas eu avalio força, sono e o que o médico já orientou, monto três treinos por semana e deixo uma versão curta pronta. Se a sua agenda muda muito, o treino curto entra na semana corrida. Sintoma forte é sinal de alerta: converse com o seu médico.\n\nManda para a amiga que anda esquecendo as palavras. E me manda MÉTODO no direct que eu te digo por onde começar na sua rotina.\n\n#tavarescoach #menopausa #musculacao #copacabana #estilodevida",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Ingrid Guimarães, 53, esquece a palavra microfone. **Já te aconteceu?**",
+   "pessoa": "Ingrid Guimarães",
+   "foto": "",
+   "foto_reproducao": "https://www.meionews.com/uploads/imagens/2026/12/9/webp/ingrid-guimaraes--b770e19d8928b93e.jpg.webp",
+   "credito_reproducao": "Foto: Reprodução/YouTube",
+   "origem_reproducao": "https://www.meionews.com/entretemeio/famosos/ingrid-guimaraes-revela-medo-no-trabalho-apos-menopausa-pode-pegar-o-dinheiro-de-volta-583384",
+   "fonte": "Meionews, 09/12/2026",
+   "link_noticia": "https://www.meionews.com/entretemeio/famosos/ingrid-guimaraes-revela-medo-no-trabalho-apos-menopausa-pode-pegar-o-dinheiro-de-volta-583384",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **se sentir segura** de novo.",
+   "texto": "No podcast 40 Perguntas, a atriz contou que a menopausa trouxe uma névoa mental. Às vezes esquece palavras simples e tem medo de travar no monólogo que estreia em janeiro.",
+   "fonte": "Meionews e Terra/Bons Fluidos, 09/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Menopausa é fase, **é só aguentar**.\"",
+   "texto": "Você ouve que é normal, que passa, que é coisa da idade. Aí dorme mal, acorda com calor e vai empurrando a semana sem mexer em nada."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você sente que **o corpo mudou** sem avisar.",
+   "texto": "A roupa veste diferente, a noite é picada e a cabeça falha na hora errada. Você não se reconhece e não sabe por onde começar."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "3",
+   "unidade": "treinos",
+   "titulo": "de musculação por semana **ajudaram no sono**.",
+   "texto": "Num estudo com 65 mulheres na pós-menopausa, quem fez musculação três vezes por semana durante 15 semanas melhorou mais os fogachos e os problemas de sono do que quem não treinou.",
+   "fonte": "Berin et al., Climacteric (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Tentar resolver **só com dieta radical**.",
+   "texto": "Você corta comida, tenta jejum por conta própria e o peso volta. A noite continua picada e ainda falta energia para o treino que poderia ajudar."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A segurança de **entrar em cena inteira**.",
+   "texto": "Na reunião, na apresentação ou no jantar com as amigas. O que está em jogo é se sentir segura no próprio corpo nos próximos anos."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Força também cuida **da sua noite**.",
+   "texto": "**De quem aguenta a fase para quem treina a favor dela.** Sintoma forte é sinal de alerta e pede conversa com o seu médico. O treino entra junto, como uma ferramenta que a ciência já mediu."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu começo pela **sua semana de verdade**.",
+   "texto": "Primeiro, avalio força, sono e o que o seu médico já orientou. Depois, monto três treinos por semana, com uma versão curta para a semana corrida. Por fim, acompanho a evolução e ajusto quando a sua agenda muda.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-10/acervo-2.jpg",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Segurança no corpo **começa com um plano**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online. Manda este post para a amiga que anda esquecendo as palavras.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

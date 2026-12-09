@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-10-carrossel",
+ "data": "2026-12-10",
+ "quando": "2026-12-10T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "Laura Fernandez, 28, ficou até as 4h numa festa sem beber: álcool, sono e o treino que não rende (espelho, thiago)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "thiago",
+  "desejo": "mais disposição",
+  "vilao": "a crença de que beber no fim de semana não mexe no treino",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "Laura Fernandez, atriz e influenciadora de 28 anos, comemorou três semanas sem beber (Quem, 08/12/2026) e contou que ficou até as 4h numa festa na Lapa sem álcool, que antes beber era irresistível e que pretende manter a moderação (BNews, 05/12/2026)",
+  "personagem_nome": "Laura",
+  "persona": "thiago",
+  "desejo": "mais disposição",
+  "vilao": "a crença de que beber no fim de semana não mexe no treino",
+  "problema_externo": "carga parada, sono curto depois das saídas e disposição baixa no começo da semana",
+  "problema_interno": "treino há anos e sinto que estou perdendo tempo",
+  "problema_filosofico": "",
+  "causa": "consumo moderado de álcool reduziu em 24% a recuperação fisiológica nas 3 primeiras horas de sono, em 4.098 finlandeses (Pietilä 2018)",
+  "erro": "gastar em suplemento antes de acertar o sono",
+  "em_jogo": "o retorno dos treinos que ele já faz",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia treino, sono e fim de semana antes de montar o plano e registra a carga",
+  "plano": [
+   "Avaliar treino, sono e fim de semana",
+   "Montar um plano de 45 a 60 minutos que caiba na semana",
+   "Registrar a carga e conferir a evolução"
+  ],
+  "sucesso": "de quem treina e não vê diferença para quem sabe o que está travando",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para quem vai na festa da firma com ele",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Mais disposição e autoestima no trabalho e no relacionamento",
+   "dor": "Sensação de estar perdendo tempo: anos treinando e pouca diferença",
+   "erro": "Gastar em suplemento antes de acertar treino, sono e comida",
+   "objecao": "Como sei que é diferente de qualquer outro personal da internet?"
+  }
+ },
+ "legenda": "Até as 4h numa festa na Lapa sem beber. E você aí jurando que a cervejinha do fim de semana não atrapalha o treino?\n\nA atriz Laura Fernandez, 28, comemorou três semanas sem álcool e contou que antes beber era irresistível. Num estudo com 4.098 finlandeses, beber em quantidade moderada reduziu em 24% a recuperação do corpo nas três primeiras horas de sono (Pietilä et al., JMIR Mental Health, 2018).\n\nVocê treina há anos, sente que está perdendo tempo e gasta em suplemento para render mais. Enquanto o sono do fim de semana continuar curto, o pote trabalha contra a corrente.\n\nCom meus alunos eu avalio treino, sono e a rotina do fim de semana antes de montar o plano. Depois registro a carga, e a diferença para o treino da internet aparece no papel, semana a semana.\n\nManda para quem vai na festa da firma com você. E me manda MÉTODO no direct que eu te digo o que está travando a sua evolução.\n\n#tavarescoach #estilodevida #sono #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Laura Fernandez ficou até as 4h numa festa **sem beber**. E você?",
+   "pessoa": "Laura Fernandez",
+   "foto": "",
+   "foto_reproducao": "https://s2-quem.glbimg.com/MLnFBivh9bd9w-ECYlHTg_PTw3c=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/R/q/BkwPALQRKV0AN0ss0mKQ/whatsapp-image-2026-12-08-at-06.51.16-1-.jpeg",
+   "credito_reproducao": "Foto: Reprodução/Quem",
+   "origem_reproducao": "https://revistaquem.globo.com/saude/noticia/2026/12/laura-fernandez-comemora-tres-semanas-de-sobriedade-e-avalia-possibilidade-de-voltar-a-beber.ghtml",
+   "fonte": "Quem, 08/12/2026; BNews, 05/12/2026",
+   "link_noticia": "https://revistaquem.globo.com/saude/noticia/2026/12/laura-fernandez-comemora-tres-semanas-de-sobriedade-e-avalia-possibilidade-de-voltar-a-beber.ghtml",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **acordar com disposição**.",
+   "texto": "A atriz Laura Fernandez, 28, comemorou três semanas sem álcool. Contou que ficou até as 4h numa festa na Lapa sem beber, que antes isso era irresistível e que agora quer moderação.",
+   "fonte": "Quem, 08/12/2026; BNews, 05/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"A cerveja do fim de semana **não mexe no treino**.\"",
+   "texto": "Você treina de segunda a sexta, sai na sexta e no sábado e volta na segunda achando que está tudo zerado. O corpo leva a noite mal dormida para o treino seguinte."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você treina há anos e **o corpo é o mesmo**.",
+   "texto": "A sensação é de estar perdendo tempo. A carga não sobe, a barriga não sai e a disposição some no meio da semana, mesmo sem faltar no treino."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "24",
+   "unidade": "%",
+   "titulo": "menos recuperação no sono **depois de beber**.",
+   "texto": "Num estudo com 4.098 finlandeses, beber em quantidade moderada reduziu em 24% a recuperação do corpo nas três primeiras horas de sono. Quem bebeu muito teve queda de 39%.",
+   "fonte": "Pietilä et al., JMIR Mental Health (2018)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Gastar em suplemento antes de **acertar o sono**.",
+   "texto": "Você compra pote para render mais e dorme mal duas noites por semana. O músculo se recupera no descanso, e nenhum suplemento devolve a noite que a bebida encurtou."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "O retorno dos treinos que **você já faz**.",
+   "texto": "Você já paga a academia e já acorda cedo para treinar. Com o sono curto, parte desse esforço fica sem retorno toda segunda-feira."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Disposição se constrói **na noite anterior**.",
+   "texto": "**De quem treina e não vê diferença para quem sabe o que está travando.** A atriz testou a festa sem álcool e gostou do que sentiu. O seu fim de semana também pode virar teste."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu olho **o seu sono** antes da carga.",
+   "texto": "Primeiro, avalio treino, sono e a rotina do fim de semana. Depois, monto um plano de 45 a 60 minutos que cabe na sua semana. Por fim, registro a carga para você ver a evolução no papel, coisa que vídeo da internet não faz.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-18/acervo-3.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu próximo fim de semana pode ser **o teste**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online se você mora em outra cidade. Manda este post para quem vai na festa da firma com você.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

@@ -1905,6 +1905,31 @@
    }
   ],
   "escolhido_em": "2026-12-09T19:20-03:00",
-  "status": "escolhido"
+  "status": "pacote_pronto",
+  "pecas": [
+   "d-2026-12-10-rot",
+   "k-2026-12-10-carrossel",
+   "k-2026-12-10-foto",
+   "v2-2026-12-11-estatico",
+   "k-2026-12-11-carrossel",
+   "k-2026-12-11-foto",
+   "v2-2026-12-12-estatico",
+   "k-2026-12-12-carrossel",
+   "k-2026-12-12-meme"
+  ],
+  "protagonistas": {
+   "2026-12-10": {
+    "tipo": "espelho",
+    "persona": "thiago"
+   },
+   "2026-12-11": {
+    "tipo": "ponte",
+    "persona": "rafael"
+   },
+   "2026-12-12": {
+    "tipo": "espelho",
+    "persona": "feminina"
+   }
+  }
  }
 ]
