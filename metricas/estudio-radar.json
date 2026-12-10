@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-09T19:45:00-03:00",
+ "atualizado_em": "2026-12-10T14:29:24-03:00",
  "em_alta": [
   {
    "assunto": "dor-lombar-cronica",
    "tema": "saude",
-   "canais": 5,
+   "canais": 6,
    "nota_max": 80,
    "titulos": [
     "Rafa Lund: \"tenho hérnia\", \"vou esperar a dor passar\" e as frases que travam a aluna",
@@ -13,47 +13,25 @@
    ]
   },
   {
-   "assunto": "retatrutida-mounjaro",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 73,
-   "titulos": [
-    "Pacientes que usaram retatrutida perderam 6kg a mais do que quem usou Mounjaro; veja comparativo",
-    "Retatrutida demonstra perda de peso maior do que Mounjaro em estudo de comparação direta",
-    "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound"
-   ]
-  },
-  {
    "assunto": "risco-cardiaco-antecipado",
    "tema": "saude",
-   "canais": 4,
+   "canais": 5,
    "nota_max": 66,
    "titulos": [
     "Exame de Lp(a) ajuda a identificar risco cardiovascular ao longo da vida",
     "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde",
-    "5 heart attack and stroke red flags may appear decades before an emergency"
+    "Benefit of statins lasts decades for people at risk of heart disease, study finds"
    ]
   },
   {
-   "assunto": "creatina-colesterol",
-   "tema": "ciencia",
+   "assunto": "recomeco-meia-idade",
+   "tema": "comportamento",
    "canais": 3,
    "nota_max": 72,
    "titulos": [
-    "Creatina ajuda a reduzir colesterol e triglicérides? Veja o que diz nova pesquisa brasileira",
-    "Estudo contesta uso de creatina para redução de colesterol e triglicérides",
-    "Creatina pode reduzir colesterol e triglicérides? Estudo avalia se alegações fazem sentido"
-   ]
-  },
-  {
-   "assunto": "anvisa-semaglutida-nacional",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 71,
-   "titulos": [
-    "Anvisa aprova mais duas canetas para obesidade e diabetes tipo 2",
-    "Caneta nacional de semaglutida recebe aval contra a obesidade e pode entrar no páreo para o SUS",
-    "Anvisa aprova duas novas canetas de semaglutida para diabetes e obesidade"
+    "Carol Borba, 41, toca bateria pela primeira vez e conta o sonho que adiou por falta de tempo",
+    "How I Forgot My Fitness Goals and Made Exercise Fun Again",
+    "Coming out midlife"
    ]
   }
  ],
@@ -73,13 +51,6 @@
    "gancho": "Tem gente mostrando a frequência cardíaca de repouso no app de namoro."
   },
   {
-   "titulo": "Após perder mais de 30kg, Alvaro fala sobre processo de emagrecimento e autoestima; veja antes e depois",
-   "canal": "Globo",
-   "assunto": "alvaro-30kg",
-   "nota": 82,
-   "gancho": "Alvaro perdeu mais de 30 kg. E você, já perdeu e ganhou de novo?"
-  },
-  {
    "titulo": "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
    "canal": "Sua referência",
    "assunto": "alcool-beber-menos",
@@ -92,6 +63,13 @@
    "assunto": "longevidade-mainstream",
    "nota": 82,
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
+  },
+  {
+   "titulo": "Luciana Cardoso diz que Faustão está 'em fase ótima': 'Ganhando força para correr uma maratona'",
+   "canal": "Globo",
+   "assunto": "faustao-maratona",
+   "nota": 80,
+   "gancho": "Faustão, 76, tá ganhando força pra correr maratona. E você aos 40?"
   },
   {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
