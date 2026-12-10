@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T06:33:09-03:00",
+ "atualizado_em": "2026-12-09T19:45:00-03:00",
  "em_alta": [
   {
    "assunto": "dor-lombar-cronica",
@@ -15,18 +15,40 @@
   {
    "assunto": "retatrutida-mounjaro",
    "tema": "saude",
-   "canais": 5,
-   "nota_max": 75,
+   "canais": 4,
+   "nota_max": 73,
    "titulos": [
-    "Retatrutida provoca perda de peso maior que do Mounjaro e tem mais efeitos colaterais, diz farmacêutica",
     "Pacientes que usaram retatrutida perderam 6kg a mais do que quem usou Mounjaro; veja comparativo",
-    "Retatrutida demonstra perda de peso maior do que Mounjaro em estudo de comparação direta"
+    "Retatrutida demonstra perda de peso maior do que Mounjaro em estudo de comparação direta",
+    "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound"
+   ]
+  },
+  {
+   "assunto": "risco-cardiaco-antecipado",
+   "tema": "saude",
+   "canais": 4,
+   "nota_max": 66,
+   "titulos": [
+    "Exame de Lp(a) ajuda a identificar risco cardiovascular ao longo da vida",
+    "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde",
+    "5 heart attack and stroke red flags may appear decades before an emergency"
+   ]
+  },
+  {
+   "assunto": "creatina-colesterol",
+   "tema": "ciencia",
+   "canais": 3,
+   "nota_max": 72,
+   "titulos": [
+    "Creatina ajuda a reduzir colesterol e triglicérides? Veja o que diz nova pesquisa brasileira",
+    "Estudo contesta uso de creatina para redução de colesterol e triglicérides",
+    "Creatina pode reduzir colesterol e triglicérides? Estudo avalia se alegações fazem sentido"
    ]
   },
   {
    "assunto": "anvisa-semaglutida-nacional",
    "tema": "saude",
-   "canais": 4,
+   "canais": 3,
    "nota_max": 71,
    "titulos": [
     "Anvisa aprova mais duas canetas para obesidade e diabetes tipo 2",
@@ -36,6 +58,13 @@
   }
  ],
  "top": [
+  {
+   "titulo": "Ingrid Guimarães revela medo no trabalho após menopausa: 'Pode pegar o dinheiro de volta'",
+   "canal": "Globo",
+   "assunto": "ingrid-menopausa-memoria",
+   "nota": 84,
+   "gancho": "Ingrid Guimarães, 53, anda esquecendo falas. Já te aconteceu no trabalho?"
+  },
   {
    "titulo": "A Low Resting Heart Rate Is the New Fitness Flex",
    "canal": "Sua referência",
@@ -98,13 +127,6 @@
    "assunto": "dor-lombar-cronica",
    "nota": 78,
    "gancho": "635 milhões de pessoas com dor na lombar. Você levantou da cadeira hoje?"
-  },
-  {
-   "titulo": "Luz baixa, pouca tela e óculos do sono: o plano do Palmeiras para reduzir cansaço em viagem ao Catar",
-   "canal": "Estadão Saúde",
-   "assunto": "palmeiras-sono-viagem",
-   "nota": 78,
-   "gancho": "O Palmeiras planejou até a luz do quarto. E você na viagem?"
   }
  ]
 }
