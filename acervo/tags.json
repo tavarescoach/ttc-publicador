@@ -1050,7 +1050,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Rua com casa amarela e placa CALLE SIN SALIDA, jaqueta caramelo e gorro, corpo inteiro; slide 9 do carrossel de 14/12."
+  "nota": "Rua com casa amarela e placa CALLE SIN SALIDA, jaqueta caramelo e gorro, corpo inteiro; mesma imagem do Dor → Movimento de 30/11 (render detectou), trocada no carrossel de 14/12."
  },
  "1CP9N6FRRSPDVvEIYH8E8s1RG2GvJcZei": {
   "rosto": "frente",
@@ -2202,7 +2202,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1860.7,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "treino",
+  "sem_camisa": true,
+  "aluno": true,
+  "evitar": true,
+  "nota": "Sem camisa ao lado de outro homem sem camisa, flexionando o braço (pode ser aluno, sem autorização); trocada no Dor → Movimento de 14/12."
  },
  "11Bdi3MAOlCE9T_eMnkx0eCUXqNmi7OgY": {
   "rosto": "frente",
