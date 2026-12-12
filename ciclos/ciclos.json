@@ -1931,5 +1931,111 @@
     "persona": "feminina"
    }
   }
+ },
+ {
+  "id": "c-2026-12-13",
+  "inicio": "2026-12-13",
+  "fim": "2026-12-15",
+  "tema": "Longevidade",
+  "sigla": "LON",
+  "pontuacao": {
+   "LON": 4.271,
+   "EST": 3.373,
+   "FOR": 2.572,
+   "EMA": 1.866,
+   "GLP": 1.694,
+   "MEN": 0.833,
+   "ESP": 0.804,
+   "WEA": 0.198
+  },
+  "excluidos": [
+   "FOR",
+   "EST"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "6c4285d2c5f978d8",
+   "f113ccdede977ada",
+   "734fdb186c61eb63",
+   "52954dd4aa0b441a",
+   "788b716b44bb4c06",
+   "aecd10964b3e65f7",
+   "cac4700475ffaed5",
+   "6821bd8f60af8b56",
+   "74e0f33d3646ec90",
+   "a66c94330d0b87e5",
+   "1e5d5237f8c8e74d",
+   "fcac03feff645f97"
+  ],
+  "famosos": [
+   {
+    "nome": "Jennifer Lopez",
+    "noticia_id": "fcac03feff645f97",
+    "titulo": "Jennifer Lopez dança ao som de sua nova música, e web elogia: 'Definição de beleza eterna'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/jennifer-lopez-danca-com-decote-e-web-elogia.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-11T16:43:24+00:00",
+    "nota": 54,
+    "pessoa_br": false,
+    "imagem": "https://s2-quem.glbimg.com/4W76sPUcv2zSNHsz5CJGhGFRnsQ=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/j/f/gLIqBRQF6ACzUiBvdv4Q/antes-36-.png"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-13",
+    "quando": "2026-12-13T20:00:00-03:00",
+    "arquivo": "2026-12-13/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-13.jpg",
+    "drive_id": "1iySKKBcqYttqcPV9jsIH3pcntdehnF6I",
+    "nome": "IMG_5050.JPEG"
+   },
+   {
+    "dia": "2026-12-14",
+    "quando": "2026-12-14T20:00:00-03:00",
+    "arquivo": "2026-12-14/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-14.jpg",
+    "drive_id": "1_76vDE9mQLPE_EMpcuoRqxrXMpAXZ-fo",
+    "nome": "IMG_0407.JPEG"
+   },
+   {
+    "dia": "2026-12-15",
+    "quando": "2026-12-15T20:00:00-03:00",
+    "arquivo": "2026-12-15/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-15.jpg",
+    "drive_id": "1wteWZgkKxbW9iKi5ZYL2i0hBm9qb_pq0",
+    "nome": "IMG_4646.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-13/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-13-acervo-1.jpg",
+    "drive_id": "1bQ87QkySljPi79cp6KnI6if-gUuUBisz",
+    "nome": "IMG_1840 (1).JPEG"
+   },
+   {
+    "arquivo": "2026-12-13/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-13-acervo-2.jpg",
+    "drive_id": "1Zht30stJA0hoCglNky8jk_VU-6bEhn62",
+    "nome": "IMG_2507.JPEG"
+   },
+   {
+    "arquivo": "2026-12-13/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-13-acervo-3.jpg",
+    "drive_id": "1ahPHVFWCC4gjZe0R6B21DZT6g9OAFbzO",
+    "nome": "IMG_6097.JPEG"
+   },
+   {
+    "arquivo": "2026-12-13/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-13-acervo-4.jpg",
+    "drive_id": "1Mp5arRvxbTF00ZJGE3KWhuLM1cJpyvvK",
+    "nome": "IMG_2483.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-12T05:57-03:00",
+  "status": "escolhido"
  }
 ]
