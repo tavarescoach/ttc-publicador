@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-15-carrossel",
+ "data": "2026-12-15",
+ "quando": "2026-12-15T12:00:00-03:00",
+ "tema": "Longevidade",
+ "funil": "fundo",
+ "pauta": "Juan de Dios Ruiz, 106, e a zona azul de Nicoya que está perdendo a vantagem: uma hora de academia não compensa o dia sentado (alerta, thiago)",
+ "protagonista": {
+  "tipo": "alerta",
+  "persona": "thiago",
+  "desejo": "disposição",
+  "vilao": "o hábito de compensar o dia sentado com uma hora de academia",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Juan de Dios Ruiz, 106, de Nicoya (Costa Rica), trabalhou na roça, toca violão e lê jornal sem ajuda; segundo o demógrafo Luis Rosero-Bixby, homens da região nascidos em 1905 tinham mortalidade adulta 33% menor que a média nacional e os nascidos em 1945, 10% maior, com a troca do trabalho na roça pelo carro e da comida simples pela processada (Reuters, via Tico Times e CP24, 10/12/2026; Folha, 11/12/2026)",
+  "personagem_nome": "Juan",
+  "persona": "thiago",
+  "desejo": "disposição",
+  "vilao": "o hábito de compensar o dia sentado com uma hora de academia",
+  "problema_externo": "dez horas sentado, poucos passos, delivery no jantar",
+  "problema_interno": "treino há anos e sinto que estou perdendo tempo",
+  "problema_filosofico": "",
+  "causa": "em 15 estudos com 47 mil adultos, mais passos por dia estiveram associados a menor risco de morte, com benefício até 8 a 10 mil passos antes dos 60 (Paluch 2022)",
+  "erro": "gastar em suplemento antes de acertar treino, passos, sono e comida",
+  "em_jogo": "a disposição de chegar inteiro aos 80",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia treino, passos, sono e comida, monta treino de 45 a 60 minutos 3 a 4 vezes por semana com meta de passos e acompanha",
+  "plano": [
+   "Avaliar treino, passos, sono e comida",
+   "Montar treinos de 45 a 60 minutos, três ou quatro vezes por semana, com meta de passos nos outros dias",
+   "Acompanhar e ajustar quando a semana muda"
+  ],
+  "sucesso": "de quem compensa o dia sentado para quem se mexe o dia inteiro",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para o amigo que treina uma hora e senta dez",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Mais disposição e autoestima no trabalho e no relacionamento",
+   "dor": "Sensação de estar perdendo tempo: anos treinando e pouca diferença",
+   "erro": "Gastar em suplemento antes de acertar treino, sono e comida",
+   "objecao": "Tem treino de graça no YouTube"
+  }
+ },
+ "legenda": "Treina uma hora e passa dez sentado? A zona azul mais famosa da América Latina está mostrando o preço disso.\n\nJuan de Dios Ruiz tem 106 anos, trabalhou na roça em Nicoya, na Costa Rica, e ainda toca violão. Segundo o demógrafo Luis Rosero-Bixby, os homens da região nascidos em 1905 tinham mortalidade adulta 33% menor que a média do país, e os nascidos em 1945, 10% maior. A reportagem liga a mudança à troca da enxada pelo carro e da comida simples pela processada (Reuters, 10/12/2026). Em 15 estudos com mais de 47 mil adultos, mais passos por dia estiveram associados a menor risco de morte (Paluch et al., Lancet Public Health, 2022).\n\nA cena comum por aqui: treino às 7h, cadeira até as 19h, delivery no jantar e dinheiro indo para suplemento antes de acertar o básico. Depois de anos assim, fica a sensação de estar perdendo tempo.\n\nCom meus alunos eu olho as 24 horas: treino de 45 a 60 minutos, três ou quatro vezes por semana, meta de passos nos outros dias, sono e comida. Treino de graça no YouTube existe, só que ele não sabe como foi a sua semana nem ajusta a carga quando ela muda.\n\nManda para o amigo que treina uma hora e senta dez. E me manda MÉTODO no direct que eu te digo por onde começar a mexer no resto do seu dia.\n\n#tavarescoach #longevidade #zonaazul #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Juan de Dios Ruiz tem 106 anos. A **zona azul dele está sumindo**.",
+   "pessoa": "Juan de Dios Ruiz",
+   "foto": "",
+   "foto_reproducao": "https://f.i.uol.com.br/fotografia/2026/12/10/17969217386b1ad98a4b74e_1796921738_3x2_rt.jpg",
+   "credito_reproducao": "Foto: Reprodução/Folha de S.Paulo (Reuters)",
+   "origem_reproducao": "https://www1.folha.uol.com.br/equilibrio/2026/12/a-famosa-zona-azul-da-costa-rica-esta-perdendo-sua-longevidade.shtml",
+   "fonte": "Reuters e Folha, 10 e 11/12/2026",
+   "link_noticia": "https://www1.folha.uol.com.br/equilibrio/2026/12/a-famosa-zona-azul-da-costa-rica-esta-perdendo-sua-longevidade.shtml",
+   "foco": "center 30%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **disposição até o fim**.",
+   "texto": "Juan trabalhou na roça em Nicoya, na Costa Rica, e aos 106 toca violão e lê jornal sem ajuda. Os homens da região nascidos em 1905 morriam 33% menos que a média do país. Os nascidos em 1945, 10% mais.",
+   "fonte": "Reuters, via Tico Times e CP24, 10/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O hábito",
+   "titulo": "\"Uma hora de academia **compensa o dia sentado**.\"",
+   "texto": "Você treina às 7h, senta às 9h e só levanta para almoçar. Na Nicoya de hoje, o carro e o trator ocuparam o lugar da enxada, e a comida simples virou processada."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você treina há anos e **sente pouca diferença**.",
+   "texto": "A disposição cai à tarde, a barriga continua no lugar e fica a sensação de estar perdendo tempo. O treino acontece, e o resto do dia joga contra ele."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "8",
+   "unidade": "mil passos",
+   "titulo": "por dia já marcam **menos risco de morte**.",
+   "texto": "Em 15 estudos com mais de 47 mil adultos, o risco de morte caiu conforme os passos do dia subiam. Para quem tem menos de 60 anos, o benefício seguiu até cerca de 8 a 10 mil passos.",
+   "fonte": "Paluch et al., Lancet Public Health (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Gastar em suplemento **antes do básico**.",
+   "texto": "Você compra a cápsula da longevidade e o pré-treino da moda, passa dez horas sentado e janta delivery. Em Nicoya, os pesquisadores ligam a perda da vantagem à troca da enxada pelo carro e da comida simples pela processada."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A disposição de **chegar inteiro aos 80**.",
+   "texto": "Jogar bola com o filho, viajar sem dor, trabalhar com energia até o fim do dia. O que você faz entre um treino e outro decide boa parte disso."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Longevidade se constrói **fora da academia também**.",
+   "texto": "**De quem compensa o dia sentado para quem se mexe o dia inteiro.** O treino de força continua essencial. Ele rende mais quando o resto do dia também tem movimento."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu olho para **as suas 24 horas**.",
+   "texto": "Primeiro, avalio treino, passos, sono e comida. Depois, monto treinos de 45 a 60 minutos, três ou quatro vezes por semana, com meta de passos nos outros dias. Por fim, acompanho e ajusto. O vídeo de graça não sabe como foi a sua semana.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-03/acervo-1.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Disposição até os 80 **começa com um plano**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online. Manda este post para o amigo que treina uma hora e senta dez.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

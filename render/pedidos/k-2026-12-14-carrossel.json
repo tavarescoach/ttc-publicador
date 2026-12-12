@@ -1,0 +1,133 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-14-carrossel",
+ "data": "2026-12-14",
+ "quando": "2026-12-14T12:00:00-03:00",
+ "tema": "Longevidade",
+ "funil": "meio",
+ "pauta": "Jennifer Lopez, 57, dança a música nova: força para o osso e leveza depois dos 50, sem medo de ficar grande (espelho, feminina)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "feminina",
+  "desejo": "leveza",
+  "vilao": "o medo de ficar grande com musculação",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Jennifer Lopez, 57, postou na sexta (11) um vídeo dançando Proof of Love, faixa bônus do vinil do álbum Love? (2011), e a web chamou de definição de beleza eterna (Quem, 11/12/2026; lançamento da faixa em 27/11/2026, Stupiddope)",
+  "personagem_nome": "Jennifer",
+  "persona": "feminina",
+  "desejo": "leveza",
+  "vilao": "o medo de ficar grande com musculação",
+  "problema_externo": "corpo mais pesado, escada cansando, mudanças da menopausa",
+  "problema_interno": "meu corpo está mais pesado a cada ano e eu não sei que treino escolher",
+  "problema_filosofico": "",
+  "causa": "no LIFTMOR, 101 mulheres na pós-menopausa com massa óssea baixa treinaram força supervisionada 30 min, 2x por semana, por 8 meses; a densidade da coluna subiu 2,9% e a do controle caiu 1,2% (Watson 2018)",
+  "erro": "trocar de treino toda semana seguindo a aula do vídeo do momento",
+  "em_jogo": "a leveza de subir, carregar e dançar sem pensar",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia força, postura e as orientações do médico, monta dois ou três treinos de força por semana com carga progressiva e acompanha técnica e evolução",
+  "plano": [
+   "Avaliar força, postura e as orientações do seu médico",
+   "Montar dois ou três treinos de força por semana com carga que sobe aos poucos",
+   "Acompanhar a técnica e a evolução de perto"
+  ],
+  "sucesso": "de quem foge do peso para quem treina para continuar dançando",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para a amiga que ainda tem medo do peso",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Recuperar força perdida nos últimos anos e treinar sem dor nas costas ou no ombro",
+   "desejo": "Leveza",
+   "dor": "Medo de ficar grande com musculação",
+   "erro": "Trocar de treino toda semana seguindo vídeo do momento",
+   "objecao": "Posso fazer isso sozinho com um app"
+  }
+ },
+ "legenda": "Aos 57, Jennifer Lopez postou um vídeo dançando a música nova. E você, ainda foge do peso por medo de ficar grande?\n\nNa sexta (11), a cantora dançou Proof of Love, faixa que entrou no vinil do álbum Love?, e a web chamou de definição de beleza eterna. No estudo LIFTMOR, 101 mulheres na pós-menopausa com massa óssea baixa fizeram treino de força supervisionado, 30 minutos, duas vezes por semana, durante 8 meses. A densidade da coluna subiu 2,9% e a do grupo controle caiu 1,2% (Watson et al., J Bone Miner Res, 2018).\n\nO medo de ficar grande leva muita mulher para a aula do vídeo do momento, trocada toda semana. Sem carga que sobe aos poucos, músculo e osso não têm motivo para ficar mais fortes.\n\nCom minhas alunas eu avalio força, postura e as orientações do médico, monto dois ou três treinos de força por semana e acompanho técnica e carga de perto. Um app passa a lista de exercícios. Ajustar a carga ao seu corpo pede alguém olhando a execução. Osteopenia e osteoporose pedem conversa com o seu médico antes de começar.\n\nManda para a amiga que ainda tem medo do peso. E me manda MÉTODO no direct que eu te digo como começar a força sem medo de ficar grande.\n\n#tavarescoach #longevidade #menopausa #musculacao #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Jennifer Lopez, 57, dança a música nova. **E o seu corpo, acompanha?**",
+   "pessoa": "Jennifer Lopez",
+   "foto": "",
+   "foto_reproducao": "https://s2-quem.glbimg.com/4W76sPUcv2zSNHsz5CJGhGFRnsQ=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/j/f/gLIqBRQF6ACzUiBvdv4Q/antes-36-.png",
+   "credito_reproducao": "Foto: Reprodução/Instagram @jlo via Quem",
+   "origem_reproducao": "https://revistaquem.globo.com/noticias/noticia/2026/12/jennifer-lopez-danca-com-decote-e-web-elogia.ghtml",
+   "fonte": "Quem, 11/12/2026",
+   "link_noticia": "https://revistaquem.globo.com/noticias/noticia/2026/12/jennifer-lopez-danca-com-decote-e-web-elogia.ghtml",
+   "foco": "center 25%",
+   "layout": "recorte"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **se mexer com leveza**.",
+   "texto": "Na sexta (11), a cantora postou um vídeo dançando Proof of Love, faixa nova que entrou no vinil do álbum Love?, de 2011. Nos comentários, a web chamou de definição de beleza eterna.",
+   "fonte": "Quem, 11/12/2026; Stupiddope, 27/11/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Musculação vai me **deixar grande**.\"",
+   "texto": "Você prefere a aula de dança, a caminhada, o alongamento. O peso fica para os outros, por medo de engrossar braço e perna."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você sente o corpo **mais pesado a cada ano**.",
+   "texto": "A roupa veste diferente, a escada cansa e a menopausa trouxe mudanças que ninguém explicou direito. Você quer leveza e não sabe que treino escolher."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "2",
+   "unidade": "treinos",
+   "titulo": "de força por semana **fortaleceram o osso**.",
+   "texto": "No estudo LIFTMOR, 101 mulheres na pós-menopausa com massa óssea baixa treinaram força com supervisão, 30 minutos, duas vezes por semana, por 8 meses. A densidade da coluna subiu 2,9% e a do grupo controle caiu 1,2%.",
+   "fonte": "Watson et al., J Bone Miner Res (2018)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Trocar de treino **toda semana**.",
+   "texto": "Você segue a aula do vídeo do momento e muda tudo na semana seguinte. Sem carga que sobe aos poucos, o músculo e o osso não recebem o recado para ficar mais fortes."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A leveza de **subir, carregar e dançar**.",
+   "texto": "Levantar a mala no aeroporto, sentar e levantar do chão com o sobrinho, dançar a festa inteira. É isso que um corpo forte guarda para os próximos anos."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Força é o que deixa **o corpo leve**.",
+   "texto": "**De quem foge do peso para quem treina para continuar dançando.** Com carga bem dosada, o que muda primeiro é firmeza, postura e osso. Ganhar muito volume pede anos de treino específico para isso."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu começo pelo **que você já faz**.",
+   "texto": "Primeiro, avalio força, postura e as orientações do seu médico. Depois, monto dois ou três treinos de força por semana, com carga que sobe aos poucos. Por fim, acompanho a técnica e a evolução, o que um app sozinho não faz.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-13/acervo-1.jpg",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Leveza no corpo **começa com um plano**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online. Manda este post para a amiga que ainda tem medo do peso.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
