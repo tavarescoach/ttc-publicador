@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T14:40:00-03:00",
+ "atualizado_em": "2026-12-12T14:29:14-03:00",
  "em_alta": [
   {
    "assunto": "alcool-beber-menos",
@@ -8,30 +8,30 @@
    "nota_max": 82,
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
-    "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+    "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana",
     "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say"
    ]
   },
   {
-   "assunto": "risco-cardiaco-antecipado",
+   "assunto": "canetas-emagrecedoras-regulacao",
    "tema": "saude",
-   "canais": 4,
-   "nota_max": 62,
+   "canais": 5,
+   "nota_max": 74,
    "titulos": [
-    "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde",
-    "Benefit of statins lasts decades for people at risk of heart disease, study finds",
-    "5 heart attack and stroke red flags may appear decades before an emergency"
+    "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
+    "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
+    "PF encontra bactérias e fungos em canetas emagrecedoras contrabandeadas"
    ]
   },
   {
-   "assunto": "dor-lombar-cronica",
+   "assunto": "zonas-azuis",
    "tema": "saude",
-   "canais": 3,
-   "nota_max": 80,
+   "canais": 4,
+   "nota_max": 64,
    "titulos": [
-    "Rafa Lund: \"tenho hérnia\", \"vou esperar a dor passar\" e as frases que travam a aluna",
-    "Disabling back pain suffered by one group more than others — and everyday mistakes worsen it",
-    "Dor nas costas: por que o problema pesa mais para as mulheres?"
+    "The secrets to living a long and healthy life",
+    "Costa Rica's famed 'Blue Zone' is losing its longevity",
+    "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes"
    ]
   },
   {
@@ -43,50 +43,6 @@
     "Of Fit Feed: a satisfação com a vida chega ao ponto mais baixo entre 47 e 48 anos, e depois sobe",
     "Carol Borba, 41, toca bateria pela primeira vez e conta o sonho que adiou por falta de tempo",
     "How I Forgot My Fitness Goals and Made Exercise Fun Again"
-   ]
-  },
-  {
-   "assunto": "canetas-emagrecedoras-regulacao",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 72,
-   "titulos": [
-    "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
-    "FDA adiciona perda de visão à lista de raros riscos das canetas para obesidade",
-    "MP abre inquérito para investigar medidas da Anvisa sobre a manipulação de canetas emagrecedoras"
-   ]
-  },
-  {
-   "assunto": "nvidia-chips-china",
-   "tema": "negocio",
-   "canais": 3,
-   "nota_max": 6,
-   "titulos": [
-    "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "Raimondo fires back at Lutnick over China AI chip sales: ‘Americans are less safe’",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
-   ]
-  },
-  {
-   "assunto": "vazamento-passaportes",
-   "tema": "tecnologia",
-   "canais": 3,
-   "nota_max": 5,
-   "titulos": [
-    "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
-    "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
-   ]
-  },
-  {
-   "assunto": "mercado-financeiro",
-   "tema": "negocio",
-   "canais": 3,
-   "nota_max": 3,
-   "titulos": [
-    "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
-    "Incorporadora do Bilionário das Filipinas Manuel Villar Atrasa Dívida de R$ 284 Milhões e Entra em Alerta de Rating",
-    "Vanda rejects Bausch Health takeover bid, adopts poison pill"
    ]
   }
  ],
@@ -111,13 +67,6 @@
    "assunto": "longevidade-mainstream",
    "nota": 82,
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
-  },
-  {
-   "titulo": "Luciana Cardoso diz que Faustão está 'em fase ótima': 'Ganhando força para correr uma maratona'",
-   "canal": "Globo",
-   "assunto": "faustao-maratona",
-   "nota": 80,
-   "gancho": "Faustão, 76, tá ganhando força pra correr maratona. E você aos 40?"
   },
   {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
@@ -148,18 +97,25 @@
    "gancho": "\"Tenho hérnia, vou esperar passar.\" Quantas vezes você já disse isso?"
   },
   {
-   "titulo": "Five minutes of vigorous activity a day linked to 50% lower risk of dementia",
-   "canal": "The Guardian",
-   "assunto": "exercicio-cerebro",
-   "nota": 76,
-   "gancho": "Subiu escada hoje? Cinco minutos assim cuidam da sua cabeça."
-  },
-  {
-   "titulo": "Ter braço forte é o novo objetivo das mulheres; veja por que vale investir no treino de superiores",
-   "canal": "Estadão Saúde",
+   "titulo": "Ready State: risco de fratura de quadril na mulher e por que levantar peso",
+   "canal": "Instagram",
    "assunto": "forca-feminina",
    "nota": 76,
-   "gancho": "Braço forte virou meta. Ainda tem medo de ficar grande?"
+   "gancho": "Quadril quebrado mata mais que você imagina. Levanta peso?"
+  },
+  {
+   "titulo": "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
+   "canal": "g1 Saúde",
+   "assunto": "canetas-emagrecedoras-regulacao",
+   "nota": 74,
+   "gancho": "PF abriu as canetas do Paraguai. Achou bactéria e caneta vazia."
+  },
+  {
+   "titulo": "Luz baixa, pouca tela e óculos do sono: o plano do Palmeiras para reduzir cansaço em viagem ao Catar",
+   "canal": "Estadão Saúde",
+   "assunto": "palmeiras-intercontinental",
+   "nota": 74,
+   "gancho": "O Palmeiras viajou pro Catar de óculos do sono. E você no voo de segunda?"
   }
  ]
 }
