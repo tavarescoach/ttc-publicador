@@ -1,6 +1,16 @@
 {
- "coletado_em": "2026-12-13T17:18:17.954824+00:00",
+ "coletado_em": "2026-12-14T00:11:34.697326+00:00",
  "itens": [
+  {
+   "id": "07d941c432d18ec0",
+   "canal": "BBC News",
+   "titulo": "Should India's bank customers be worried about their money?",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+   "publicado_em": "2026-12-13T23:34:11+00:00",
+   "resumo": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "pre": 3.0
+  },
   {
    "id": "611437f5945b1d7d",
    "canal": "BBC News",
@@ -72,16 +82,6 @@
    "pre": 2.0
   },
   {
-   "id": "0caceb32801e6ffb",
-   "canal": "BBC News",
-   "titulo": "Why packaging is becoming collectable",
-   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
-   "publicado_em": "2026-12-11T00:02:31+00:00",
-   "resumo": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-   "pre": 2.0
-  },
-  {
    "id": "5552dae684d2fefa",
    "canal": "BBC News",
    "titulo": "New £200,000 fund to help more people get active",
@@ -100,16 +100,6 @@
    "publicado_em": "2026-12-12T15:02:22+00:00",
    "resumo": "The Environment Agency says there has been recent third party repair work to the watercourse.",
    "pre": 1.0
-  },
-  {
-   "id": "2cf2d8d725b69529",
-   "canal": "Reuters",
-   "titulo": "Novo to invest over $260 million in UK obesity and diabetes research",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGFFUlJpUVNyRTdCUzdJU1ViYmhldUR6Z19QWTFYYVQ3cnJmWG9vNTB3T04xU0dDTVVTck9ielVDRzh1WHhpa1lGaU9KbHJGUE44eEJNbGdveTJXWkszUWRydlJMaDFxb1Z1LTlVUVBKUTRSUEplWVJNMVdmV2NVb3JDS3EzX01lV3JFRXdGUmhnREVzM19pSm93LThJR3ZEdUFsZVVqU0xZLWZ3NWVF?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:03:43+00:00",
-   "resumo": "Novo to invest over $260 million in UK obesity and diabetes research Reuters",
-   "pre": 5.0
   },
   {
    "id": "7110c75248e1d040",
@@ -132,6 +122,16 @@
    "pre": 2.0
   },
   {
+   "id": "70b7eeb3df4c72d4",
+   "canal": "Reuters",
+   "titulo": "Boston Marathon bomber loses bid to overturn death sentence over juror bias",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXBRVGFBYl9QenUyOWtEWVdQQkY0ZU9HWlctRTdYTFMySjlDSHo5V3lKeER1TUdiVkhvbmt6VFhZbVl4QlZzSXN0cGJBR2VFenR3X0VzREdMdHlYY3ZFTEtROFdtR2NFU0RVRDRmZ0hHMXpIRHozX19adWtWSlMwY0FLVFY0WGVWZkE4aGpwZzVNdkJTNDFIdmNNZUVfc3h4U1Y3Zlh3RVd3QVUzZUY4?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-12T02:43:52+00:00",
+   "resumo": "Boston Marathon bomber loses bid to overturn death sentence over juror bias Reuters",
+   "pre": 2.0
+  },
+  {
    "id": "9891489c5df875a0",
    "canal": "Reuters",
    "titulo": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
@@ -142,13 +142,33 @@
    "pre": 2.0
   },
   {
-   "id": "601a225af495c482",
+   "id": "64b987e12267c924",
    "canal": "Reuters",
-   "titulo": "UK Atomic Energy Authority hit by cyber incident",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5",
+   "titulo": "Dubai ruler says he approved record $110 billion budget for 2027-2029",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5",
    "imagem": null,
-   "publicado_em": "2026-12-12T14:03:45+00:00",
-   "resumo": "UK Atomic Energy Authority hit by cyber incident Reuters",
+   "publicado_em": "2026-12-13T09:01:28+00:00",
+   "resumo": "Dubai ruler says he approved record $110 billion budget for 2027-2029 Reuters",
+   "pre": 1.0
+  },
+  {
+   "id": "b4af9772985d9bd5",
+   "canal": "Reuters",
+   "titulo": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXIxeVk1M1F5SDgzdFNNbVFZQTNzMnQ1REhERm91cDVNZlg1NU90NTVPTkJidGdUZEdxVDQtU3NybmdKVU42a0REMDZMbnVMSXhWQjNIZzF1ZjIwdDBwTkRjendPQTBrc2Z4UFFZUzFpa0VoUVg2R2dQMVV2WnJnRmhNWjMxYlg5U3o0UnJQd1NiMW9BamRQdHY5U19aTmVDWXVpMkdWbzUzYWd4MFlMVE1COEVPYU5VcllDRnJscHZmb214aEpV?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-13T01:58:28+00:00",
+   "resumo": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says Reuters",
+   "pre": 1.0
+  },
+  {
+   "id": "c5bd2e7eaff5939d",
+   "canal": "Reuters",
+   "titulo": "Harry and Meghan among millions whose passport data may have been breached",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-12T15:35:47+00:00",
+   "resumo": "Harry and Meghan among millions whose passport data may have been breached Reuters",
    "pre": 1.0
   },
   {
@@ -167,7 +187,7 @@
    "titulo": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY2p2YS1HLWdzQjZiRjZFZFM1czhEY1FkZlAybGNaTlliVm9qa3d4YktwU0F0WHotVVJkeEt5QWsyZERsQktVamVkcGs2eGExcVNvbl9iaGNZTEQ0cUszRHVRUHBmbmdXbENfWmRieXI3bGM3MFV3WXA2Umo4ZkdqTzNadXRfOGhDVExIS3NJMldtTzJkQ2Q1SEExamFUZGt1LTJUMEpnLTd1UzBBZWRhaEhlWHYyck84M0J1YnQ3N2hjcFVpTWc?oc=5",
    "imagem": null,
-   "publicado_em": "2026-12-12T06:25:37+00:00",
+   "publicado_em": "2026-12-12T06:25:00+00:00",
    "resumo": "US prosecutors seek life sentence for Mangione over health insurance executive killing Reuters",
    "pre": 1.0
   },
@@ -177,28 +197,8 @@
    "titulo": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
    "imagem": null,
-   "publicado_em": "2026-12-12T02:23:28+00:00",
+   "publicado_em": "2026-12-12T02:23:00+00:00",
    "resumo": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports Reuters",
-   "pre": 1.0
-  },
-  {
-   "id": "8a1ebc41000c3fc4",
-   "canal": "Reuters",
-   "titulo": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDZfVmkwR3kxUC0yVlBBVGtIbjd1YnlKY2d5VTJHU3paSThWSWpiQW1obUdmcGk0NTVXU3pmb21rbWZGRzhoUVc1b0J0ZVktZkxrRDNWWGM5T3ROcVZTUW12enFzMk4xQXpZcFlZNC02dUdNUWp0aXBRUkt3NXRSdjEyd3h1cDVzMnZBb2FpYkdUZjFjeHItR2hIWTc5QmpfVmVtbnk2NE41Q2c2WV80cjR6MzBlaEZITWZtNFBZQXFuY25pRFVBVTRReERFWFVqS1E?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T22:13:26+00:00",
-   "resumo": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn Reuters",
-   "pre": 1.0
-  },
-  {
-   "id": "9d31b8674f69e099",
-   "canal": "Reuters",
-   "titulo": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T20:17:52+00:00",
-   "resumo": "Dell shares slide as Nscale financing woes put AI data center project on hold Reuters",
    "pre": 1.0
   },
   {
@@ -209,16 +209,6 @@
    "imagem": null,
    "publicado_em": "2026-12-13T05:50:10+00:00",
    "resumo": "Cyberattacks are ravaging the world. And AI is just getting started CNN",
-   "pre": 3.0
-  },
-  {
-   "id": "bfb4711e9f69bb73",
-   "canal": "CNN",
-   "titulo": "A devoted, hardworking father, Chinese chef Jacky Liang dreamed of bringing his son to the US",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pT0x6NE1QemcxQUJ3MU5QZkI0Uk44MFliY0s3R1d3VUk0TXdBQmk1QlFqU1V1dkdxeHg4NmZlSlZyb0VYakRzZ3FjWmk0QmlvYl9ScGdJWWs3d0tZZTFENm14VDJLcllNc1VTQlY1NkRKNklzU25BX2dPdjVTd3c?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T09:00:20+00:00",
-   "resumo": "A devoted, hardworking father, Chinese chef Jacky Liang dreamed of bringing his son to the US CNN",
    "pre": 3.0
   },
   {
@@ -260,6 +250,16 @@
    "publicado_em": "2026-12-11T09:54:03+00:00",
    "resumo": "Russian nuclear plant blast killed scientists behind experimental military project, documents show CNN",
    "pre": 2.0
+  },
+  {
+   "id": "0064e70ee362c1c3",
+   "canal": "CNN",
+   "titulo": "Sen. Cassidy pushes back against Vance's healthcare claims: 'I'm a little more experienced than J.D.'",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fd1BmVkdlZnZIcS1ZRjg1QVRJT2xCSnk2YWZpTDN4RlBEOFVFOWM0anJITWdIOTF6SW5XYkpRa0JMZmxIWTI0U1dBZHYxaTJmSFgxeW1JWWQ3MEIxRHhyZVlhT2lSYlloZlV5V0xmX1ZiZVlXdDJ4M0sxNlJSdw?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-13T16:02:25+00:00",
+   "resumo": "Sen. Cassidy pushes back against Vance's healthcare claims: 'I'm a little more experienced than J.D.' CNN",
+   "pre": 1.0
   },
   {
    "id": "197071cffec79931",
@@ -342,14 +342,14 @@
    "pre": 3.0
   },
   {
-   "id": "686bd1a6ad21b21c",
+   "id": "8d55fb037cc5ff02",
    "canal": "The Guardian",
-   "titulo": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-   "imagem": "https://i.guim.co.uk/img/media/71a6d2a59f129d0b86859033c8ddff1645983574/318_0_3796_3037/master/3796.jpg?width=140&quality=85&auto=format&fit=max&s=8fdcdb7de2dcff35fea625ff16827f7a",
-   "publicado_em": "2026-12-10T19:24:11+00:00",
-   "resumo": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attrac",
-   "pre": 3.0
+   "titulo": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
+   "link": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
+   "imagem": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
+   "publicado_em": "2026-12-13T17:33:15+00:00",
+   "resumo": "These little gifts prove good things come in small packages – no stocking required The best gifts under $10 The best gifts under $50 For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our full array of guides , including the best gifts for people who love sleep and gifts for minimalists . Has the word “stocking stuffer” lost all meaning? It’s often associated with th",
+   "pre": 2.0
   },
   {
    "id": "892a9c7ca9afe82f",
@@ -432,6 +432,16 @@
    "pre": 5.0
   },
   {
+   "id": "28d5aa70731683f5",
+   "canal": "Fox News Health",
+   "titulo": "5 cheap and easy habits to ward off blood sugar spikes",
+   "link": "https://www.foxnews.com/health/5-cheap-habits-ward-off-blood-sugar-spikes",
+   "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/931/523/family-breakfast-birds-eye-view.jpg?ve=1&tl=1",
+   "publicado_em": "2026-12-13T22:23:12+00:00",
+   "resumo": "Walking after meals, eating carbs last and having earlier dinners can help regulate blood sugar, as 8 in 10 adults with prediabetes don't know they have it.",
+   "pre": 4.0
+  },
+  {
    "id": "6f3d04aa948299b2",
    "canal": "Fox News Health",
    "titulo": "Smoking pot for sleep could trigger hidden nighttime effect, study warns",
@@ -450,16 +460,6 @@
    "publicado_em": "2026-12-12T19:43:00+00:00",
    "resumo": "A new Netherlands study of 908 drinkers finds coping motives and chasing a buzz predict alcohol severity across nearly the entire adult lifespan.",
    "pre": 3.0
-  },
-  {
-   "id": "09093bfea5d79a19",
-   "canal": "Fox News Health",
-   "titulo": "Carly Simon shares the early Parkinson’s symptom she first noticed",
-   "link": "https://www.foxnews.com/health/carly-simon-shares-early-parkinsons-symptom-she-first-noticed",
-   "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/carly-simon-performing.jpg?ve=1&tl=1",
-   "publicado_em": "2026-12-10T18:27:27+00:00",
-   "resumo": "Carly Simon discloses the subtle tremor she first noticed and the worsening mobility problems that led to her Parkinson’s diagnosis at Mayo Clinic.",
-   "pre": 2.0
   },
   {
    "id": "a6ef248d514fef93",
@@ -512,16 +512,6 @@
    "pre": 1.4
   },
   {
-   "id": "dd9de98a95ea09c0",
-   "canal": "Fox News (ciência, tech e esporte)",
-   "titulo": "AI robot brain can handle more than 40 household tasks",
-   "link": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-   "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/ai-robot-chores.jpg?ve=1&tl=1",
-   "publicado_em": "2026-12-10T19:15:13+00:00",
-   "resumo": "Embo's Cortex AI robot brain lets humanoids load dishwashers and dust shelves, recovering from mistakes mid-task, but some chores still fail often.",
-   "pre": 1.4
-  },
-  {
    "id": "d74d1207ca725c65",
    "canal": "Fox News (ciência, tech e esporte)",
    "titulo": "Hidden malware found on more than 220,000 Android devices",
@@ -559,16 +549,6 @@
    "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/medical-research.png?ve=1&tl=1",
    "publicado_em": "2026-12-11T18:25:59+00:00",
    "resumo": "Google DeepMind's CellGemma ran over 1 million simulations to find drugs that could make thyroid cancer cells more vulnerable to CAR T-cell therapy.",
-   "pre": 0.7
-  },
-  {
-   "id": "5019999fe175db43",
-   "canal": "Fox News (ciência, tech e esporte)",
-   "titulo": "Fox News AI Newsletter: Quantum threat rising",
-   "link": "https://www.foxnews.com/tech/ai-newsletter-quantum-threat-rising",
-   "imagem": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/Serious-woman-works-on-laptop-computer.jpg?ve=1&tl=1",
-   "publicado_em": "2026-12-10T17:25:37+00:00",
-   "resumo": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
    "pre": 0.7
   },
   {
@@ -822,6 +802,26 @@
    "pre": 5.0
   },
   {
+   "id": "f6c495b5ab8df566",
+   "canal": "Metrópoles",
+   "titulo": "Filha vive 6 meses com corpo do pai e diz à polícia que era \"boneco\"",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWNHNUdpQ3YtY3lPLS1tRENKUFhfM3BweWMzREdBd294Slk1a3l2TEptMjdMTTNIR3FzcnlJMElKazBIb2pPVHBuVFZiX2kwS0lkRlhudktIVVBHZmdYYzgwcGdhOUdVbTVoYkVxallkaVRLc1NUNGVnYVJtQ1hkUXZjWm5WY0RuaWpEX0g3VXJTQ1ZSUnp1T2lDeEc1ZEtUMXZCcDJWU190Q3F0a2ZvXy1tdy1Dbm5tUHc?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-12T13:36:00+00:00",
+   "resumo": "Filha vive 6 meses com corpo do pai e diz à polícia que era \"boneco\" Metrópoles",
+   "pre": 5.0
+  },
+  {
+   "id": "791ee53a21109fd3",
+   "canal": "Metrópoles",
+   "titulo": "Brasil trava trecho de energia e pode forçar G20 sem consenso",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORi1UOW1QY0k1X2xzUmg0bzRNTHZSVl81Rnc5MVVlOFUtYUxUVWpmei1rWl9Hbk55UWR1OXItOHNMS1dNZHJZZjdFYTJUcDZ3ZnJvR3hNam9tR1QzcnpLZHBKOHVuaUl3SlJsNEJ4OXQ2YmJtMXlFUkFKd0NNZVQ0MVJjOFVkdXpKb2xNeHVVTU5uZTRlVXgwd25R?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-13T20:53:00+00:00",
+   "resumo": "Brasil trava trecho de energia e pode forçar G20 sem consenso Metrópoles",
+   "pre": 4.0
+  },
+  {
    "id": "f2b1e5a1870b4a27",
    "canal": "Metrópoles",
    "titulo": "PF encontra bactérias e fungos em canetas emagrecedoras contrabandeadas",
@@ -842,16 +842,6 @@
    "pre": 3.0
   },
   {
-   "id": "e0aaad17393da787",
-   "canal": "Metrópoles",
-   "titulo": "Academia Brasileira de Letras elege palavra do ano pela 1ª vez",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVZTS25wLUVnMHktdWRRMXpGNXVBaFhYRDl3RjltSHhxQzB6MVI0X256LWNLMTAxX0dYcVNzb1BWeHF5SE5UQzZXc0tFNnJ6cDhJUkdycGlYMmxlWElRUmN2UGRwODRhVVNzaGF3dE9WMDZXYlE2VEY3MXltLV8xd1pxY2FfdVBFZk5xTzBIeldCSWl2VUZqLWdReFdZdFE1Mk80YjdoNF92OVc5di0wZ0d3?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-10T23:29:00+00:00",
-   "resumo": "Academia Brasileira de Letras elege palavra do ano pela 1ª vez Metrópoles",
-   "pre": 3.0
-  },
-  {
    "id": "808127d37725c4f3",
    "canal": "Metrópoles",
    "titulo": "Merendeira viraliza exaltando a agricultura familiar na nutrição infantil",
@@ -859,16 +849,6 @@
    "imagem": "https://images.metroimg.com/2026/12/alimentacao-nutritiva-educacao-alimentar-infantil-alimentacao-saudavel.jpeg",
    "publicado_em": "2026-12-13T05:00:36+00:00",
    "resumo": "No interior do MT, Hélia Ribeiro aproveita ingredientes da agricultura familiar e cria receitas que despertam a curiosidade das crianças",
-   "pre": 2.0
-  },
-  {
-   "id": "552632a0cc24803c",
-   "canal": "Metrópoles",
-   "titulo": "GDF autoriza seleção para contratar 326 profissionais de saúde mental",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXd6dlZXWF9xSmIwS0ZBa0lreHJkb0Q3aEFJc2xWbVBPNFY1ZV82UVBkQ1FpclM3V3JRaV9aVlRwU0tvVTFNNFo0VFJGSzRQSE5hVm02S1Awd0hjVTduajhtSFR3MThzQ3pRZEdKazVvd1U0Y1I4blFtTHBEeVRuYnlGSG1EWHYwVHFDTWRISm1mSGtNSUNrRjBtcVVmMHpRazhGUTZvY3FYQ1hxS2Y4b2pMSXNuamJabmow?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T19:02:00+00:00",
-   "resumo": "GDF autoriza seleção para contratar 326 profissionais de saúde mental Metrópoles",
    "pre": 2.0
   },
   {
@@ -972,16 +952,6 @@
    "pre": 1.1
   },
   {
-   "id": "554cf8f185bdfc8b",
-   "canal": "Folha Equilíbrio",
-   "titulo": "Desidratação pode interferir no aproveitamento do whey protein",
-   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/desidratacao-pode-interferir-no-aproveitamento-do-whey-protein.shtml",
-   "imagem": "https://f.i.uol.com.br/fotografia/2023/02/24/167727426463f92c9895d2d_1677274264_3x2_rt.jpg",
-   "publicado_em": "2026-12-10T21:55:00+00:00",
-   "resumo": "Nossos músculos são compostos, em grande parte, por água, o que torna a ingestão de líquidos essencial para a saúde muscular. Mas será que o nível de hidratação também interfere na forma como o corpo aproveita as proteínas para construir e manter a massa magra? Foi o que investigaram pesquisadores da Universidade de Esportes de Pequim, na China, ao avaliar o impacto da desidratação na eficácia do ",
-   "pre": 20.9
-  },
-  {
    "id": "71867a0201054040",
    "canal": "Folha Equilíbrio",
    "titulo": "Na contramão da onda wellness, 'atletas híbridos' treinam pesado sem abrir mão de festas e álcool",
@@ -1052,6 +1022,16 @@
    "pre": 4.4
   },
   {
+   "id": "c8bbff6220680541",
+   "canal": "Folha Equilíbrio",
+   "titulo": "Relação entre mãe e filha pede escuta sem confundir validação",
+   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/relacao-entre-mae-e-filha-pede-escuta-sem-confundir-validacao.shtml",
+   "imagem": "https://f.i.uol.com.br/fotografia/2026/12/10/17969419966b1b28ac390a8_1796941996_3x2_lg.jpg",
+   "publicado_em": "2026-12-13T18:30:00+00:00",
+   "resumo": "Pergunta: Minha filha, mãe do meu único neto, cortou relações comigo por eu não validar os sentimentos dela e não \"respeitar seus limites\". Acredito que, se alguém quer ter seus sentimentos validados, precisa dizer o que sentiu. Adivinhar e fazer suposições sobre como alguém se sente é um exercício inútil. Leia mais (12/13/2026 - 15h30)",
+   "pre": 3.3
+  },
+  {
    "id": "2527b9fe4102c7b2",
    "canal": "Folha Equilíbrio",
    "titulo": "Pesquisa aponta avanço de vacina individualizada contra melanoma",
@@ -1062,14 +1042,14 @@
    "pre": 3.3
   },
   {
-   "id": "fa50786f3a10d56a",
+   "id": "f1c4370082079e86",
    "canal": "Folha Equilíbrio",
-   "titulo": "ABL elege Antonio Carlos Secchin como seu novo presidente após Merval Pereira",
-   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/abl-elege-antonio-carlos-secchin-como-seu-novo-presidente-apos-merval-pereira.shtml",
-   "imagem": "https://f.i.uol.com.br/fotografia/2026/12/09/17968589396b19e43b6b8ce_1796858939_3x2_lg.jpg",
-   "publicado_em": "2026-12-10T20:22:00+00:00",
-   "resumo": "O poeta Antonio Carlos Secchin , de 74 anos, será o novo presidente da Academia Brasileira de Letras . Ele foi eleito na tarde desta quinta-feira (10) em votação com chapa única, uma tradição nunca quebrada na instituição. Leia mais (12/10/2026 - 17h22)",
-   "pre": 3.3
+   "titulo": "Por que aceitar a solidão pode melhorar nossa saúde mental",
+   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/por-que-aceitar-a-solidao-pode-melhorar-nossa-saude-mental.shtml",
+   "imagem": "https://f.i.uol.com.br/fotografia/2026/12/13/17971774446b1ec06437a75_1797177444_3x2_lg.jpg",
+   "publicado_em": "2026-12-13T16:09:00+00:00",
+   "resumo": "Poucas coisas me deixam tão abatido quanto ficar sozinho . Leia mais (12/13/2026 - 13h09)",
+   "pre": 2.2
   },
   {
    "id": "65de6798ef85cbd4",
@@ -1162,13 +1142,13 @@
    "pre": 2.0
   },
   {
-   "id": "5ec2b5464f853475",
+   "id": "a71513f8e2a7b207",
    "canal": "Estadão Saúde",
-   "titulo": "FDA adiciona perda de visão à lista de raros riscos das canetas para obesidade",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcW1yZ201eEVJUHFna0M2MFdnWGlod3loTXhoQzFWRjl5eGRleUp6X0YwcnBfSngwRUQtenVKdVAyRUwyV0trZzNRTU9faHIwZ0Vfb3ljSG1jcy1pRVZGS04zYnJ2LVd0RUcteFpEclJ0eWZXd21vdGtzME1LenJpa0VhVHlZaW9mb3I2cGJtdFpyRk9kZGZQeGhWbHptajRldjdyOU5wRmtjb2N2bFlYelNfUHUxVVRFalpJZDR4NzRacFgzMXJibk42MHpNMjU1VXhqNmJPa1k?oc=5",
+   "titulo": "Mato Grosso transforma rigor nas contas em motor de investimentos",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2Q2TDJjc0NHTUszZWt1VkxYVURYdXkxcXBQdzhDOWJwT0dfdW96WjRYRVpLdE8zVXg0TmNBdmZkSmw2RnY5TmtQUF9QMVBzWHA0ZHZVV0I3MzJwdzlyQXRjTlo3c0dLYmk5Q0FZWVlaS2RyX28wVHZXQkpYbnZFOHAwNTFsRXRreTAwclpyVTMwSUlrYlNOdEJPRTFFenBVV3huR9IBqgFBVV95cUxOSC1LT1F0VGwyWXkzUzNlRU40bXJWQlBiOWxpc1pzWmQ2SGVaeWlJcWdqVmxVSWQ1RXh6Ymt6d2lOTDdTS3VOWHZpQmc2bWNnRDZhTTh6UnhSUTJlQXZEM3JFSmYtYktyWHdjYWF1R0dnY1hsQ2VveDNzRWNSOS1vQjlUdGdpMHhEYXJIYTVfYUJZYVRCTEI1Ry15WFNOLU1BSHpGT2hqbUFoZw?oc=5",
    "imagem": null,
-   "publicado_em": "2026-12-12T10:02:36+00:00",
-   "resumo": "FDA adiciona perda de visão à lista de raros riscos das canetas para obesidade Estadão",
+   "publicado_em": "2026-12-13T08:30:00+00:00",
+   "resumo": "Mato Grosso transforma rigor nas contas em motor de investimentos Estadão",
    "pre": 2.0
   },
   {
@@ -1212,26 +1192,6 @@
    "pre": 4.0
   },
   {
-   "id": "2a03f390df726908",
-   "canal": "Nature News",
-   "titulo": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-   "link": "https://www.nature.com/articles/s41586-026-11528-x",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:00:00+00:00",
-   "resumo": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-   "pre": 1.4
-  },
-  {
-   "id": "3d855858257ef68a",
-   "canal": "Nature News",
-   "titulo": "Briefing Chat: Live from the world’s biggest AI conference",
-   "link": "https://www.nature.com/articles/d41586-026-04071-2",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:00:00+00:00",
-   "resumo": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
-   "pre": 1.4
-  },
-  {
    "id": "b68d43dbded9858f",
    "canal": "Nature News",
    "titulo": "US lawmakers block controversial White House science overhaul",
@@ -1240,46 +1200,6 @@
    "publicado_em": "2026-12-12T00:00:00+00:00",
    "resumo": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
    "pre": 0.7
-  },
-  {
-   "id": "fdbc3431ff72a3ee",
-   "canal": "Nature News",
-   "titulo": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-   "link": "https://www.nature.com/articles/d41586-026-03914-2",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:00:00+00:00",
-   "resumo": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-   "pre": 0.7
-  },
-  {
-   "id": "bcb54bbbb1c7d9d2",
-   "canal": "Nature News",
-   "titulo": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-   "link": "https://www.nature.com/articles/d41586-026-04061-4",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:00:00+00:00",
-   "resumo": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-   "pre": 0.7
-  },
-  {
-   "id": "d47fd2ee792aa101",
-   "canal": "Nature News",
-   "titulo": "Tracking microplastics in wild ecosystems",
-   "link": "https://www.nature.com/articles/d41586-026-03691-y",
-   "imagem": null,
-   "publicado_em": "2026-12-11T00:00:00+00:00",
-   "resumo": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
-   "pre": 0.7
-  },
-  {
-   "id": "a66c94330d0b87e5",
-   "canal": "NYT Well",
-   "titulo": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
-   "link": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
-   "imagem": "https://static01.nyt.com/images/2026/12/10/well/10WELL-HEART1/10WELL-HEART1-mediumSquareAt3X.jpg",
-   "publicado_em": "2026-12-10T20:41:34+00:00",
-   "resumo": "Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.",
-   "pre": 4.0
   },
   {
    "id": "c8906dd225184bbb",
@@ -1299,16 +1219,6 @@
    "imagem": "https://static01.nyt.com/images/2026/12/11/well/11WELL-NL-OFFBEAT-WELLNESS-image/11WELL-NL-OFFBEAT-WELLNESS-image-mediumSquareAt3X.jpg",
    "publicado_em": "2026-12-11T10:03:11+00:00",
    "resumo": "Sniffing books, touching moss and other go-to ways to feel good.",
-   "pre": 1.0
-  },
-  {
-   "id": "f2d56f0e8b484ba3",
-   "canal": "NYT Well",
-   "titulo": "Human Error, Contaminated Treatments: The Dangers of Wellness Clinics",
-   "link": "https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html",
-   "imagem": "https://static01.nyt.com/images/2026/12/09/well/09WELL-MEDSPA-DEATH-image/09WELL-MEDSPA-DEATH-image-mediumSquareAt3X.jpg",
-   "publicado_em": "2026-12-10T20:45:28+00:00",
-   "resumo": "A death in the Bronx this summer underscores the potential risks of under-regulated med spas and other facilities.",
    "pre": 1.0
   },
   {
@@ -1418,7 +1328,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3pCREdTMHo2Q0p5NjFnSXZDcUJQWGdNVGpfbWJFOXN2WG5kTEZ6NHIyZndvWTY4SzlMTHlueF8zSXM5bC02UXZnc2tWdE1OSWRPX3lwSWJxc3hBNWdUTUpwTU9EQ3IxMzJ2Uw?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-11T21:55:47+00:00",
-   "resumo": "Tsai Hung-Tu Bloomberg",
+   "resumo": "Tsai Hung-Tu Bloomberg.com",
    "pre": 1.0
   },
   {
@@ -1428,7 +1338,7 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaVhWWl93SkdmeUlrUFVBek9zdV82Y1JfcUt2cW1MWXpGVmxFalNEVnhZcUxDQWZOdy1JcEdKUlBNUW1fMkFNdXFDUUh2N1VHR0trSGdFeEVtY0E1dDFHRFBGZ0NXM25Jcl9IZndlQjc?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-11T21:55:47+00:00",
-   "resumo": "Joseph Tsai Bloomberg.com",
+   "resumo": "Joseph Tsai Bloomberg",
    "pre": 1.0
   },
   {
@@ -1438,7 +1348,17 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JcEU5Y2RhaVJ6bmVFalZPd3laVVFiOEwtaXVBMU9aMk5KZTNKY2gtQkFQVlVsV2t2VFBHNDFEUVM4U2xoRHdNbm1EMzk4UEZKaWpNNEU1SERJYjRFLWhfRS03bw?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-11T21:55:47+00:00",
-   "resumo": "Billionaires Index Bloomberg.com",
+   "resumo": "Billionaires Index Bloomberg",
+   "pre": 0.0
+  },
+  {
+   "id": "0241174f7d3b6ed1",
+   "canal": "Bloomberg",
+   "titulo": "Sammy Lee & family",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Bdm42cGQ2MXZEXzJkSkRTMkVjWW5kNGo4OXRRRk1yN0FpaG8zbDJqV3QtaXlCTHZhTW5kdV9vM2N3YXBPdThnZi12MURDMXAyV195MnowbUxnUWEwUFBza1JONXJJWW1uY2dSSA?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-11T21:55:47+00:00",
+   "resumo": "Sammy Lee & family Bloomberg",
    "pre": 0.0
   },
   {
@@ -1458,17 +1378,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00TW9iNHNsaEdSSjh4dmhNVUhjTllHSmxvek10bWdqZUE0T1h2VTZxSXMtbnhZc1A3YlpfbV82eWRoR2dMU3hzR0pOMWYyY3A4UXhCN0p5c0NDLTlxTUtlVDVTaUtGdFJMbF9zZw?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-11T21:55:47+00:00",
-   "resumo": "Richest People in United States: Bloomberg Billionaires Index Bloomberg",
-   "pre": 0.0
-  },
-  {
-   "id": "b2c5ba30ba733954",
-   "canal": "Bloomberg",
-   "titulo": "Christopher Olah",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jUUI4a3hQa1V1dnJPVGVjTkZ3eW5ZMGF2QTcwRkhCNGRCMEh0NEpBTllCeDU4RWcxdDhmWFlpSVFoWFJzVmJXbkN1Vlo0NlZJaG9UcWp5dkdxYkxIZ2MzTnc0VzBWa2lnT3VxZGZIeHpic0E?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T21:55:47+00:00",
-   "resumo": "Christopher Olah Bloomberg",
+   "resumo": "Richest People in United States: Bloomberg Billionaires Index Bloomberg.com",
    "pre": 0.0
   },
   {
@@ -1489,16 +1399,6 @@
    "imagem": "https://media.gq.com/photos/6b1c5f781774ecfeb3a038b3/master/pass/LLC_VAA-spatial_0069.jpg",
    "publicado_em": "2026-12-11T20:57:49+00:00",
    "resumo": "Of all his talents, Virgil Abloh’s greatest skill might have been at fostering community. A new exhibition of the late designer’s work in New York seeks to emulate the spaces he created for connection.",
-   "pre": 1.0
-  },
-  {
-   "id": "8abeeae093a2e899",
-   "canal": "Gq",
-   "titulo": "Best Swim Trunks for Men 2026: 15 Editor-Tested Picks",
-   "link": "https://www.gq.com/story/the-best-swim-trunks-for-men",
-   "imagem": "https://media.gq.com/photos/68362b2c7768542874b9ade8/master/pass/Swim%20Trunks%20Lede-scan-final.jpg",
-   "publicado_em": "2026-12-10T22:37:18+00:00",
-   "resumo": "15 stylish pairs, most of which handily double as any-sport shorts.",
    "pre": 1.0
   },
   {
@@ -1532,6 +1432,16 @@
    "pre": 0.0
   },
   {
+   "id": "55c7c1a7ed29fdab",
+   "canal": "Gq",
+   "titulo": "The Real-Life Wardrobe of Tommy Ton, Who Still Wants to Take a Great Photo of Phoebe Philo",
+   "link": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+   "imagem": "https://media.gq.com/photos/6b1b100f32ecfd31680e041a/master/pass/GQ%20RLW-%20TOMMY%20TON.jpg",
+   "publicado_em": "2026-12-11T19:50:24+00:00",
+   "resumo": "The OG street-style photographer tells GQ about his favorite Japanese technical wear, what he still loves about Fashion Week, and why he’ll “never take photos of anyone wearing pajamas.”",
+   "pre": 0.0
+  },
+  {
    "id": "4ccbabc3435e4634",
    "canal": "Vanityfair",
    "titulo": "Oprah Winfrey Explains Her Decision Not to Have Children or Marry Stedman",
@@ -1540,6 +1450,26 @@
    "publicado_em": "2026-12-11T17:29:41+00:00",
    "resumo": "At an event in Miami Beach, the 72-year-old recalled that she used to work up to 17 hours a day and was aware of how demanding it was to raise a child: “I didn’t grow up with the indoctrination that it’s such a wonderful thing.”",
    "pre": 1.0
+  },
+  {
+   "id": "714b55226c6391b7",
+   "canal": "Vanityfair",
+   "titulo": "Meghan Markle and Prince Harry Are Expected to Return to California This Week",
+   "link": "https://www.vanityfair.com/story/prince-harry-meghan-markle-return-california-christmas",
+   "imagem": "https://media.vanityfair.com/photos/6b1ef3aa290d75f5c0e71437/master/pass/2304405720",
+   "publicado_em": "2026-12-13T20:29:24+00:00",
+   "resumo": "The Sussexes are reportedly happy to be back in Britain, but will spend the holidays at their Montecito mansion.",
+   "pre": 0.0
+  },
+  {
+   "id": "d922c575c6389014",
+   "canal": "Vanityfair",
+   "titulo": "Princess Charlotte Paid Tribute to Queen Elizabeth II During Kate Middleton's Together at Christmas Carol Service",
+   "link": "https://www.vanityfair.com/story/princess-charlotte-queen-elizabeth-tribute-together-at-christmas",
+   "imagem": "https://media.vanityfair.com/photos/6b1ee49cfffe41a8ddd96239/master/pass/2308822478",
+   "publicado_em": "2026-12-13T19:02:06+00:00",
+   "resumo": "The 11-year-old royal wore a deeply poignant brooch and a burgundy coat to the Westminster Abbey event.",
+   "pre": 0.0
   },
   {
    "id": "02bef99b25ea4ad6",
@@ -1569,26 +1499,6 @@
    "imagem": "https://media.vanityfair.com/photos/6b1c3b22a10008a8e9f0cf16/master/pass/BFA_57229_8432041.png",
    "publicado_em": "2026-12-11T18:06:03+00:00",
    "resumo": "This week’s True Colors parties with artists and billionaires at The Met, and investigates why the Venice Biennale picked a Sheikha to curate the 2028 show.",
-   "pre": 0.0
-  },
-  {
-   "id": "6ccec0b0a632a3c8",
-   "canal": "Vanityfair",
-   "titulo": "Inside 'Power of Love': The Story of Alvin Ailey and Luther Vandross’s Historic Collaboration",
-   "link": "https://www.vanityfair.com/story/alvin-ailey-power-of-love-luther-vandross",
-   "imagem": "https://media.vanityfair.com/photos/6b1c2659a10008a8e9f0ce86/master/pass/AAADTs%20Jacquelin%20Harris%20and%20Tyrone%20Reese%20in%20Jamar%20Roberts%20Power%20of%20Love.%20Photo%20by%20Christopher%20Duggan_332.jpg",
-   "publicado_em": "2026-12-11T17:37:56+00:00",
-   "resumo": "For the first time, the renowned NYC modern dance troupe has choreographed a ballet set to the musical stylings of late R&B legend Luther Vandross.",
-   "pre": 0.0
-  },
-  {
-   "id": "efa6fe3d0fb96d8e",
-   "canal": "Vanityfair",
-   "titulo": "Inside the Old Hollywood Homes of Natalie Wood, Steve McQueen, Cecil B. DeMille, and More",
-   "link": "https://www.vanityfair.com/photos/the-hollywood-style-book-los-angeles-homes",
-   "imagem": "https://media.vanityfair.com/photos/6b199de33082d84231fa2a77/master/pass/226A_ELISOFON_HOLLYWOOD_STYLE_FO_02200.jpg",
-   "publicado_em": "2026-12-11T13:00:00+00:00",
-   "resumo": "Cult-classic coffee table book The Hollywood Style has been reissued after 57 years, unearthing the homes of Natalie Wood, Steve McQueen, Cecil B. DeMille, and more.",
    "pre": 0.0
   },
   {
@@ -1622,16 +1532,6 @@
    "pre": 2.0
   },
   {
-   "id": "1e5d5237f8c8e74d",
-   "canal": "Nytimes",
-   "titulo": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-10T19:00:07+00:00",
-   "resumo": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say The New York Times",
-   "pre": 2.0
-  },
-  {
    "id": "4fdfe86848d06e1f",
    "canal": "Nytimes",
    "titulo": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
@@ -1662,16 +1562,6 @@
    "pre": 1.0
   },
   {
-   "id": "9c745d095bf4e86f",
-   "canal": "Nytimes",
-   "titulo": "Health",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RTmxkTld6SmNrd2JnaVh3UzN5Y09Cb3dUbk96c0x4QXZJRzE0ajFtMjdCMnF4cHBSbmpLODRzN0pYd3E1OHRCQTE5bm9nLWZRLTluTU9QMjh3VWkwWkd2WXd3?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-11T15:12:57+00:00",
-   "resumo": "Health The New York Times",
-   "pre": 1.0
-  },
-  {
    "id": "4d83c4c4a1d0823b",
    "canal": "Nytimes",
    "titulo": "New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment",
@@ -1684,22 +1574,32 @@
   {
    "id": "1988a459f869ca26",
    "canal": "Nytimes",
-   "titulo": "Surprising Wellness Habits, According to Our Readers",
+   "titulo": "Your Surprising Wellness Habits",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVHpNdHFPcUNCcUhQMV9sTk0xdGcwSElJaGg2aFBDendPSFB1UnZvRFptbGxCLUlOSnVmZ19tVkFRNW9qdkN1SzZBOWtsWHFYS0x6S1VDdW55eGNWRWFDOGFOSUxpeGpQZzlEeWpmNjVDYnZvcjQ4b0JmY0xrcXFyYUZyWm4zdzhPSjFrNXR5WjhyZw?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-11T10:03:11+00:00",
-   "resumo": "Surprising Wellness Habits, According to Our Readers The New York Times",
+   "resumo": "Your Surprising Wellness Habits The New York Times",
    "pre": 1.0
   },
   {
-   "id": "7b089f4dcd2bd952",
-   "canal": "Globo",
-   "titulo": "Ex-Miss Bumbum questiona regras de academia após ser advertida por look: 'O problema é o corpo de quem veste'",
-   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/ex-miss-bumbum-questiona-regras-de-academia-apos-ser-advertida-por-look-o-problema-e-o-corpo-de-quem-veste.ghtml",
-   "imagem": "https://s2-quem.glbimg.com/LorJ_RTcP2Bx1mk9l8Xk6Mahu74=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/N/l/BlGPMQTcyuPmCsNYzhJA/whatsapp-image-2026-12-10-at-15.22.23.jpeg",
-   "publicado_em": "2026-12-11T10:56:52+00:00",
-   "resumo": "A influenciadora Kerolay Chaves, de 25 anos, contou que foi advertida em uma academia por usar uma camisa do Flamengo no estilo cropped, combinada com um short branco. Segundo ela, a roupa foi considerada inadequada para o ambiente de treino. Torcedora do clube carioca, a mineira questiona os critérios utilizados para avaliar os looks de homens e mulheres durante a prática de exercícios. “Se fosse",
-   "pre": 11.0
+   "id": "a163d701cfceeb19",
+   "canal": "Nytimes",
+   "titulo": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKT2ZqdlhzNWhEOWZHQ2lhNk5uRVNXd0E2cXE2Smg3Y2dIQWZ5d19MUWJjNnU4dDNEbDMyZ2hfUDVMYktiRndYVWF6OXltU1U0MnhGU2hiUFk4NDhULXRKNjhmMXJtVlVNak96Y1lSeENJVlV1d2xJamtUQQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-11T10:01:50+00:00",
+   "resumo": "Carrier Snails Actively Choose What to Collect, a New Study Suggests The New York Times",
+   "pre": 1.0
+  },
+  {
+   "id": "2ef57541f4b89afb",
+   "canal": "Nytimes",
+   "titulo": "Remote Health Care Exploded During the Pandemic. Is It Still Necessary?",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ndG1Bbld6dFVPSnpNZS1KWmpXQjlPV3ZoQ1F3YVgzV0JCMlNRRmxBRTJPZUxlbzUyV1g0TWcxRDhqZ0Z0U2hVa1oxS1hNekFhYmlRRkRmRzZrUEQ0ZmJuZmlCbnZlM2tDQXBzeVlfVzVXNGtx?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-11T08:00:00+00:00",
+   "resumo": "Remote Health Care Exploded During the Pandemic. Is It Still Necessary? The New York Times",
+   "pre": 1.0
   },
   {
    "id": "e14db6de60a7702a",
@@ -1712,6 +1612,16 @@
    "pre": 9.0
   },
   {
+   "id": "3d767435546897d5",
+   "canal": "Globo",
+   "titulo": "Thássia Naves anuncia gravidez de segundo filho",
+   "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/thassia-naves-anuncia-gravidez-de-segundo-filho.ghtml",
+   "imagem": "https://s2-quem.glbimg.com/OjvXMbaCa4pBQDfkyUPLN7bACaw=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/G/O/TQay3mTpOUVrZVb9vExg/thassia-naves-1-.jpg",
+   "publicado_em": "2026-12-13T19:46:22+00:00",
+   "resumo": "Thássia Naves, de 37 anos, está grávida do segundo filho. A influenciadora anunciou a novidade neste domingo (13) em um post conjunto com o marido, Artur Attie, com quem tem Joaquim. Em um vídeo, ela aparece mostrando o ultrassom e recebendo od abraços do companheiro e do filho, de apenas três anos. \"Mais um coração batendo dentro do nosso. Obrigada, Deus, por esse presente que tanto desejamos\", d",
+   "pre": 4.0
+  },
+  {
    "id": "814f568f8701ed9f",
    "canal": "Globo",
    "titulo": "Fora da final, Giovana Cordeiro entrega quem gostaria de ver campeão do ‘Dança dos Famosos’",
@@ -1720,6 +1630,16 @@
    "publicado_em": "2026-12-12T10:24:59+00:00",
    "resumo": "Fora da final do Dança dos Famosos por apenas um décimo, Giovana Cordeiro já escolheu quem gostaria de ver com o troféu da edição. A artista, que deixou a competição com o professor Diego Basílio na semifinal do último domingo (6), conta que sua torcida vai para Mell Muzillo, uma das três finalistas da competição. Em entrevista à Quem, ela destaca a força e a representatividade da colega, que enfr",
    "pre": 4.0
+  },
+  {
+   "id": "9acc756a9fb76eff",
+   "canal": "Globo",
+   "titulo": "Sósia de Marília Mendonça vai à festa do filho da cantora e divide opiniões na web",
+   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/sosia-de-marilia-mendonca-vai-a-festa-do-filho-da-cantora-e-divide-opinioes-na-web.ghtml",
+   "imagem": "https://s2-quem.glbimg.com/MLMaNgzauAWOOXlHCX9sbHLF7d8=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/v/n/IufbjzSBaChEZlevtF2A/sosia-marilia.png",
+   "publicado_em": "2026-12-13T17:19:57+00:00",
+   "resumo": "Mariana Brandão, conhecida como sósia de Marília Mendonça, foi convidada e compareceu à festa de aniversário de 7 anos de Léo, filho da cantora com Murilo Huff. Ela fez um vídeo mostrando a decoração da celebração, organizada por Dona Ruth, mãe da sertaneja que morreu em 2021. O vídeo rapidamente se espalhou pelas redes sociais dividindo a opinião de quem se deparava com a situação. \"Esse povo é d",
+   "pre": 3.0
   },
   {
    "id": "07faf8a1ec77c496",
@@ -1782,13 +1702,13 @@
    "pre": 2.0
   },
   {
-   "id": "4081de3af853dad0",
-   "canal": "Globo",
-   "titulo": "Rainha de bateria da Unidos da Ponte desabafa sobre depressão e explica afastamento do Carnaval",
-   "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/rainha-de-bateria-da-unidos-da-ponte-desabafa-sobre-depressao-e-explica-afastamento-do-carnaval.ghtml",
-   "imagem": "https://s2-quem.glbimg.com/eLq_d5kTcrA_xDNGbbpmfrHKtMI=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/K/W/62ljaSQqy6H7MEFoM49w/design-sem-nome-9-.png",
-   "publicado_em": "2026-12-12T13:47:33+00:00",
-   "resumo": "Grazi Xavier, rainha de bateria da Unidos da Ponte, revelou que ficou meses afastada do samba devido à depressão. A empresária e advogada falou sobre o diagnóstico e o retorno ao Carnaval durante o ensaio da escola, nesta sexta-feira (11), em São João de Meriti, na Baixada Fluminense. A sambista contou que acompanhar os ensaios pelas redes sociais durante o afastamento agravava seu sofrimento. “Eu",
+   "id": "ab990e880b211f3f",
+   "canal": "People",
+   "titulo": "Kim Raver on Launching Health Podcast After Playing a Doctor in ‘Grey’s Anatomy’ (Exclusive)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNODZSQkoxYWJQMkdaVlB6VmR5elBKalAwQjZZZVk3M1p5NTZ4NVg5UC1PLUppUjJVVmJoTXFKelpHbGF4bU9BZWNGZm1sVUNDcjF5WWhXR2l0UG5WTlpGRUlLaURwWTk1MHRHQVBaSElIVWh6SzAyRUVpUjdERV9EX0pNWXZ0WWk1cFlhdWdKMU5YejY3MkFzbGVwYTdHVHZtTmRzMEZqSVZwbklHV0szWkg5aw?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-13T19:30:00+00:00",
+   "resumo": "Kim Raver on Launching Health Podcast After Playing a Doctor in ‘Grey’s Anatomy’ (Exclusive) People.com",
    "pre": 2.0
   },
   {
@@ -1852,33 +1772,13 @@
    "pre": 2.0
   },
   {
-   "id": "4e4bdf23f97618dd",
-   "canal": "People",
-   "titulo": "Don McLean’s Cause of Death Confirmed as Cardiac Arrest Brought on by Heart Disease",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckk1cG1ndEVFdUhpNGtvWXlVM1Z2dXlxUVlGSm5zLWM1Zjh5eWZ0ZUlWUHloTkZNSmFjblJIdVVCbl9OWXRpY01GOUc1MkptbFlGNk5aN0s5c2VreWc4cXNBTWtNLW9qQzd6ZTVvbE1KSXBUMkJRRzBINjAzeENnb1FucXRMeWlqNWVwQl9TSFhJMDRuak1J?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-10T22:06:33+00:00",
-   "resumo": "Don McLean’s Cause of Death Confirmed as Cardiac Arrest Brought on by Heart Disease People.com",
-   "pre": 2.0
-  },
-  {
-   "id": "dcef2c625514f68d",
-   "canal": "People",
-   "titulo": "Boy Who Spent 700 Days in the Hospital Is Home in Time for the Holidays with a New Heart (Exclusive)",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkdyamNLT0JsRUg1ejk5V2Jib05XY0tzSmlZM1VIWk5HOHhDMnNER1NsU2RORU9HajgxQ2Q0WHdCbGRnQXNVYlZMM1FTbVVfSzBMYU1xY2ljX19XV1hQSHZwZWJzUzU1UnIzelowSjVqNHpGVDQ5dDRaOVBYR09CMVZQdl9IdldUWmNpb3k1M3J5bTJKakYxdDU3dlZobWd2Z0lHODBuNlhuZw?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-10T21:13:23+00:00",
-   "resumo": "Boy Who Spent 700 Days in the Hospital Is Home in Time for the Holidays with a New Heart (Exclusive) People.com",
-   "pre": 2.0
-  },
-  {
    "id": "2788e19762825aed",
    "canal": "People",
-   "titulo": "Frankie Valli, 92, Hospitalized in Los Angeles amid Ongoing Health Concerns",
+   "titulo": "Frankie Valli, 92, Hospitalized in Los Angeles amid Ongoing Health Concerns: Report",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkdXQWdaSXFXbFRieFo1NEhURHdDMlBzYVBqaVBGMHlRbzNUQ1lsVmFTeTF2RXhrYXJBMHN5N3NYRWZka2NkdDNNazhMNXNfNHY4Ri0xb2k5T0hEdFREMkxpTjlIZExPUHNhb2UyV1c1WGk3Yzc4U3NaWWU4T1piUV9tZm4tS21Hb1FDX1F1Nk5PdmhuMlVCU0MwOFE3TnU3cmhR?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-13T16:10:00+00:00",
-   "resumo": "Frankie Valli, 92, Hospitalized in Los Angeles amid Ongoing Health Concerns People.com",
+   "resumo": "Frankie Valli, 92, Hospitalized in Los Angeles amid Ongoing Health Concerns: Report People.com",
    "pre": 1.0
   },
   {
@@ -1890,6 +1790,26 @@
    "publicado_em": "2026-12-12T15:30:00+00:00",
    "resumo": "Martha Stewart Admits ‘I Live a Pretty Normal Existence’ Despite a ‘Very Heavy Work Schedule’ (Exclusive) People.com",
    "pre": 1.0
+  },
+  {
+   "id": "ee9fcd3e179e1c4a",
+   "canal": "People",
+   "titulo": "Oklahoma High School Football Team Mourns Student, 18, Who Died in Car Crash Days Before Championship Game",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXZzdTh1Wm9Wd2NoUG5SekVwUEdzdUZWcTRGVW51QnUxTXoxS1BpeXRoOHhzZHk2OVFtT0tPRG1DMER6VkI3cGRvZnFFa1hIYXN4SnQ1LV9pVFJqcUttdTNQS1oxN3JUSnZ2eFNMRld6SDFmZ3lfdmQtTXd4TnNRRlFxNWc3NXhfOGxyVHFVMXBVN2JVQThhUDJNQm14TERMaS1qSkF3WDhfOU92eW5VZUpNS3FfNF92ZjlEOWtsRlV5UG1WUFd1N19uQQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-12T14:04:49+00:00",
+   "resumo": "Oklahoma High School Football Team Mourns Student, 18, Who Died in Car Crash Days Before Championship Game People.com",
+   "pre": 1.0
+  },
+  {
+   "id": "c9380f599001e101",
+   "canal": "Vulture",
+   "titulo": "Shameless",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IU0llbl9oLU9OTmN3NTlzekZUVHJDejFCa1hIMFdNOHFoeG1MdXJmZHJMZGYxMHQ2VUNBUUhYRWo3M3RBSXpxNzNWd09WQQ?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-13T21:24:04+00:00",
+   "resumo": "Shameless Vulture",
+   "pre": 0.0
   },
   {
    "id": "5309150387c574d4",
@@ -1912,6 +1832,16 @@
    "pre": 0.0
   },
   {
+   "id": "38e59371c8698e71",
+   "canal": "Vulture",
+   "titulo": "They Mo-capped Gaga, Ooh La La",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5d18zb0p0R1I4c3VVYUZzOVdCYTBURmlrYVNUUklrUHpvSlRaczBxWG5CZ0dLSUR2aEEtZjNianR5SGNpYTBJUl8xYnp4Y2ZtQU5EaHMwamdxNmhVR0VkWXJtMFJUMzg?oc=5",
+   "imagem": null,
+   "publicado_em": "2026-12-11T18:56:00+00:00",
+   "resumo": "They Mo-capped Gaga, Ooh La La Vulture",
+   "pre": 0.0
+  },
+  {
    "id": "ffb22298f0b03801",
    "canal": "Vulture",
    "titulo": "‘Are You Ready for Horny German Teenagers: The Musical?’",
@@ -1922,74 +1852,64 @@
    "pre": 0.0
   },
   {
-   "id": "2287ac59206ea29c",
-   "canal": "Vulture",
-   "titulo": "Satan Has Entered the Netflix Christmas-Movie Canon",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWFkTFhmQkZEb3lOYVNfZ2xJU1RKMkdIUDJJY09LSlFXZ3BycDJoc3NLVGJNSGh3MlZtYTUxVjdqMzVkVjFQWTAxYi1KcGpLbUZmYkNQdWE4ZUlIX0IzMW52RzV2Vi1jYW9BVnlVNzd5OTZnZEFnWTRraVRiTG9DVXhpOFFnMXhQQzBYZ2Y3dVpYZw?oc=5",
-   "imagem": null,
-   "publicado_em": "2026-12-10T18:00:00+00:00",
-   "resumo": "Satan Has Entered the Netflix Christmas-Movie Canon Vulture",
+   "id": "aacb0bc6c80fe0d6",
+   "canal": "Pagesix",
+   "titulo": "Journey pays tribute to drummer Deen Castronovo after shocking death: ‘Devastating’",
+   "link": "https://pagesix.com/2026/12/13/entertainment/journey-pays-tribute-to-drummer-deen-castronovo-after-shocking-death-devastating/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdeen-castronovo-journey-performs-journey-152038003_76cee6.jpg?w%3D1024",
+   "publicado_em": "2026-12-13T23:41:22+00:00",
+   "resumo": "The musician suffered a medical emergency onstage and died just three days after announcing he was stepping away from the iconic band.",
    "pre": 0.0
   },
   {
-   "id": "60b25f9e87e344c9",
+   "id": "f5145d6658fa16d7",
    "canal": "Pagesix",
-   "titulo": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/white-lotus-star-alexandra-daddario-rejects-grueling-hollywood-workouts-at-40-for-routines-that-feel-good/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Falexandra-daddario-attends-28th-annual-152004658.jpg?w%3D683",
-   "publicado_em": "2026-12-13T08:42:46+00:00",
-   "resumo": "\"I hate running. I would never do a marathon,\" she said.",
-   "pre": 8.0
-  },
-  {
-   "id": "5752bf640608f0e1",
-   "canal": "Pagesix",
-   "titulo": "Dick Van Dyke beams in heartwarming snap shared by wife Arlene Silver on his 101st birthday",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/dick-van-dyke-celebrates-101st-birthday-wife-arlene-silver-leads-tributes/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdick-van-dyke-beams-heartwarming-152001161.jpg?w%3D708",
-   "publicado_em": "2026-12-13T08:28:59+00:00",
-   "resumo": "Silver, 55, marked the huge milestone by posting a loved-up throwback photo of the couple.",
-   "pre": 2.0
-  },
-  {
-   "id": "2b70c9fcbdb62948",
-   "canal": "Pagesix",
-   "titulo": "Journey drummer Deen Castronovo dead at 62 following medical emergency during performance",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/journey-drummer-deen-castronovo-dead-at-62/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmusician-deen-castronovo-visits-siriusxm-152037996_60445a.jpg",
-   "publicado_em": "2026-12-13T17:14:33+00:00",
-   "resumo": "The drummer had been performing at a private event and collapsed, KTAR reported.",
+   "titulo": "Teddi Mellencamp shows off dramatic before-and-after pictures of her hair regrowth amid cancer treatment",
+   "link": "https://pagesix.com/2026/12/13/celebrity-news/teddi-mellencamp-shows-off-before-and-after-pictures-of-her-hair-regrowth/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fside-head-completely-bald-please-101969318.jpg",
+   "publicado_em": "2026-12-13T23:22:35+00:00",
+   "resumo": "\"From bald to bob in just a little over 1 year & 7 months,\" she wrote alongside the before-and-after pics.",
    "pre": 0.0
   },
   {
-   "id": "800ed607a1ee4e9f",
+   "id": "0fcc8e2d107835c3",
    "canal": "Pagesix",
-   "titulo": "Lee Majors tributes pour in after actor’s death at 87: Guy Fieri, William Shatner and more",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/lee-majors-tributes-pour-in-after-actors-death-at-87/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flee-majors-german-comic-con-152030914.jpg",
-   "publicado_em": "2026-12-13T16:57:12+00:00",
-   "resumo": "Celebrities have started sharing their memories of late \"Six Million Dollar Man\" star.",
+   "titulo": "Ex-power flack Peggy Siegal is concerned about how to handle ‘Jeffrey Epstein problem’ for upcoming doc",
+   "link": "https://pagesix.com/2026/12/13/society/ex-power-flack-peggy-siegal-is-freaking-out-about-jeffrey-epstein-problem-in-upcoming-doc/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpeggy-siegal-attends-arf-hamptons-151855066.jpg",
+   "publicado_em": "2026-12-13T22:25:38+00:00",
+   "resumo": "Siegal was overheard seeking advice on how to discuss Epstein in her upcoming doc at the Hamptons Documentary Film Festival.",
    "pre": 0.0
   },
   {
-   "id": "78056290f66105b7",
+   "id": "f5c3bba5a248eeeb",
    "canal": "Pagesix",
-   "titulo": "Lee Majors pictured out and about just after his birthday in final photo taken a year before his death at 87",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/lee-majors-pictured-out-and-about-just-after-his-birthday-in-final-photo-taken-a-year-before-his-death-at-87/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fexclusive-web-call-pricing-lee-152025870.jpg",
-   "publicado_em": "2026-12-13T16:20:01+00:00",
-   "resumo": "According to photos obtained by Page Six, the \"Fall Guy\" star was last spotted in Houston in April 2025, two days after his 86th birthday.",
+   "titulo": "‘Baywatch’ star makes shocking sex confession after raking in staggering six figures on OnlyFans",
+   "link": "https://pagesix.com/2026/12/13/celebrity-news/baywatch-star-makes-shocking-sex-confession-after-making-staggering-six-figures-on-onlyfans/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ferika-eleniak-instagram-aug-30-137032246.jpg?w%3D1024",
+   "publicado_em": "2026-12-13T22:10:51+00:00",
+   "resumo": "The actress jokes she has \"cobwebs.\"",
    "pre": 0.0
   },
   {
-   "id": "3628d8ef6f32f1f1",
+   "id": "49a7561420ebe313",
    "canal": "Pagesix",
-   "titulo": "How Jake and Romy Reiner are coping with ‘unimaginable’ grief one year after parents’ gruesome murders",
-   "link": "https://pagesix.com/2026/12/13/celebrity-news/how-jake-and-romy-reiner-are-coping-with-unimaginable-grief-one-year-after-parents-gruesome-murders/",
-   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjake-reiner-romy-reiner-rob-149253894.jpg?w%3D1024",
-   "publicado_em": "2026-12-13T14:02:00+00:00",
-   "resumo": "Rob and Michele Reiner were found dead inside their Los Angeles home on Dec. 14, 2025. Their son Nick has pleaded not guilty to their murders.",
-   "pre": 0
+   "titulo": "Inside NYC’s intimate hit play starring ‘The Gilded Age’ and ‘Gossip Girl’ actors where audience members are served soup",
+   "link": "https://pagesix.com/2026/12/13/society/nycs-intimate-hit-play-starring-the-gilded-age-and-gossip-girl-actors-where-audience-members-are-served-soup/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ftaylor-trensch-slanted-floors-151713789.jpg?w%3D683",
+   "publicado_em": "2026-12-13T21:08:36+00:00",
+   "resumo": "The play stars Taylor Trensch, who recently joined HBO’s “The Gilded Age,” and Adam Chanler-Berat, known for the “Gossip Girl” reboot.",
+   "pre": 0.0
+  },
+  {
+   "id": "c47bc114f5b147f9",
+   "canal": "Pagesix",
+   "titulo": "Paris Hilton’s tweet about feeding dog filet mignon resurfaces amid Nicky’s lobster salad drama",
+   "link": "https://pagesix.com/2026/12/13/celebrity-news/paris-hiltons-tweet-about-feeding-dog-filet-mignon-resurfaces-amid-nickys-lobster-salad-drama/",
+   "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-victor-boyko-getty-images-152051190.jpg?w%3D683",
+   "publicado_em": "2026-12-13T20:21:42+00:00",
+   "resumo": "The \"Simple Life\" star is getting praised for her tweet 15 years ago in light of her little sister's viral scandal.",
+   "pre": 0.0
   },
   {
    "id": "450bc8ab660caf33",
