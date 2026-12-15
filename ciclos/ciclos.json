@@ -2063,5 +2063,116 @@
    }
   },
   "pacote_em": "2026-12-12T16:10-03:00"
+ },
+ {
+  "id": "c-2026-12-16",
+  "inicio": "2026-12-16",
+  "fim": "2026-12-18",
+  "tema": "Treino de força",
+  "sigla": "FOR",
+  "pontuacao": {
+   "FOR": 1.156,
+   "EST": 0.75,
+   "GLP": 0.673,
+   "EMA": 0.223,
+   "MEN": 0.174,
+   "ESP": 0.165,
+   "LON": 0.156,
+   "WEA": 0.0
+  },
+  "excluidos": [
+   "EST",
+   "LON"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "5c5b0b2e80c69756",
+   "b7ea08fc16580dd3",
+   "763ec2a4e8e75761",
+   "aca02b2cd98125da",
+   "60b25f9e87e344c9",
+   "ig-b7eac6dcf3cfec"
+  ],
+  "famosos": [
+   {
+    "nome": "Alexandra Daddario",
+    "noticia_id": "60b25f9e87e344c9",
+    "titulo": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
+    "link": "https://pagesix.com/2026/12/13/celebrity-news/white-lotus-star-alexandra-daddario-rejects-grueling-hollywood-workouts-at-40-for-routines-that-feel-good/",
+    "canal": "Pagesix",
+    "data": "2026-12-13T08:42:46+00:00",
+    "nota": 64,
+    "pessoa_br": false,
+    "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Falexandra-daddario-attends-28th-annual-152004658.jpg?w%3D683"
+   },
+   {
+    "nome": "Ariana Grande",
+    "noticia_id": "b7ea08fc16580dd3",
+    "titulo": "Ariana Grande details gruesome ‘rib popping out’ toll from ‘Eternal Sunshine’ tour preparation",
+    "link": "https://pagesix.com/2026/12/12/entertainment/ariana-grande-details-gruesome-rib-popping-out-toll-from-eternal-sunshine-tour-preparation/",
+    "canal": "Pagesix",
+    "data": "2026-12-12T16:37:12+00:00",
+    "nota": 60,
+    "pessoa_br": false,
+    "imagem": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fariana-grande-details-gruesome-rib-151913901.jpg?w%3D1024"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-16",
+    "quando": "2026-12-16T20:00:00-03:00",
+    "arquivo": "2026-12-16/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-16.jpg",
+    "drive_id": "1Skq0c2UylJNlbtaiq9drCtYYiQHWfinE",
+    "nome": "IMG_9233.JPEG"
+   },
+   {
+    "dia": "2026-12-17",
+    "quando": "2026-12-17T20:00:00-03:00",
+    "arquivo": "2026-12-17/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-17.jpg",
+    "drive_id": "1s4y_vuFoTNR5q51Kyb2O7chyfzAbk1Al",
+    "nome": "IMG_8309.JPEG"
+   },
+   {
+    "dia": "2026-12-18",
+    "quando": "2026-12-18T20:00:00-03:00",
+    "arquivo": "2026-12-18/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-18.jpg",
+    "drive_id": "1AyDHmbxOIOg8CvOB0wCjOaSMKjs9ttz0",
+    "nome": "IMG_0653.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-16/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-16-acervo-1.jpg",
+    "drive_id": "1LzEx8iB_7dmaFw3FqCw96TZzsM9qVV1z",
+    "nome": "IMG_4844.JPEG"
+   },
+   {
+    "arquivo": "2026-12-16/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-16-acervo-2.jpg",
+    "drive_id": "1H6z_nE9LnW-HiVgqzNC75v0mDomduowy",
+    "nome": "IMG_3169.JPEG"
+   },
+   {
+    "arquivo": "2026-12-16/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-16-acervo-3.jpg",
+    "drive_id": "1jUrgnJuKrA_08_2a6O3jSC8BSAT1SluV",
+    "nome": "IMG_7042.JPEG"
+   },
+   {
+    "arquivo": "2026-12-16/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-16-acervo-4.jpg",
+    "drive_id": "1t4EX2pEf8We4nh4c7u86PjmN6o-lO6Pd",
+    "nome": "IMG_8171.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-15T10:29-03:00",
+  "status": "escolhido"
  }
 ]
