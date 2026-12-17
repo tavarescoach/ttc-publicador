@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-16T16:56-03:00",
+ "atualizado_em": "2026-12-16T23:27-03:00",
  "seguidores": 9697,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
-  "alcance": 440.5,
-  "valor": 13.5,
+  "alcance": 439,
+  "valor": 14,
   "taxa": 3.3
  },
  "por_tipo": {
   "IMAGEM": {
    "posts": 23,
-   "alcance_medio": 481,
-   "valor_medio": 31.2
+   "alcance_medio": 488,
+   "valor_medio": 31.6
   },
   "CARROSSEL": {
    "posts": 17,
-   "alcance_medio": 467,
+   "alcance_medio": 469,
    "valor_medio": 13.6
   }
  },
@@ -25,13 +25,13 @@
    "titulo": "Água clara até a canela, pedra grande atrás e o celular bem longe.",
    "tipo": "IMAGEM",
    "quando": "2026-12-10",
-   "alcance": 1001,
-   "views": 2072,
+   "alcance": 1008,
+   "views": 2095,
    "salvos": 11,
    "compart": 3,
    "comentarios": 5,
-   "valor": 217,
-   "taxa": 21.7,
+   "valor": 218,
+   "taxa": 21.6,
    "parcial": false
   },
   {
@@ -53,13 +53,27 @@
    "titulo": "Um barquinho parado na água verde-clara e um paredão de pedra coberto de mato do lado.",
    "tipo": "IMAGEM",
    "quando": "2026-12-03",
-   "alcance": 425,
-   "views": 852,
+   "alcance": 426,
+   "views": 854,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 44,
-   "taxa": 10.4,
+   "taxa": 10.3,
+   "parcial": false
+  },
+  {
+   "id": "18152641930576456",
+   "titulo": "Fim de tarde em Ipanema, com o Dois Irmãos atrás e o sol baixando.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-11",
+   "alcance": 439,
+   "views": 808,
+   "salvos": 0,
+   "compart": 1,
+   "comentarios": 0,
+   "valor": 43,
+   "taxa": 9.8,
    "parcial": false
   },
   {
@@ -67,8 +81,8 @@
    "titulo": "Treino de ontem no @tavarescoachtrainingcenter com meu colega e professor @oliveirabarbosaleo",
    "tipo": "CARROSSEL",
    "quando": "2026-12-10",
-   "alcance": 393,
-   "views": 1058,
+   "alcance": 395,
+   "views": 1059,
    "salvos": 2,
    "compart": 0,
    "comentarios": 0,
@@ -77,17 +91,17 @@
    "parcial": false
   },
   {
-   "id": "18152641930576456",
-   "titulo": "Fim de tarde em Ipanema, com o Dois Irmãos atrás e o sol baixando.",
+   "id": "18100588943143889",
+   "titulo": "Praia de água calma, morro verde atrás e barco ancorado.",
    "tipo": "IMAGEM",
-   "quando": "2026-12-11",
-   "alcance": 436,
-   "views": 802,
+   "quando": "2026-12-14",
+   "alcance": 341,
+   "views": 662,
    "salvos": 0,
-   "compart": 1,
+   "compart": 0,
    "comentarios": 0,
-   "valor": 42,
-   "taxa": 9.6,
+   "valor": 40,
+   "taxa": 11.7,
    "parcial": false
   },
   {
@@ -105,20 +119,6 @@
    "parcial": false
   },
   {
-   "id": "18100588943143889",
-   "titulo": "Praia de água calma, morro verde atrás e barco ancorado.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-14",
-   "alcance": 336,
-   "views": 651,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 39,
-   "taxa": 11.6,
-   "parcial": true
-  },
-  {
    "id": "18152781913563799",
    "titulo": "Deitado numa piscina natural, encostado na pedra, com dois morros no mar ao fundo.",
    "tipo": "IMAGEM",
@@ -133,31 +133,31 @@
    "parcial": false
   },
   {
+   "id": "18106208405412487",
+   "titulo": "Mochila cargueira nas costas, suor na testa e a serra inteira lá atrás.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-07",
+   "alcance": 336,
+   "views": 615,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 37,
+   "taxa": 11.0,
+   "parcial": false
+  },
+  {
    "id": "18029948204936278",
    "titulo": "Dezembro está cheio de plano perfeito que não chega ao Carnaval.",
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
-   "alcance": 953,
-   "views": 1601,
+   "alcance": 959,
+   "views": 1611,
    "salvos": 1,
    "compart": 1,
    "comentarios": 1,
    "valor": 36,
    "taxa": 3.8,
-   "parcial": false
-  },
-  {
-   "id": "18106208405412487",
-   "titulo": "Mochila cargueira nas costas, suor na testa e a serra inteira lá atrás.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-07",
-   "alcance": 334,
-   "views": 612,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 36,
-   "taxa": 10.8,
    "parcial": false
   },
   {
@@ -179,13 +179,13 @@
    "titulo": "Effects ultra hd #personalcopacabana",
    "tipo": "IMAGEM",
    "quando": "2026-12-03",
-   "alcance": 264,
-   "views": 505,
+   "alcance": 262,
+   "views": 507,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 31,
-   "taxa": 11.7,
+   "taxa": 11.8,
    "parcial": false
   },
   {
@@ -193,13 +193,13 @@
    "titulo": "Gorro, cachecol, luva e uma montanha enorme atrás, na beira de uma lagoa no altiplano.",
    "tipo": "IMAGEM",
    "quando": "2026-12-08",
-   "alcance": 302,
-   "views": 544,
+   "alcance": 305,
+   "views": 546,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 28,
-   "taxa": 9.3,
+   "taxa": 9.2,
    "parcial": false
   },
   {
@@ -207,8 +207,8 @@
    "titulo": "A cachoeira resolve o calor. A perna de ontem, só o descanso resolve.",
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
-   "alcance": 531,
-   "views": 964,
+   "alcance": 533,
+   "views": 969,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -221,13 +221,13 @@
    "titulo": "Oito horas de sono em dezembro virou artigo de luxo, eu sei.",
    "tipo": "IMAGEM",
    "quando": "2026-12-12",
-   "alcance": 931,
-   "views": 1551,
+   "alcance": 943,
+   "views": 1564,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 22,
-   "taxa": 2.4,
+   "taxa": 2.3,
    "parcial": false
   },
   {
@@ -245,32 +245,32 @@
    "parcial": false
   },
   {
-   "id": "18122329487581045",
-   "titulo": "Resenha com os amigos, futebol na TV e um chope na mão.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-13",
-   "alcance": 357,
-   "views": 623,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 17,
-   "taxa": 4.8,
-   "parcial": false
-  },
-  {
    "id": "18121465817605357",
    "titulo": "Ele tá relaxado assim porque eu treinei por ele hoje.",
    "tipo": "IMAGEM",
    "quando": "2026-12-15",
-   "alcance": 580,
-   "views": 1021,
+   "alcance": 639,
+   "views": 1096,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
-   "valor": 15,
-   "taxa": 2.6,
+   "valor": 18,
+   "taxa": 2.8,
    "parcial": true
+  },
+  {
+   "id": "18122329487581045",
+   "titulo": "Resenha com os amigos, futebol na TV e um chope na mão.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-13",
+   "alcance": 366,
+   "views": 633,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 17,
+   "taxa": 4.6,
+   "parcial": false
   },
   {
    "id": "18113851424184964",
@@ -291,13 +291,13 @@
    "titulo": "Os seus 70 anos começam a ser construídos nesta semana. Seis ajustes para começar.",
    "tipo": "CARROSSEL",
    "quando": "2026-12-14",
-   "alcance": 207,
-   "views": 546,
+   "alcance": 210,
+   "views": 560,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
    "valor": 14,
-   "taxa": 6.8,
+   "taxa": 6.7,
    "parcial": false
   }
  ]
