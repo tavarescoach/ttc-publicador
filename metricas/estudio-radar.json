@@ -1,37 +1,37 @@
 {
- "atualizado_em": "2026-12-13T14:45:00-03:00",
+ "atualizado_em": "2026-12-17T14:45:00-03:00",
  "em_alta": [
   {
-   "assunto": "alcool-beber-menos",
-   "tema": "saude",
-   "canais": 5,
-   "nota_max": 82,
-   "titulos": [
-    "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
-    "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana",
-    "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say"
-   ]
-  },
-  {
-   "assunto": "canetas-emagrecedoras-regulacao",
-   "tema": "saude",
-   "canais": 5,
-   "nota_max": 74,
-   "titulos": [
-    "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
-    "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
-    "PF encontra bactérias e fungos em canetas emagrecedoras contrabandeadas"
-   ]
-  },
-  {
-   "assunto": "zonas-azuis",
-   "tema": "saude",
+   "assunto": "proteina-menos-longevidade",
+   "tema": "ciencia",
    "canais": 3,
-   "nota_max": 64,
+   "nota_max": 62,
    "titulos": [
-    "The secrets to living a long and healthy life",
-    "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
-    "A famosa 'zona azul' da Costa Rica está perdendo sua longevidade"
+    "Proteína antes de dormir: primeiro a quantidade, depois o horário",
+    "Pesquisa sugere que comer menos proteína pode retardar o envelhecimento",
+    "The secret to a longer life may involve less protein, not fewer calories"
+   ]
+  },
+  {
+   "assunto": "ia-pacto-trump",
+   "tema": "comportamento",
+   "canais": 3,
+   "nota_max": 15,
+   "titulos": [
+    "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+    "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "Little clarity on whether China and US will cooperate on AI ‘guardrails’ following Trump and Xi’s dinner"
+   ]
+  },
+  {
+   "assunto": "huang-nvidia",
+   "tema": "comportamento",
+   "canais": 3,
+   "nota_max": 15,
+   "titulos": [
+    "Top Dem on Oversight Cmte: Huang should not be running Nvidia; “national security crisis”",
+    "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress"
    ]
   }
  ],
@@ -79,25 +79,18 @@
    "gancho": "A meta-análise mais recente sobre séries por semana cabe em um gráfico."
   },
   {
-   "titulo": "Rafa Lund: \"tenho hérnia\", \"vou esperar a dor passar\" e as frases que travam a aluna",
+   "titulo": "\"Tenho hérnia, vou esperar a dor passar\": o que a evidência diz",
    "canal": "Instagram",
-   "assunto": "dor-lombar-cronica",
+   "assunto": "dor-hernia-treino-forca",
    "nota": 80,
-   "gancho": "\"Tenho hérnia, vou esperar passar.\" Quantas vezes você já disse isso?"
+   "gancho": "Tenho hérnia. Vou esperar a dor passar. Quantas vezes você já disse isso?"
   },
   {
-   "titulo": "Ready State: risco de fratura de quadril na mulher e por que levantar peso",
-   "canal": "Instagram",
-   "assunto": "forca-feminina",
-   "nota": 76,
-   "gancho": "Quadril quebrado mata mais que você imagina. Levanta peso?"
-  },
-  {
-   "titulo": "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
-   "canal": "g1 Saúde",
-   "assunto": "canetas-emagrecedoras-regulacao",
-   "nota": 74,
-   "gancho": "PF abriu as canetas do Paraguai. Achou bactéria e caneta vazia."
+   "titulo": "Thalita Zampirolli exibe abdômen definido e revela dieta com 50 ovos por dia para o Carnaval 2027",
+   "canal": "Globo",
+   "assunto": "carnaval-2027-preparacao",
+   "nota": 78,
+   "gancho": "Thalita come 50 ovos por dia pro Carnaval. Você precisa disso?"
   },
   {
    "titulo": "Instagram",
@@ -105,6 +98,13 @@
    "assunto": "tutorial-exercicio",
    "nota": 74,
    "gancho": "Ombro que dói no supino costuma começar na posição do cotovelo."
+  },
+  {
+   "titulo": "Instagram",
+   "canal": "Sua referência",
+   "assunto": "mobilidade-escritorio",
+   "nota": 74,
+   "gancho": "Dia inteiro sentado trava o quadril. Dois movimentos para fazer na mesa."
   }
  ]
 }
