@@ -2174,5 +2174,127 @@
   ],
   "escolhido_em": "2026-12-15T10:29-03:00",
   "status": "escolhido"
+ },
+ {
+  "id": "c-2026-12-19",
+  "inicio": "2026-12-19",
+  "fim": "2026-12-21",
+  "tema": "Emagrecimento",
+  "sigla": "EMA",
+  "pontuacao": {
+   "EMA": 4.512,
+   "LON": 3.912,
+   "GLP": 2.98,
+   "FOR": 2.948,
+   "EST": 1.533,
+   "MEN": 0.872,
+   "WEA": 0.72,
+   "ESP": 0.0
+  },
+  "excluidos": [
+   "LON",
+   "FOR"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EMA": "Chegada do verão (21/12)"
+  },
+  "noticias_base": [
+   "d10ccacc845eaab3",
+   "676dfc46695060dc",
+   "161d6a0a958e410f",
+   "64a10384e5aa7cc1",
+   "b82add0f9a53e1cb",
+   "43b27407e6673fc9"
+  ],
+  "famosos": [
+   {
+    "nome": "Thalita Souza",
+    "noticia_id": "43b27407e6673fc9",
+    "titulo": "Influencer Thalita Souza vai parar no hospital após dieta de 55 ovos por dia",
+    "link": "https://revistaquem.globo.com/saude/noticia/2026/12/influencer-thalita-souza-vai-parar-no-hospital-apos-dieta-de-55-ovos-por-dia.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-18T00:39:45+00:00",
+    "nota": 80,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/OnzVdyJ0Nr0fRP19lCNxSn5hZLI=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/h/e/8SQenkSA6RdN1TIOyrQA/121b.jpg"
+   },
+   {
+    "nome": "Gustavo Poppe",
+    "noticia_id": "161d6a0a958e410f",
+    "titulo": "Como sustos na vida se transformam em 'virada de chave' para mudanças de hábitos",
+    "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/como-sustos-na-vida-se-transformam-em-virada-de-chave-para-mudancas-de-habitos.shtml",
+    "canal": "Folha Equilíbrio",
+    "data": "2026-12-18T07:00:00+00:00",
+    "nota": 73,
+    "pessoa_br": true,
+    "imagem": "https://f.i.uol.com.br/fotografia/2026/12/16/17974504006b22eaa01d210_1797450400_3x2_xl.jpg"
+   },
+   {
+    "nome": "Luke Thallon",
+    "noticia_id": "b59e17b7ccaf5069",
+    "titulo": "‘Harry Potter’ Star Luke Thallon Shares His Diet Secrets for Fitting into Costume (Exclusive)",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xIY19iekM2NFpPRTNnNzM5YmEzd0xmcDFHdzJXYkpUdE1UN1JZYkVIU0VXc2RCQjZpTE01Yjl1UlR0aW56Z0cycERQSjNSbnFyRkFyN3Rfb2NtTnQ1bDViX1NreTlGclRMVndKdlRTM1BjeVJkSHo1Q3dYY0ltdy1LNXZjQ3V6d3RVcWx2b2NEQQ?oc=5",
+    "canal": "People",
+    "data": "2026-12-17T19:51:52+00:00",
+    "nota": 38,
+    "pessoa_br": false,
+    "imagem": null
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-19",
+    "quando": "2026-12-19T20:00:00-03:00",
+    "arquivo": "2026-12-19/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-19.jpg",
+    "drive_id": "1DqxL3ybbbC7V4wk7t0PKHGlw4kmDhuuG",
+    "nome": "IMG_1880.JPEG"
+   },
+   {
+    "dia": "2026-12-20",
+    "quando": "2026-12-20T20:00:00-03:00",
+    "arquivo": "2026-12-20/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-20.jpg",
+    "drive_id": "15mbUGQHAIYkbR3hIZUyME-ItCic7pVTL",
+    "nome": "IMG_4207.JPEG"
+   },
+   {
+    "dia": "2026-12-21",
+    "quando": "2026-12-21T20:00:00-03:00",
+    "arquivo": "2026-12-21/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-21.jpg",
+    "drive_id": "113Xuf8Bfm0_yyxveQafGs2KNdLLM6m9g",
+    "nome": "IMG_1973.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-19/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-19-acervo-1.jpg",
+    "drive_id": "1MrXmiePHnNg-kK-XoregaxOZNKG27VIz",
+    "nome": "IMG_8988.JPEG"
+   },
+   {
+    "arquivo": "2026-12-19/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-19-acervo-2.jpg",
+    "drive_id": "16DROfZYyWJxrKDLO0Nkqv4pN3SJfDpRz",
+    "nome": "IMG_1868.JPEG"
+   },
+   {
+    "arquivo": "2026-12-19/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-19-acervo-3.jpg",
+    "drive_id": "1gelQJviwqmj_vKwJZFYCGDdptGbZBA0Z",
+    "nome": "4819a369-b09f-49e9-aef5-12c652dc428c.jpg"
+   },
+   {
+    "arquivo": "2026-12-19/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-19-acervo-4.jpg",
+    "drive_id": "1BXczvmbQku6Vla6qcgao76mWWb2Vcosp",
+    "nome": "IMG_5007.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-18T15:11-03:00",
+  "status": "escolhido"
  }
 ]
