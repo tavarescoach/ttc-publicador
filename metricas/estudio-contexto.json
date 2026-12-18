@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-17T22:29-03:00",
- "seguidores": 9695,
+ "atualizado_em": "2026-12-18T13:15-03:00",
+ "seguidores": 9690,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
   "alcance": 446.0,
@@ -10,13 +10,13 @@
  "por_tipo": {
   "IMAGEM": {
    "posts": 23,
-   "alcance_medio": 498,
-   "valor_medio": 31.7
+   "alcance_medio": 500,
+   "valor_medio": 31.9
   },
   "CARROSSEL": {
    "posts": 17,
-   "alcance_medio": 474,
-   "valor_medio": 13.7
+   "alcance_medio": 477,
+   "valor_medio": 13.8
   }
  },
  "posts": [
@@ -25,13 +25,13 @@
    "titulo": "Água clara até a canela, pedra grande atrás e o celular bem longe.",
    "tipo": "IMAGEM",
    "quando": "2026-12-10",
-   "alcance": 1031,
-   "views": 2147,
+   "alcance": 1039,
+   "views": 2163,
    "salvos": 11,
    "compart": 3,
    "comentarios": 5,
-   "valor": 219,
-   "taxa": 21.2,
+   "valor": 221,
+   "taxa": 21.3,
    "parcial": false
   },
   {
@@ -39,8 +39,8 @@
    "titulo": "Água transparente até a cintura, mar aberto até onde a vista alcança e um sorriso de lado.",
    "tipo": "IMAGEM",
    "quando": "2026-12-05",
-   "alcance": 475,
-   "views": 970,
+   "alcance": 476,
+   "views": 971,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -82,7 +82,7 @@
    "tipo": "CARROSSEL",
    "quando": "2026-12-10",
    "alcance": 396,
-   "views": 1062,
+   "views": 1064,
    "salvos": 2,
    "compart": 0,
    "comentarios": 0,
@@ -95,13 +95,13 @@
    "titulo": "Praia de água calma, morro verde atrás e barco ancorado.",
    "tipo": "IMAGEM",
    "quando": "2026-12-14",
-   "alcance": 357,
-   "views": 689,
+   "alcance": 363,
+   "views": 699,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 40,
-   "taxa": 11.2,
+   "taxa": 11.0,
    "parcial": false
   },
   {
@@ -110,7 +110,7 @@
    "tipo": "CARROSSEL",
    "quando": "2026-12-04",
    "alcance": 613,
-   "views": 1532,
+   "views": 1535,
    "salvos": 1,
    "compart": 1,
    "comentarios": 2,
@@ -137,8 +137,8 @@
    "titulo": "Mochila cargueira nas costas, suor na testa e a serra inteira lá atrás.",
    "tipo": "IMAGEM",
    "quando": "2026-12-07",
-   "alcance": 338,
-   "views": 617,
+   "alcance": 340,
+   "views": 621,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -151,8 +151,8 @@
    "titulo": "Dezembro está cheio de plano perfeito que não chega ao Carnaval.",
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
-   "alcance": 961,
-   "views": 1617,
+   "alcance": 964,
+   "views": 1621,
    "salvos": 1,
    "compart": 1,
    "comentarios": 1,
@@ -166,7 +166,7 @@
    "tipo": "IMAGEM",
    "quando": "2026-12-04",
    "alcance": 769,
-   "views": 1473,
+   "views": 1474,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -208,7 +208,7 @@
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
    "alcance": 534,
-   "views": 971,
+   "views": 972,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -231,6 +231,20 @@
    "parcial": false
   },
   {
+   "id": "18121465817605357",
+   "titulo": "Ele tá relaxado assim porque eu treinei por ele hoje.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-15",
+   "alcance": 713,
+   "views": 1225,
+   "salvos": 0,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 20,
+   "taxa": 2.8,
+   "parcial": false
+  },
+  {
    "id": "18062753576645900",
    "titulo": "Eu acho ótimo quando alguém fala abertamente de cuidar do corpo perto dos 50. Só queria que o treino de força",
    "tipo": "CARROSSEL",
@@ -245,31 +259,17 @@
    "parcial": false
   },
   {
-   "id": "18121465817605357",
-   "titulo": "Ele tá relaxado assim porque eu treinei por ele hoje.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-15",
-   "alcance": 690,
-   "views": 1188,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 19,
-   "taxa": 2.8,
-   "parcial": false
-  },
-  {
    "id": "18122329487581045",
    "titulo": "Resenha com os amigos, futebol na TV e um chope na mão.",
    "tipo": "IMAGEM",
    "quando": "2026-12-13",
-   "alcance": 371,
-   "views": 641,
+   "alcance": 372,
+   "views": 642,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 18,
-   "taxa": 4.9,
+   "taxa": 4.8,
    "parcial": false
   },
   {
@@ -291,13 +291,13 @@
    "titulo": "Os seus 70 anos começam a ser construídos nesta semana. Seis ajustes para começar.",
    "tipo": "CARROSSEL",
    "quando": "2026-12-14",
-   "alcance": 226,
-   "views": 592,
+   "alcance": 237,
+   "views": 622,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
    "valor": 14,
-   "taxa": 6.2,
+   "taxa": 5.9,
    "parcial": false
   }
  ]
