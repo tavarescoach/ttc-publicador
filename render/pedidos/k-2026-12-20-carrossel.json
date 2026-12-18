@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-20-carrossel",
+ "data": "2026-12-20",
+ "quando": "2026-12-20T12:00:00-03:00",
+ "tema": "Emagrecimento",
+ "funil": "meio",
+ "pauta": "Thalita Souza e os 55 ovos por dia: a proteína tem teto e quem constrói músculo é o treino (alerta, thiago)",
+ "protagonista": {
+  "tipo": "alerta",
+  "persona": "thiago",
+  "desejo": "um corpo que mostre que treina",
+  "vilao": "a crença de que mais proteína sempre vira mais músculo",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "Thalita Souza, influenciadora e atriz da RedeTV!, contou que tentou 55 ovos por dia para ganhar massa, passou mal no segundo dia e foi ao pronto-socorro; exames descartaram infecção e a equipe suspeitou de sobrecarga digestiva; a ligação com a dieta é suspeita dela (OFuxico, 17/12/2026)",
+  "personagem_nome": "Thalita",
+  "problema_externo": "treina há anos, capricha na proteína e o corpo muda pouco",
+  "problema_interno": "estou perdendo tempo, quem começou depois está melhor",
+  "causa": "em 49 estudos com 1.863 pessoas, o ganho de massa com proteína parou de crescer perto de 1,6 g por kg por dia (Morton 2018)",
+  "erro": "gastar em suplemento antes de acertar treino, sono e comida",
+  "em_jogo": "mais um ano treinando para ficar igual",
+  "guia_autoridade": "Luan registra cargas, monta 45 a 60 minutos de treino e deixa a dieta com o nutricionista",
+  "plano": [
+   "Avaliar treino, sono e comida",
+   "Montar semanas com carga registrada",
+   "Acompanhar vídeo e progressão"
+  ],
+  "sucesso": "de quem coleciona exagero para quem registra progresso",
+  "cta_transicao": "salvar para a próxima dieta maluca do feed",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Perder a barriga sem perder o pouco de massa que ganhou",
+   "desejo": "Ter um corpo que mostre que ele treina",
+   "dor": "Sensação de estar perdendo tempo: anos treinando e pouca diferença",
+   "erro": "Gastar em suplemento antes de acertar treino, sono e comida",
+   "objecao": "Treino online não funciona, preciso de alguém do lado"
+  },
+  "persona": "thiago",
+  "desejo": "um corpo que mostre que treina",
+  "vilao": "a crença de que mais proteína sempre vira mais músculo",
+  "problema_filosofico": "",
+  "guia_empatia": "",
+  "cta_direto": "MÉTODO no direct"
+ },
+ "legenda": "55 ovos por dia. Eita ferro, nem a galinha acompanha.\n\nThalita Souza contou que tentou essa dieta para ganhar massa. No segundo dia passou mal e foi parar no pronto-socorro. Os exames descartaram infecção, e ela suspeita do exagero (OFuxico, 17/12/2026). Na ciência, a conta tem teto: em 49 estudos com musculação, o ganho de massa parou de crescer perto de 1,6 g de proteína por quilo de peso por dia (Morton et al., Br J Sports Med, 2018).\n\nVocê provavelmente não come 55 ovos. Só que talvez gaste em suplemento, durma mal e não lembre a carga do supino da semana passada. Aí passam anos com pouca diferença no corpo.\n\nCom meus alunos, a carga vai para o registro e o treino muda quando ela para de subir. No online é igual: você manda o vídeo da execução e eu corrijo. A quantidade de proteína para o seu caso quem fecha é o nutricionista.\n\nSalva para quando aparecer a próxima dieta maluca no feed. E me manda MÉTODO no direct que eu te digo o que olhar primeiro no seu treino.\n\n#tavarescoach #emagrecimento #proteina #musculacao #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Thalita Souza comeu **55 ovos por dia** e foi ao pronto-socorro. Você exagera em quê?",
+   "pessoa": "Thalita Souza",
+   "foto": "",
+   "foto_reproducao": "https://ofuxico.com.br/wp-content/uploads/2026/12/thalita-souza-divulgacao.jpg",
+   "credito_reproducao": "Foto: Reprodução/OFuxico (divulgação)",
+   "origem_reproducao": "https://ofuxico.com.br/saude/influenciadora-passa-mal-apos-consumir-55-ovos-por-dia-entenda-os-riscos/",
+   "fonte": "OFuxico, 17/12/2026",
+   "link_noticia": "https://ofuxico.com.br/saude/influenciadora-passa-mal-apos-consumir-55-ovos-por-dia-entenda-os-riscos/",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer um corpo que **mostre que você treina**.",
+   "texto": "Thalita buscava massa muscular. No segundo dia de dieta, teve náusea e dor na barriga e foi ao pronto-socorro. Os exames descartaram infecção. A ligação com os ovos é uma suspeita dela.",
+   "fonte": "OFuxico, 17/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Se proteína é bom, **o dobro é melhor**.\"",
+   "texto": "Você põe mais um scoop, mais uma clara, mais uma barrinha. O treino continua o mesmo de março, com a mesma carga e a mesma ordem."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Anos treinando e **pouca diferença na foto**.",
+   "texto": "Você acorda cedo, paga a academia, capricha na comida e o corpo quase não muda. Quem começou depois já aparece mais. Dá a sensação de estar perdendo tempo."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "titulo": "de proteína por dia e **o ganho já estabilizou**.",
+   "texto": "Em 49 estudos com 1.863 pessoas que faziam musculação, comer mais proteína ajudou até perto desse ponto. Acima dele, a massa magra parou de subir junto.",
+   "numero": "1,6",
+   "unidade": "g por quilo",
+   "fonte": "Morton et al., Br J Sports Med (2018)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Gastar em suplemento **antes do básico**.",
+   "texto": "Você sabe o sabor do seu whey e não sabe a carga do agachamento da semana passada. O músculo cresce quando o treino pede mais dele. A proteína entra como material de obra."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Mais um ano **para ficar igual**.",
+   "texto": "O tempo de academia você já gasta. Falta ele aparecer na carga, na roupa e na foto do próximo verão."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Proteína tem teto. **Progressão tem caminho**.",
+   "texto": "**De quem coleciona exagero para quem registra progresso.** A comida sustenta o treino, e o treino dá o motivo para o músculo ficar enquanto a gordura desce."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu olho **a carga** antes do prato.",
+   "texto": "Primeiro, avalio treino, sono e comida. Depois, monto treinos de 45 a 60 minutos com carga registrada. Por fim, acompanho a evolução. No online, você manda o vídeo e eu corrijo a execução. A dieta fica com o nutricionista.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-03/acervo-2.jpg",
+   "foco": "30% center"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu treino merece **um plano que anda**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online. Salva este post para a próxima dieta maluca do feed.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

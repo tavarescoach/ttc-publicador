@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-21-carrossel",
+ "data": "2026-12-21",
+ "quando": "2026-12-21T12:00:00-03:00",
+ "tema": "Emagrecimento",
+ "funil": "fundo",
+ "pauta": "Gustavo Poppe, 55, o susto do seguro de vida e o efeito sanfona: o que segura o peso depois (espelho, rafael)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "rafael",
+  "desejo": "a saúde sob controle",
+  "vilao": "o hábito de esperar um susto para começar",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Gustavo Poppe, 55, economista e escritor, ouviu de um corretor que o seguro de vida poderia ser recusado por causa da saúde; foi de 120 kg para 93 kg depois de décadas de efeito sanfona, com exercício, dieta balanceada e tirzepatida desde janeiro (Folha, 18/12/2026)",
+  "personagem_nome": "Gustavo",
+  "problema_externo": "ganho de peso lento desde os 30 e perda que volta",
+  "problema_interno": "perdi o controle de uma coisa que antes era fácil",
+  "causa": "em 29 estudos americanos, cinco anos depois do programa a pessoa mantinha em média cerca de 3 kg perdidos; quem se exercitava mais manteve mais (Anderson 2001)",
+  "erro": "começar com tudo na segunda e sumir em três semanas",
+  "em_jogo": "escolher a hora em vez de ser escolhido por ela",
+  "guia_autoridade": "Luan avalia, marca horário na agenda e tem versão do treino para semana de viagem",
+  "plano": [
+   "Avaliar ponto de partida e agenda",
+   "Marcar os treinos como reunião, com versão para viagem",
+   "Acompanhar e reavaliar"
+  ],
+  "sucesso": "de quem reage ao susto para quem já tem horário marcado",
+  "cta_transicao": "mandar para o sócio que vai começar em janeiro",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Sentir que tem a saúde sob controle, como tem a empresa",
+   "dor": "Sensação de ter perdido o controle de algo que antes era fácil",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  },
+  "persona": "rafael",
+  "desejo": "a saúde sob controle",
+  "vilao": "o hábito de esperar um susto para começar",
+  "problema_filosofico": "",
+  "guia_empatia": "",
+  "cta_direto": "MÉTODO no direct"
+ },
+ "legenda": "Você faz seguro do carro todo ano. E do corpo, cuida quando?\n\nO economista Gustavo Poppe, 55, contou à Folha que procurou um seguro de vida e ouviu do corretor que a proposta poderia ser recusada por causa da saúde. Ele vinha de décadas de efeito sanfona. Hoje faz exercício, segue dieta balanceada e usa tirzepatida, com 27 kg a menos. Manter é a parte difícil: em 29 estudos, cinco anos depois do programa a pessoa segurava em média uns 3 kg da perda, e quem se exercitava mais segurava mais (Anderson et al., Am J Clin Nutr, 2001).\n\nA cena de janeiro você conhece: cinco treinos na primeira semana, dieta nova, uma viagem de trabalho na terceira e sumiu. Fica a sensação de ter perdido o controle de uma coisa que era fácil.\n\nSe a sua agenda muda muito, o plano já nasce com isso. Com meus alunos eu marco o treino como reunião e deixo pronta a versão curta para semana de viagem. Remédio é conversa com o médico.\n\nManda para o sócio que jurou começar em janeiro. E me manda MÉTODO no direct que eu te mostro como encaixar o primeiro mês na sua agenda.\n\n#tavarescoach #emagrecimento #efeitosanfona #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Gustavo Poppe, 55, levou um **susto do corretor de seguro**. Você espera o seu?",
+   "pessoa": "Gustavo Poppe",
+   "foto": "",
+   "foto_reproducao": "https://f.i.uol.com.br/fotografia/2026/12/16/17974504006b22eaa01d210_1797450400_3x2_xl.jpg",
+   "credito_reproducao": "Foto: Reprodução/Folha de S.Paulo",
+   "origem_reproducao": "https://www1.folha.uol.com.br/equilibrio/2026/12/como-sustos-na-vida-se-transformam-em-virada-de-chave-para-mudancas-de-habitos.shtml",
+   "fonte": "Folha de S.Paulo, 18/12/2026",
+   "link_noticia": "https://www1.folha.uol.com.br/equilibrio/2026/12/como-sustos-na-vida-se-transformam-em-virada-de-chave-para-mudancas-de-habitos.shtml",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer a saúde **sob controle**.",
+   "texto": "Gustavo, economista, ouviu que o seguro de vida poderia ser recusado por causa da saúde. Vinha de décadas de efeito sanfona. Hoje se exercita, segue dieta balanceada e usa tirzepatida desde janeiro.",
+   "fonte": "Folha de S.Paulo, 18/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O hábito",
+   "titulo": "\"Quando o exame vier ruim, **eu começo**.\"",
+   "texto": "Você revisa o carro na data, renova o contrato antes de vencer e acompanha o caixa toda semana. O corpo fica para quando sobrar tempo ou quando alguém assustar você."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você perdeu o controle de algo **que era fácil**.",
+   "texto": "Aos 25, bastava cortar o chope por duas semanas. Agora o peso sobe um pouco por ano, desce em janeiro e volta antes do Carnaval."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "titulo": "é o que se mantém, em média, **cinco anos depois**.",
+   "texto": "Foram 29 estudos com programas de emagrecimento nos Estados Unidos. A maior parte do peso voltou. Em seis deles, os grupos que se exercitavam mais mantiveram uma perda maior.",
+   "numero": "3",
+   "unidade": "kg",
+   "fonte": "Anderson et al., Am J Clin Nutr (2001)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Começar com tudo na segunda e **sumir em três semanas**.",
+   "texto": "Cinco treinos, dieta nova e corrida no sábado. Aí vem uma viagem, um jantar com cliente e o plano inteiro cai, porque ele só funcionava na semana perfeita."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Você escolhe a hora, **ou ela escolhe você**.",
+   "texto": "Dá para começar numa semana comum, com calma e com a agenda aberta. Assim, o próximo check-up vira acompanhamento."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "O susto dá a partida. **A rotina segura o peso**.",
+   "texto": "**De quem reage ao susto para quem já tem horário marcado.** Gustavo disse que espera que este emagrecimento seja o último da vida dele. O que sustenta esse plano é a semana comum."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Agenda que muda pede **plano que muda junto**.",
+   "texto": "Primeiro, avalio o ponto de partida e a sua semana real. Depois, marco os treinos como reunião e deixo pronta a versão curta para viagem. Por fim, acompanho e reavalio, com a carga registrada.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-21/acervo-2.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Comece numa **semana comum**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana: 40 minutos para medir o ponto de partida e sair com direção. Manda para o sócio que jurou começar em janeiro.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

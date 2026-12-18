@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-19-carrossel",
+ "data": "2026-12-19",
+ "quando": "2026-12-19T12:00:00-03:00",
+ "tema": "Emagrecimento",
+ "funil": "meio",
+ "pauta": "Solange Gomes, 53, a menopausa e o emagrecimento de dois anos: a musculação que protege a massa magra (espelho, feminina)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "feminina",
+  "desejo": "segurança no próprio corpo",
+  "vilao": "a crença de que depois da menopausa o corpo não responde mais",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "Solange Gomes, 53, contou que a menopausa afetou o ganho de peso e que perdeu cerca de 32 kg em dois anos, com mudança na alimentação, atividade física e canetas emagrecedoras (Metrópoles, 16/12/2026)",
+  "personagem_nome": "Solange",
+  "problema_externo": "o corpo muda perto da menopausa e a dieta de antes já não funciona igual",
+  "problema_interno": "a roupa que eu quero não entra e eu desisto de sair",
+  "causa": "em 114 estudos com 4.184 pessoas, musculação com dieta reduziu gordura e manteve a massa magra (Lopez 2022)",
+  "erro": "dieta radical por conta própria, seguida de efeito sanfona",
+  "em_jogo": "a força para os próximos 30 anos",
+  "guia_autoridade": "Luan mede força e composição corporal, monta a musculação e deixa a parte médica com o médico dela",
+  "plano": [
+   "Avaliar força, medidas e rotina",
+   "Montar a musculação que cabe na semana",
+   "Acompanhar carga e medidas e ajustar"
+  ],
+  "sucesso": "de quem briga com a balança para quem confia na própria força",
+  "cta_transicao": "mandar para a amiga que acha que ficou tarde",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Manter 3 treinos por semana por 6 meses seguidos",
+   "desejo": "Segurança",
+   "dor": "Corpo que mudou depois da gravidez ou perto da menopausa",
+   "erro": "Dieta radical ou jejum por conta própria, seguida de efeito sanfona",
+   "objecao": "Já tive personal e não deu certo"
+  },
+  "persona": "feminina",
+  "desejo": "segurança no próprio corpo",
+  "vilao": "a crença de que depois da menopausa o corpo não responde mais",
+  "problema_filosofico": "",
+  "guia_empatia": "",
+  "cta_direto": "MÉTODO no direct"
+ },
+ "legenda": "Quem disse que depois dos 50 o corpo para de responder?\n\nSolange Gomes, 53, contou ao Metrópoles que a menopausa mexeu com o peso e com a cabeça dela. Foram cerca de dois anos mudando a alimentação, fazendo atividade física e usando canetas emagrecedoras. Uma revisão de 114 estudos ajuda a entender o papel do treino: musculação junto com dieta reduziu a gordura e manteve a massa magra (Lopez et al., Obesity Reviews, 2022).\n\nA cena mais comum é outra: a roupa aperta, vem a dieta radical por conta própria, o peso desce e volta. A mulher conclui que o problema é ela.\n\nCom minhas alunas eu começo medindo força e rotina, monto a musculação que cabe na semana e acompanho a carga. Se você já teve personal e não deu certo, pergunta o que ele media. Menopausa, hormônio e medicação ficam com o seu médico.\n\nManda para a amiga que acha que ficou tarde. E me manda MÉTODO no direct que eu te digo por onde começar a ganhar força na sua rotina.\n\n#tavarescoach #emagrecimento #menopausa #musculacao #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Solange Gomes, 53, viu o corpo **mudar na menopausa**. E você?",
+   "pessoa": "Solange Gomes",
+   "foto": "",
+   "foto_reproducao": "https://i.metroimg.com/-mzIWnCE7IPoXhowibFV30jFSLHHvJ7POiO_9K8dWD4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/solange-gomes.jpg",
+   "credito_reproducao": "Foto: Reprodução/Metrópoles (redes sociais)",
+   "origem_reproducao": "https://www.metropoles.com/colunas/deixa-baixo/solange-gomes-desabafa-apos-perder-mais-de-30-kg-20-anos-mais-jovem",
+   "fonte": "Metrópoles, 16/12/2026",
+   "link_noticia": "https://www.metropoles.com/colunas/deixa-baixo/solange-gomes-desabafa-apos-perder-mais-de-30-kg-20-anos-mais-jovem",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **segurança no próprio corpo**.",
+   "texto": "Solange contou que evitava sair porque as roupas que queria não serviam. Em cerca de dois anos, mudou a alimentação, fez atividade física e usou canetas emagrecedoras. Hoje diz que a autoestima está no topo.",
+   "fonte": "Metrópoles, 16/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Depois da menopausa **o corpo não responde**.\"",
+   "texto": "Você faz a mesma dieta que funcionava aos 35 e a balança nem se mexe. A calça continua apertada, e fica fácil acreditar que o prazo passou."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "O espelho mostra **um corpo que você não conhece**.",
+   "texto": "Você troca a roupa três vezes antes de sair e, às vezes, desiste de ir. O corpo mudou depois da gravidez ou perto da menopausa, e ninguém explicou o que fazer com isso."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "titulo": "Com musculação, **a massa magra fica**.",
+   "texto": "Nesses estudos, com 4.184 pessoas, dieta com musculação reduziu em média 5,1 kg de gordura em relação a quem não fez nada, e a massa magra se manteve.",
+   "numero": "114",
+   "unidade": "estudos",
+   "fonte": "Lopez et al., Obesity Reviews (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "A dieta radical **por conta própria**.",
+   "texto": "Você corta quase tudo na segunda, perde peso rápido e reganha em poucos meses. É o efeito sanfona. Sem treino de força no plano, parte do que vai embora é músculo."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A força dos **seus próximos 30 anos**.",
+   "texto": "Carregar a mala, subir a ladeira, levantar do chão com o neto no colo. O músculo que você protege hoje é o que faz isso depois."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "O corpo muda de fase e **continua respondendo**.",
+   "texto": "**De quem briga com a balança para quem confia na própria força.** Solange levou cerca de dois anos e juntou várias frentes. A sua mistura é outra, e quem define a parte médica é o seu médico."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Eu começo pela **força**, depois olho o peso.",
+   "texto": "Primeiro, avalio força, medidas e rotina. Depois, monto a musculação que cabe na semana. Por fim, acompanho a carga e ajusto. Se o personal anterior não deu certo, veja se ele media alguma coisa.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-25/acervo-2.jpg",
+   "foco": "center 60%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Ganhar força **começa com um plano**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana, ou acompanhamento online. Manda este post para a amiga que acha que ficou tarde.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
