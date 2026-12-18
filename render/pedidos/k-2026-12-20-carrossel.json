@@ -57,7 +57,7 @@
    "origem_reproducao": "https://ofuxico.com.br/saude/influenciadora-passa-mal-apos-consumir-55-ovos-por-dia-entenda-os-riscos/",
    "fonte": "OFuxico, 17/12/2026",
    "link_noticia": "https://ofuxico.com.br/saude/influenciadora-passa-mal-apos-consumir-55-ovos-por-dia-entenda-os-riscos/",
-   "foco": "center 25%"
+   "foco": "0% 25%"
   },
   {
    "tipo": "texto_foto",
@@ -85,10 +85,10 @@
    "tipo": "numero",
    "fundo": "marinho",
    "rotulo": "A causa",
-   "titulo": "de proteína por dia e **o ganho já estabilizou**.",
-   "texto": "Em 49 estudos com 1.863 pessoas que faziam musculação, comer mais proteína ajudou até perto desse ponto. Acima dele, a massa magra parou de subir junto.",
-   "numero": "1,6",
-   "unidade": "g por quilo",
+   "titulo": "O ganho parou perto de **1,6 g por quilo**.",
+   "texto": "Foram 1.863 pessoas fazendo musculação. Comer mais proteína ajudou até perto de 1,6 g por quilo de peso por dia. Acima desse ponto, a massa magra parou de subir junto.",
+   "numero": "49",
+   "unidade": "estudos",
    "fonte": "Morton et al., Br J Sports Med (2018)"
   },
   {
