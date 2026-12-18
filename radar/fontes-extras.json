@@ -43,8 +43,8 @@
   "modo": "descoberto",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:47:41.417Z",
-  "coletadas": 25,
-  "aproveitadas": 10,
+  "coletadas": 24,
+  "aproveitadas": 7,
   "falhou": false
  },
  {
@@ -59,8 +59,8 @@
   "modo": "descoberto",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:48:14.521Z",
-  "coletadas": 16,
-  "aproveitadas": 7,
+  "coletadas": 18,
+  "aproveitadas": 6,
   "falhou": false
  },
  {
@@ -75,9 +75,9 @@
   "modo": "google_news",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:48:35.089Z",
-  "coletadas": 0,
-  "aproveitadas": 0,
-  "falhou": true
+  "coletadas": 63,
+  "aproveitadas": 6,
+  "falhou": false
  },
  {
   "canal": "Globo",
@@ -107,7 +107,7 @@
   "modo": "google_news",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:49:06.961Z",
-  "coletadas": 59,
+  "coletadas": 57,
   "aproveitadas": 10,
   "falhou": false
  },
@@ -123,7 +123,7 @@
   "modo": "google_news",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:50:07.169Z",
-  "coletadas": 30,
+  "coletadas": 48,
   "aproveitadas": 6,
   "falhou": false
  },
@@ -139,7 +139,7 @@
   "modo": "descoberto",
   "ativa": true,
   "adicionado_em": "2026-10-18T15:50:14.241Z",
-  "coletadas": 10,
+  "coletadas": 7,
   "aproveitadas": 6,
   "falhou": false
  }
