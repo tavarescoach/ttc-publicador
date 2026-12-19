@@ -1,6 +1,17 @@
 {
- "atualizado_em": "2026-12-18T14:29:00-03:00",
+ "atualizado_em": "2026-12-19T14:40:00-03:00",
  "em_alta": [
+  {
+   "assunto": "glp1-nova-aprovacao-eua",
+   "tema": "saude",
+   "canais": 4,
+   "nota_max": 62,
+   "titulos": [
+    "Novo gets US approval for next-gen obesity drug in race with Lilly",
+    "FDA approves combination GLP-1 drug, offering a new option for weight loss",
+    "F.D.A. Approves Another Powerful GLP-1 for Weight Loss"
+   ]
+  },
   {
    "assunto": "mpox-transmissao",
    "tema": "saude",
@@ -13,14 +24,25 @@
    ]
   },
   {
-   "assunto": "timberlake-documentario",
-   "tema": "cultura",
+   "assunto": "anthropic-biologia",
+   "tema": "tecnologia",
    "canais": 3,
-   "nota_max": 28,
+   "nota_max": 22,
    "titulos": [
-    "Jessica Biel diz que trabalho de Justin Timberlake afetou sua autoestima",
-    "The Essential Justin Timberlake Songs, From ‘Summer Love’ to ‘Motherlover’",
-    "‘Timberlake’ Reveals Justin Was Sexually Abused as a Child"
+    "Anthropic unveils hundreds of potential biological AI discoveries",
+    "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+    "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
+   ]
+  },
+  {
+   "assunto": "sarampo-eua",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 12,
+   "titulos": [
+    "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality",
+    "Pennsylvania records two more measles deaths as outbreak worsens",
+    "Opinion | Lessons from the Heart of the Measles Outbreak"
    ]
   }
  ],
@@ -31,6 +53,13 @@
    "assunto": "fc-repouso-status",
    "nota": 84,
    "gancho": "Tem gente mostrando a frequência cardíaca de repouso no app de namoro."
+  },
+  {
+   "titulo": "Virginia Fonseca leva personal para Dubai e fala sobre sacrifício para manter rotina fitness",
+   "canal": "Globo",
+   "assunto": "virginia-treino-viagem",
+   "nota": 82,
+   "gancho": "Virginia levou o personal pra Dubai. E você, parou onde?"
   },
   {
    "titulo": "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
@@ -87,13 +116,6 @@
    "assunto": "sono-forca-muscular",
    "nota": 76,
    "gancho": "Quem segura mais tempo na barra: você ou seu sócio?"
-  },
-  {
-   "titulo": "Instagram",
-   "canal": "Sua referência",
-   "assunto": "tutorial-exercicio",
-   "nota": 74,
-   "gancho": "Ombro que dói no supino costuma começar na posição do cotovelo."
   }
  ]
 }

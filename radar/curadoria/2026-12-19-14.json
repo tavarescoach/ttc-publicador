@@ -779,7 +779,7 @@
    "publico": "ambos",
    "pitch": null,
    "cluster": "sarampo-eua",
-   "em_alta": false
+   "em_alta": true
   },
   {
    "id": "cf5175a8b0c9cdb0",
@@ -2237,7 +2237,7 @@
     "angulo": "Horário e carga ajustados ao calor mantêm a constância.",
     "formato": "story/enquete",
     "gancho": "Treino no Rio em dezembro: 7h da manhã ou meio-dia de herói?",
-    "ponte": "As turmas do Luan são de manhã, das 7h às 10h."
+    "ponte": "O horário fixo do personal é de manhã, das 7h às 10h, antes do pior calor."
    },
    "cluster": "treino-no-calor",
    "em_alta": false
@@ -3250,17 +3250,17 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjExTldpNzVWS216b0c2TXhnNV8yN1kyNGxOS3FhNl9rV3k2NzdURlRqMDRDMnNXaVdQM19VNzFWUjZSRkw5ZVRNdEpFbTE0ZWJmZFdEWGF5Uld0amVlUklINDBvSjdTNVBfVmcxZWt2VVFiMERlZ3FYWlJ6TTk1a1dxLXgwZ2pwZVJv?oc=5",
    "imagem": null,
    "publicado_em": "2026-12-18T16:00:06+00:00",
-   "tema": "cultura",
+   "tema": "saude",
    "tema_editorial": null,
    "pessoa": null,
    "pessoa_br": null,
    "protagonista": null,
-   "nota": 8,
-   "motivo": "Sem ponte com corpo, treino, saúde ou rotina do público.",
+   "nota": 10,
+   "motivo": "Artigo de opinião sobre o surto de sarampo nos EUA: saúde pública, sem papel para o treinador.",
    "publico": "ambos",
    "pitch": null,
-   "cluster": "n-3317ba2b",
-   "em_alta": false
+   "cluster": "sarampo-eua",
+   "em_alta": true
   },
   {
    "id": "7db85a4becfdf0c8",
@@ -3412,7 +3412,7 @@
     "angulo": "Treino na viagem se resolve com um plano mínimo combinado antes do embarque.",
     "formato": "carrossel decodificado",
     "gancho": "Virginia levou o personal pra Dubai. E você, parou onde?",
-    "ponte": "O Luan monta o treino de viagem do aluno antes das férias; MÉTODO no direct para saber por onde começar."
+    "ponte": "Combinar o plano mínimo das férias antes de viajar; MÉTODO no direct para saber por onde começar."
    },
    "cluster": "virginia-treino-viagem",
    "em_alta": false
@@ -3654,7 +3654,7 @@
    "publico": "ambos",
    "pitch": null,
    "cluster": "sarampo-eua",
-   "em_alta": false
+   "em_alta": true
   },
   {
    "id": "b59e17b7ccaf5069",
@@ -5047,34 +5047,6 @@
    "em_alta": false
   },
   {
-   "id": "ig-fb878512972bfa",
-   "canal": "Instagram",
-   "titulo": "Aula de bateria aos 41: recomeçar sem saber fazer",
-   "link": "https://www.instagram.com/reel/Dgdueb8BMH_/",
-   "imagem": "https://scontent-lga3-3.cdninstagram.com/v/t15.5256-10/938589976_1010199392161004_6959259769672025453_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-Iny190SmygQ7kNvwE16jrl&_nc_oc=AdrY4DGR28hbXrH_VjKvGHi1p_rLtHG1P0s2RrPBYMO-44b9Zhi_TaVJKpAwQqdkPJA&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=f6VHK1iR6fJxgmSgiDaWlA&_nc_tpa=Q5bMBQLtcL9INPpnv0ODIrqNpzljkDgHZP6bRoWGPrIljoFNPhs8jJV0Z8VB7jeAv_RszzUOS6HtUYTkHg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWwU6cQbFMOxQaGThN47D_dxR5uzI3Vfrx_4H7aA88s1w&oe=6B2C7E55",
-   "publicado_em": "2026-12-02T23:30:12+00:00",
-   "tema": "comportamento",
-   "tema_editorial": "MEN",
-   "pessoa": null,
-   "pessoa_br": null,
-   "protagonista": null,
-   "nota": 62,
-   "motivo": "Reels de @carolborba1 a 60,8x a média: ela conta que começou bateria aos 41 e assume que ainda sai torto. Gancho tipo 5, confissão; não é treino, mas o recomeço adulto serve para o Luan.",
-   "publico": "ambos",
-   "pitch": {
-    "perfil": "@carolborba1",
-    "formato": "POV",
-    "estrutura": "0–2 s a tentativa imperfeita · 2–15 s por que só agora · 15–25 s o que vale para quem volta a treinar · CTA: o que você quer recomeçar em 2027?",
-    "por_que": "Vulnerabilidade com humor dá licença para o leitor também começar mal.",
-    "gancho": "Começar feio aos 41 ainda é começar.",
-    "angulo": "Recomeço com direção, sem vergonha de ser iniciante.",
-    "noticia": null,
-    "ponte": "Primeira aula no TTC é avaliação, ninguém precisa chegar pronto."
-   },
-   "cluster": "recomeco-meia-idade",
-   "em_alta": false
-  },
-  {
    "id": "ig-abc26b030aade6",
    "canal": "Instagram",
    "titulo": "Brócolis amassado e assado: acompanhamento para qualquer proteína",
@@ -5240,34 +5212,6 @@
     "ponte": "Progressão planejada é o que o Luan entrega no acompanhamento; MÉTODO no direct."
    },
    "cluster": "carga-volume-hipertrofia",
-   "em_alta": false
-  },
-  {
-   "id": "ig-81d3a5cfc0b255",
-   "canal": "Instagram",
-   "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
-   "link": "https://www.instagram.com/reel/DhGq0LFME3e/",
-   "imagem": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/969803705_1591623619652533_31134888446752879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WMEdQTApGccQ7kNvwFk7Psb&_nc_oc=Adp_FjazIoXXpSmLYqtBoaoQdPWYHAWtGoSZKVemt-wt4vRCgHrxFHvVdnkn5j_D0nM&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yXe6KS2sH3jUDrlWXlbXBg&_nc_tpa=Q5bMBQKxDyNp9BJ9Na4U7Bt3suni-2paZ-5eSOzoApqh6LgMGSdbYT-JMXaqeDdTGgmyF2YlWBhRd2hvvA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUsIvvxice20pPNcMFdSt-JcXf6WFQEdGSB4JerbZE59Q&oe=6B2C8209",
-   "publicado_em": "2026-12-18T21:00:05+00:00",
-   "tema": "ciencia",
-   "tema_editorial": "LON",
-   "pessoa": null,
-   "pessoa_br": null,
-   "protagonista": null,
-   "nota": 76,
-   "motivo": "Reels de @thereadystate a 18,0x a média (mediana baixa e CTA de comentário inflam a conta): revisão na Mayo Clinic Proceedings associa inatividade a risco de morte 46% a 163% maior e as piores dietas a 3% a 20%. Gancho tipo 6, dado que mexe com o ego. Lido pela legenda.",
-   "publico": "executivo 30–45",
-   "pitch": {
-    "perfil": "@thereadystate",
-    "formato": "talking head com dado",
-    "estrutura": "0–3 s a comparação na tela · 3–15 s os dois números com a fonte · 15–25 s o que cabe na semana (2 mil passos a mais e força) · CTA: qual dos dois você larga primeiro?",
-    "por_que": "Contradiz a prioridade de quem só pensa em dieta, com número e fonte.",
-    "gancho": "Você cuida do prato e falta no treino? Olha essa conta.",
-    "angulo": "Treino como base, sem desprezar a comida.",
-    "noticia": "A rotina de longevidade do bilionário Larry Connor",
-    "ponte": "Horário fixo na semana começa na Avaliação Estratégica; MÉTODO no direct."
-   },
-   "cluster": "exercicio-dieta-longevidade",
    "em_alta": false
   },
   {
@@ -5492,34 +5436,6 @@
     "ponte": "Horário fixo de manhã no TTC segura o fim de ano; MÉTODO no direct."
    },
    "cluster": "alcool-coracao-diretriz",
-   "em_alta": false
-  },
-  {
-   "id": "ig-e99d9d4ae89f04",
-   "canal": "Instagram",
-   "titulo": "Aos 73 anos, ela levanta 107 kg do chão",
-   "link": "https://www.instagram.com/reel/Dgs66_qyFe4/",
-   "imagem": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/952350091_4549633138619321_6288558610693102807_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=say3m4pwcjIQ7kNvwFFyjRg&_nc_oc=Adq-UszvnBwLPILg2IOmUB9gtKwdeV4avatUugQgdVQS7FCBRPNkNKgXudmJQYr-_k0&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=M5OeXWfgb52Yqa33hecrdg&_nc_tpa=Q5bMBQJPDo7-8iwDTUru22D-gOYxweh3RT9SuaTGzCx8Ly7DmyWBD_6IF49J9pkVumA6FaV1qzaWdT9v0g&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUkOC3FZE_O9gZzQ1qdsruP1pc8fSsgj9r6Qyt98m15KA&oe=6B2C6171",
-   "publicado_em": "2026-12-08T21:00:05+00:00",
-   "tema": "esporte",
-   "tema_editorial": "LON",
-   "pessoa": null,
-   "pessoa_br": null,
-   "protagonista": null,
-   "nota": 76,
-   "motivo": "Reels de @biolayne a 9,3x a média (com CTA de comentário): mulher de 73 anos e 57 kg faz levantamento terra com 107 kg, e a legenda traduz em mala, neto e compras. Gancho tipo 2, provocação. Lido pela legenda.",
-   "publico": "mulher 30–50",
-   "pitch": {
-    "perfil": "@biolayne",
-    "formato": "bastidor de aula",
-    "estrutura": "0–2 s a barra saindo do chão e a idade na tela · 2–12 s a repetição inteira · 12–22 s a tarefa da vida que isso facilita · CTA: mande para a sua mãe",
-    "por_que": "Quebra a expectativa sobre idade e termina em tarefa que todo mundo reconhece.",
-    "gancho": "Ela tem 73 e levanta 107 kg. Quem carrega a sua mala?",
-    "angulo": "Força como autonomia, no peso certo para cada um.",
-    "noticia": "6 exercícios que fisioterapeutas recomendam para envelhecer bem",
-    "ponte": "Com aluna autorizada do TTC, mostrar a evolução da carga; MÉTODO no direct."
-   },
-   "cluster": "forca-osso-mulher",
    "em_alta": false
   },
   {
