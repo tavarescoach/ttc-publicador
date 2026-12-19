@@ -1,22 +1,22 @@
 {
- "atualizado_em": "2026-12-18T22:19-03:00",
+ "atualizado_em": "2026-12-19T12:28-03:00",
  "seguidores": 9690,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
-  "alcance": 446.5,
+  "alcance": 462.5,
   "valor": 13.5,
   "taxa": 3.0
  },
  "por_tipo": {
   "IMAGEM": {
    "posts": 23,
-   "alcance_medio": 504,
-   "valor_medio": 32.0
+   "alcance_medio": 513,
+   "valor_medio": 31.1
   },
   "CARROSSEL": {
    "posts": 17,
-   "alcance_medio": 478,
-   "valor_medio": 13.8
+   "alcance_medio": 460,
+   "valor_medio": 13.4
   }
  },
  "posts": [
@@ -25,13 +25,13 @@
    "titulo": "Água clara até a canela, pedra grande atrás e o celular bem longe.",
    "tipo": "IMAGEM",
    "quando": "2026-12-10",
-   "alcance": 1058,
-   "views": 2205,
+   "alcance": 1083,
+   "views": 2243,
    "salvos": 11,
    "compart": 3,
    "comentarios": 5,
-   "valor": 223,
-   "taxa": 21.1,
+   "valor": 226,
+   "taxa": 20.9,
    "parcial": false
   },
   {
@@ -67,8 +67,8 @@
    "titulo": "Fim de tarde em Ipanema, com o Dois Irmãos atrás e o sol baixando.",
    "tipo": "IMAGEM",
    "quando": "2026-12-11",
-   "alcance": 439,
-   "views": 813,
+   "alcance": 440,
+   "views": 814,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
@@ -81,13 +81,13 @@
    "titulo": "Treino de ontem no @tavarescoachtrainingcenter com meu colega e professor @oliveirabarbosaleo",
    "tipo": "CARROSSEL",
    "quando": "2026-12-10",
-   "alcance": 396,
-   "views": 1066,
+   "alcance": 398,
+   "views": 1072,
    "salvos": 2,
    "compart": 0,
    "comentarios": 0,
    "valor": 43,
-   "taxa": 10.9,
+   "taxa": 10.8,
    "parcial": false
   },
   {
@@ -95,13 +95,13 @@
    "titulo": "Praia de água calma, morro verde atrás e barco ancorado.",
    "tipo": "IMAGEM",
    "quando": "2026-12-14",
-   "alcance": 367,
-   "views": 701,
+   "alcance": 373,
+   "views": 711,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 40,
-   "taxa": 10.9,
+   "taxa": 10.7,
    "parcial": false
   },
   {
@@ -151,8 +151,8 @@
    "titulo": "Dezembro está cheio de plano perfeito que não chega ao Carnaval.",
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
-   "alcance": 966,
-   "views": 1621,
+   "alcance": 967,
+   "views": 1624,
    "salvos": 1,
    "compart": 1,
    "comentarios": 1,
@@ -175,31 +175,17 @@
    "parcial": false
   },
   {
-   "id": "18102358889441758",
-   "titulo": "Effects ultra hd #personalcopacabana",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-03",
-   "alcance": 264,
-   "views": 510,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 31,
-   "taxa": 11.7,
-   "parcial": false
-  },
-  {
    "id": "18132924293483016",
    "titulo": "Gorro, cachecol, luva e uma montanha enorme atrás, na beira de uma lagoa no altiplano.",
    "tipo": "IMAGEM",
    "quando": "2026-12-08",
-   "alcance": 309,
-   "views": 553,
+   "alcance": 310,
+   "views": 554,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 28,
-   "taxa": 9.1,
+   "taxa": 9.0,
    "parcial": false
   },
   {
@@ -207,13 +193,13 @@
    "titulo": "A cachoeira resolve o calor. A perna de ontem, só o descanso resolve.",
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
-   "alcance": 535,
-   "views": 973,
+   "alcance": 538,
+   "views": 977,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 26,
-   "taxa": 4.9,
+   "taxa": 4.8,
    "parcial": false
   },
   {
@@ -221,8 +207,8 @@
    "titulo": "Oito horas de sono em dezembro virou artigo de luxo, eu sei.",
    "tipo": "IMAGEM",
    "quando": "2026-12-12",
-   "alcance": 956,
-   "views": 1586,
+   "alcance": 958,
+   "views": 1587,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -235,13 +221,13 @@
    "titulo": "Ele tá relaxado assim porque eu treinei por ele hoje.",
    "tipo": "IMAGEM",
    "quando": "2026-12-15",
-   "alcance": 737,
-   "views": 1256,
+   "alcance": 756,
+   "views": 1281,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
    "valor": 20,
-   "taxa": 2.7,
+   "taxa": 2.6,
    "parcial": false
   },
   {
@@ -263,8 +249,8 @@
    "titulo": "Resenha com os amigos, futebol na TV e um chope na mão.",
    "tipo": "IMAGEM",
    "quando": "2026-12-13",
-   "alcance": 374,
-   "views": 646,
+   "alcance": 378,
+   "views": 650,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -291,13 +277,27 @@
    "titulo": "Os seus 70 anos começam a ser construídos nesta semana. Seis ajustes para começar.",
    "tipo": "CARROSSEL",
    "quando": "2026-12-14",
-   "alcance": 239,
-   "views": 631,
+   "alcance": 241,
+   "views": 639,
    "salvos": 0,
    "compart": 1,
    "comentarios": 0,
    "valor": 14,
-   "taxa": 5.9,
+   "taxa": 5.8,
+   "parcial": false
+  },
+  {
+   "id": "17894815692620624",
+   "titulo": "Grana curta neste fim de ano? O corpo continua pedindo movimento.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-15",
+   "alcance": 656,
+   "views": 1146,
+   "salvos": 0,
+   "compart": 1,
+   "comentarios": 0,
+   "valor": 13,
+   "taxa": 2.0,
    "parcial": false
   }
  ]
