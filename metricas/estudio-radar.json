@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T14:40:00-03:00",
+ "atualizado_em": "2026-12-20T14:27:35-03:00",
  "em_alta": [
   {
    "assunto": "glp1-nova-aprovacao-eua",
@@ -11,42 +11,16 @@
     "FDA approves combination GLP-1 drug, offering a new option for weight loss",
     "F.D.A. Approves Another Powerful GLP-1 for Weight Loss"
    ]
-  },
-  {
-   "assunto": "mpox-transmissao",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 60,
-   "titulos": [
-    "Mpox na academia: entenda qual é o risco de transmissão e como se prevenir",
-    "Posso pegar mpox na academia? E no transporte público? Tire dúvidas sobre a transmissão da doença",
-    "Mpox: quais sintomas indicam gravidade? Doença pode afetar o cérebro? Entenda"
-   ]
-  },
-  {
-   "assunto": "anthropic-biologia",
-   "tema": "tecnologia",
-   "canais": 3,
-   "nota_max": 22,
-   "titulos": [
-    "Anthropic unveils hundreds of potential biological AI discoveries",
-    "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-    "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
-   ]
-  },
-  {
-   "assunto": "sarampo-eua",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 12,
-   "titulos": [
-    "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality",
-    "Pennsylvania records two more measles deaths as outbreak worsens",
-    "Opinion | Lessons from the Heart of the Measles Outbreak"
-   ]
   }
  ],
  "top": [
+  {
+   "titulo": "Aos 93 anos, Ary Fontoura diz que sentiu falta dos exercícios após 25 dias de férias",
+   "canal": "Globo",
+   "assunto": "ary-fontoura-volta-treino",
+   "nota": 85,
+   "gancho": "Ary Fontoura, 93, sentiu falta do treino nas férias. E você?"
+  },
   {
    "titulo": "A Low Resting Heart Rate Is the New Fitness Flex",
    "canal": "Sua referência",
@@ -74,13 +48,6 @@
    "assunto": "longevidade-mainstream",
    "nota": 82,
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
-  },
-  {
-   "titulo": "Influencer Thalita Souza vai parar no hospital após dieta de 55 ovos por dia",
-   "canal": "Globo",
-   "assunto": "dieta-ovos-extrema",
-   "nota": 80,
-   "gancho": "55 ovos por dia e foi parar no hospital. E a SUA proteína?"
   },
   {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
@@ -111,11 +78,11 @@
    "gancho": "Tenho hérnia. Vou esperar a dor passar. Quantas vezes você já disse isso?"
   },
   {
-   "titulo": "Quem tem a pegada mais forte? Desafio de força na mão",
+   "titulo": "Supino com o peso do corpo: um teste simples de força geral",
    "canal": "Instagram",
-   "assunto": "sono-forca-muscular",
-   "nota": 76,
-   "gancho": "Quem segura mais tempo na barra: você ou seu sócio?"
+   "assunto": "teste-forca-geral",
+   "nota": 78,
+   "gancho": "Você supina o seu peso? Responde sem mentir."
   }
  ]
 }

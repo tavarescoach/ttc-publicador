@@ -48,6 +48,7 @@ Decisão do Luan em 06/11/2026, depois da auditoria (`auditoria/relatorios/2026-
 | Desafio: quem tem a pegada mais forte? (Jesse James West, 17x, mediana do perfil baixa) | Quem segura mais tempo na barra: você ou seu sócio? | 7 |
 | Exercício pesa mais que dieta na longevidade. (The Ready State, 18x, com CTA de comentário) | Você cuida do prato e falta no treino? Olha essa conta. | 6 |
 | Ela tem 73 anos e levanta 107 kg. (Biolayne, 9,3x, com CTA de comentário) | Ela tem 73 e levanta 107 kg. Quem carrega a sua mala? | 2 |
+| Supinar o próprio peso já é um bom sinal de força geral. (Mind Pump, 12,3x; opinião do perfil, sem estudo) | Você supina o seu peso? Responde sem mentir. | 7 |
 
 ## CTA por palavra no comentário (para testar)
 Vários dos posts mais comentados do Radar pedem uma palavra no comentário ("comente QUERO", "comente CHAMP"). Testar "Comenta MÉTODO" ao lado de "Me manda MÉTODO no direct": comentário também empurra o post para mais gente. Responder cada comentário no direct (à mão por enquanto).
