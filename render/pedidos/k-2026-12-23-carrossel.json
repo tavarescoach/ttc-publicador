@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-23-carrossel",
+ "data": "2026-12-23",
+ "quando": "2026-12-23T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "João Lucas fez abdominal com a cachorra no colo: a dose mínima que mantém o treino no recesso (espelho, thiago)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "thiago",
+  "desejo": "um corpo que mostre que treina",
+  "vilao": "a crença de que sem academia o treino entra em recesso",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "João Lucas, marido de Sasha Meneghel, postou em 20/12 um vídeo fazendo abdominais com a cachorrinha Margot no colo, usando o pet como peso (O Fuxico e Quem, 21/12/2026)",
+  "personagem_nome": "João Lucas",
+  "persona": "thiago",
+  "desejo": "um corpo que mostre que treina",
+  "vilao": "a crença de que sem academia o treino entra em recesso",
+  "problema_externo": "duas a três semanas sem treino no fim de ano, todo ano",
+  "problema_interno": "treino há anos e sinto que não saio do lugar",
+  "problema_filosofico": "",
+  "causa": "uma sessão por semana, com uma série por exercício, manteve força e tamanho do músculo por até 32 semanas em adultos jovens, desde que a intensidade se mantivesse; em mais velhos, até duas sessões e duas a três séries (Spiering 2021)",
+  "erro": "trocar de treino todo dia pelo vídeo do momento",
+  "em_jogo": "começar janeiro com a carga de dezembro ou reaprendendo",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan monta a dose mínima das festas com os mesmos exercícios e confere a carga registrada",
+  "plano": [
+   "Avaliar o ponto de partida e as cargas atuais",
+   "Escolher quatro exercícios para casa com esforço alto",
+   "Registrar, enviar e retomar a carga em janeiro"
+  ],
+  "sucesso": "de quem espera a academia abrir para quem leva o treino na mala",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar para usar no recesso",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Ter um corpo que mostre que ele treina",
+   "dor": "Sensação de estar perdendo tempo: anos treinando e pouca diferença",
+   "erro": "Trocar de treino toda semana seguindo vídeo do momento",
+   "objecao": "Tem treino de graça no YouTube"
+  }
+ },
+ "legenda": "Se o João Lucas treinou com a cachorra no colo, a sua sala dá conta.\n\nO marido de Sasha postou um vídeo fazendo abdominais com a cachorrinha Margot como carga. Para manter o que você já construiu, a dose é menor do que parece: numa revisão de 2021, uma sessão por semana, com uma série por exercício, manteve força e músculo por até 32 semanas, desde que o esforço continuasse alto (Spiering et al., J Strength Cond Res, 2021). Em quem tem mais idade, a conta sobe para duas sessões.\n\nNo recesso a cena costuma ser outra: um treino novo do YouTube a cada dia, nenhum se repete e ninguém sabe a sua carga. Treino de graça existe aos montes. O que falta nele é a sua carga e alguém conferindo.\n\nCom meus alunos eu monto a dose mínima das festas: quatro exercícios que cabem em casa, os mesmos toda semana, com a carga registrada.\n\nSalva para usar no recesso. E me manda MÉTODO no direct que eu te mando por onde começar fora da academia.\n\n#tavarescoach #estilodevida #treinoemcasa #personalonline #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "João Lucas fez abdominal com **a cachorra no colo**. E a sua desculpa?",
+   "pessoa": "João Lucas Sasha",
+   "foto": "",
+   "foto_reproducao": "https://ofuxico.com.br/wp-content/uploads/2026/12/joao-lucas-1-1200x630.jpg",
+   "credito_reproducao": "Foto: Reprodução/O Fuxico",
+   "origem_reproducao": "https://ofuxico.com.br/noticias/joao-lucas-usa-companhia-inusitada-para-malhar-e-diverte/",
+   "fonte": "O Fuxico, 21/12/2026",
+   "link_noticia": "https://ofuxico.com.br/noticias/joao-lucas-usa-companhia-inusitada-para-malhar-e-diverte/",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer um corpo que **mostre que treina**.",
+   "texto": "João Lucas, marido de Sasha, postou um vídeo fazendo abdominais com a cachorrinha Margot no colo. A carga da vez tinha quatro patas e cabia em qualquer sala.",
+   "fonte": "O Fuxico, 21/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Sem academia, **volto em janeiro**.\"",
+   "texto": "A academia fecha no feriado, você viaja para a casa da família e o treino entra em recesso junto com o escritório. Parece lógico esperar a rotina voltar sozinha."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você treina há anos e sente que **não sai do lugar**.",
+   "texto": "Todo início de ano parece recomeço. Você olha a foto da praia e pensa no tempo perdido entre um recesso e outro."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "1",
+   "unidade": "treino por semana",
+   "titulo": "manteve força e músculo quando **o esforço ficou alto**.",
+   "texto": "Na revisão, uma sessão semanal com uma série por exercício manteve força e tamanho do músculo por até 32 semanas em adultos jovens. Em adultos mais velhos, a dose sobe para duas.",
+   "fonte": "Spiering et al., J Strength Cond Res (2021)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Trocar de treino todo dia **pelo vídeo do momento**.",
+   "texto": "No recesso, você abre um treino novo no YouTube a cada dia. Nada se repete e ninguém sabe a carga. Para manter, você precisa de poucos exercícios, sempre os mesmos, com esforço alto."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "O recesso pode ser **pausa ou manutenção**.",
+   "texto": "Com a dose mínima, janeiro começa com a carga de dezembro. Sem ela, as primeiras semanas vão para reaprender o que você já sabia."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Carga se improvisa. **Rotina se planeja**.",
+   "texto": "**De quem espera a academia abrir para quem leva o treino na mala.** João Lucas improvisou a carga com o que tinha por perto. O plano diz quanto basta."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Nas festas, meus alunos levam **a dose mínima**.",
+   "texto": "Primeiro, avalio seu ponto de partida e as cargas atuais. Depois, escolho quatro exercícios que dá para fazer em casa, com esforço alto. Por fim, você registra, me manda, e em janeiro a gente retoma a carga.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-22/acervo-1.jpg",
+   "foco": "center 45%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Recesso **sem recomeço**.",
+   "texto": "Avaliação Estratégica no TTC ou online: medimos seu ponto de partida e você sai com a versão mínima do treino para as festas. Salva para usar no recesso.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

@@ -718,7 +718,13 @@
   "rosto": "frente",
   "largura_px": 899,
   "nitidez": 150.0,
-  "dor_movimento": "bloqueada"
+  "dor_movimento": "bloqueada",
+  "expressao": "rindo",
+  "contexto": "evento",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": true,
+  "nota": "De roupa de centro cirúrgico e touca segurando um recém-nascido no hospital; momento pessoal com bebê, fora de contexto para o feed; não usada."
  },
  "1_YizT0f1KKri9dwfVUDDhkOeLJSHcRcv": {
   "rosto": "frente",
@@ -1098,7 +1104,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 411.3,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "De sunga na água rasa diante de pedras e mata, óculos escuros, corpo inteiro; contexto de vida, não usada (o ciclo já tinha um sem camisa)."
  },
  "1tik_3qsHWCNnpmIbeXVPbzOt2NpJh3X9": {
   "rosto": "frente",
@@ -1159,7 +1171,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 387.9,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Sem camisa num mirante de praia com mar, morro e falésia ao fundo, óculos escuros, taça de espumante na mão; foto das 20h de 22/12 (o sem camisa do ciclo)."
  },
  "1j9uWkbJvDnuQZgI_bhzUHgQMxs8vRS5m": {
   "rosto": "frente",
@@ -1255,7 +1273,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 305.9,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "casa",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": true,
+  "nota": "Sem camisa na churrasqueira de casa, segurando carne no pegador e garrafa de cerveja; fora do contexto de vida do sem camisa e o ciclo já tinha um; não usada."
  },
  "1RkiMHSZJAXTHPFAfSqfVAxGT6LFX5WVi": {
   "rosto": "frente",
@@ -1606,7 +1630,13 @@
   "rosto": "sem_rosto",
   "largura_px": 1906,
   "nitidez": 0.0,
-  "dor_movimento": "bloqueada"
+  "dor_movimento": "bloqueada",
+  "expressao": "rindo",
+  "contexto": "treino",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Deitado no chão da academia, camiseta Tavares Coach, rosto de cabeça para baixo sorrindo, cachorrinho branco apoiado na cabeça dele; slide do guia de 23/12. A etiqueta automática marcou sem rosto, mas o rosto aparece inteiro."
  },
  "1e7Zw1MKJ93qWkB32IboTIX_i4s6grZBv": {
   "rosto": "sem_rosto",
@@ -1750,7 +1780,13 @@
   "rosto": "frente",
   "largura_px": 1646,
   "nitidez": 685.6,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "serio",
+  "contexto": "treino",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": true,
+  "nota": "Selfie sem camisa no espelho da academia, celular na mão; pose de exibição, não usada."
  },
  "1rlVAoJKrfPWKI9DgpfgvpIjPRZ0PXqZO": {
   "rosto": "frente",
@@ -1942,7 +1978,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1084.9,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Laguna no altiplano com vulcão nevado ao fundo, jaqueta caramelo, gorro preto e óculos espelhados, sorrindo; estático de 24/12."
  },
  "1t4EX2pEf8We4nh4c7u86PjmN6o-lO6Pd": {
   "rosto": "frente",

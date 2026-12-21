@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-22-carrossel",
+ "data": "2026-12-22",
+ "quando": "2026-12-22T12:00:00-03:00",
+ "tema": "Estilo de vida",
+ "funil": "meio",
+ "pauta": "Ary Fontoura, 93, andou muito nas férias e achou pouco: caminhada não segura a força (espelho, rafael)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que caminhar nas férias já basta",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Ary Fontoura, 93, contou no Instagram que passou 25 dias de férias passeando, que andava bastante mas não era o suficiente, e que está recomeçando os exercícios; pediu aos seguidores que não fiquem parados (Correio e Diário do Pará, 19/12/2026; Quem, 19/12/2026)",
+  "personagem_nome": "Ary",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que caminhar nas férias já basta",
+  "problema_externo": "volta das férias com menos força e mais peso",
+  "problema_interno": "perdi o controle de uma coisa que antes era fácil",
+  "problema_filosofico": "",
+  "causa": "em 16 estudos de coorte, 30 a 60 minutos de força por semana se associaram a cerca de 15% menos risco de morte por qualquer causa; com aeróbico junto, cerca de 40% menos (Momma 2022)",
+  "erro": "compensar em janeiro com corrida longa e treino pesado",
+  "em_jogo": "voltar de onde parou ou recomeçar",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia antes da viagem, monta a versão de férias e retoma a carga registrada",
+  "plano": [
+   "Avaliar força e rotina antes da viagem",
+   "Montar duas sessões curtas de força para as férias",
+   "Acompanhar a volta com a carga registrada"
+  ],
+  "sucesso": "de quem pausa tudo nas férias para quem volta de onde parou",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para quem viaja amanhã",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Recuperar força perdida nos últimos anos e treinar sem dor nas costas ou no ombro",
+   "desejo": "Envelhecer forte, sem virar o pai que parou de se mexer aos 50",
+   "dor": "Sensação de ter perdido o controle de algo que antes era fácil",
+   "erro": "Achar que vai compensar no fim de semana, com treino pesado ou corrida longa",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  }
+ },
+ "legenda": "Caminhar nas férias faz bem. Só não segura a sua força sozinha.\n\nO ator Ary Fontoura, 93, contou que passou 25 dias de férias passeando, andou bastante e achou que não foi o suficiente. Já voltou aos exercícios e pediu aos seguidores que não fiquem parados. Numa revisão de 16 estudos, 30 a 60 minutos de força por semana apareceram ligados a cerca de 15% menos risco de morte, e a força somada ao aeróbico a cerca de 40% menos (Momma et al., Br J Sports Med, 2022).\n\nA cena de janeiro você conhece: volta mais pesado, sente que perdeu o controle de algo que era fácil e tenta compensar com corrida longa e treino pesado na primeira semana.\n\nSe a sua agenda muda muito em dezembro, o plano já nasce com isso. Com meus alunos eu deixo pronta, antes da viagem, a versão de férias: duas sessões curtas de força que cabem no hotel ou na casa de praia.\n\nManda para quem viaja amanhã. E me manda MÉTODO no direct que eu te digo como montar a sua versão de férias.\n\n#tavarescoach #estilodevida #treinodeforca #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Ary Fontoura, 93, andou muito nas férias e **achou pouco**. E você?",
+   "pessoa": "Ary Fontoura",
+   "foto": "",
+   "foto_reproducao": "https://midias.correio24horas.com.br/2026/12/19/ary-fontoura-aos-93-anos-diz-que-sentiu-falta-dos-exercicios-apos-25-dias-de-ferias-3504885.jpg",
+   "credito_reproducao": "Foto: Reprodução/Correio",
+   "origem_reproducao": "https://www.correio24horas.com.br/em-alta/ary-fontoura-aos-93-anos-diz-que-sentiu-falta-dos-treinos-apos-ferias-nao-fiquem-parados----1226",
+   "fonte": "Correio, 19/12/2026",
+   "link_noticia": "https://www.correio24horas.com.br/em-alta/ary-fontoura-aos-93-anos-diz-que-sentiu-falta-dos-treinos-apos-ferias-nao-fiquem-parados----1226",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **envelhecer forte**.",
+   "texto": "Ary Fontoura passou 25 dias de férias passeando. Contou que andava bastante, mas que não era o suficiente, e voltou aos exercícios pedindo aos seguidores: \"Não fiquem parados.\"",
+   "fonte": "Correio, 19/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Nas férias eu ando muito, **isso já conta**.\"",
+   "texto": "Você caminha na orla, sobe ladeira em cidade turística e soma passos o dia inteiro. A perna cansa, mas não recebe a carga que pede força para crescer."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você volta das férias **mais pesado** do que foi.",
+   "texto": "A mala parece maior, a escada do prédio pesa e a lombar reclama no primeiro dia de escritório. Bate a sensação de ter perdido o controle de algo que era fácil."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "40",
+   "unidade": "min",
+   "titulo": "de força por semana: a faixa com **o maior benefício**.",
+   "texto": "Em 16 estudos, quem fazia força teve cerca de 15% menos risco de morte por qualquer causa. Somada ao aeróbico, a força apareceu ligada a cerca de 40% menos.",
+   "fonte": "Momma et al., Br J Sports Med (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Compensar em janeiro com **corrida longa** e treino pesado.",
+   "texto": "A pausa vira culpa e a culpa vira cinco treinos na primeira semana. A caminhada segue ótima para o coração. O que segura a força é carga que sobe aos poucos, duas ou três vezes por semana."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "As férias passam. **A força fica** com plano.",
+   "texto": "Duas sessões curtas de força na viagem mantêm o hábito vivo. Assim, janeiro começa de onde você parou."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Andar cuida do fôlego. **Força cuida de quem anda**.",
+   "texto": "**De quem pausa tudo nas férias para quem volta de onde parou.** Aos 93, Ary sentiu falta do treino depois de 25 dias e já recomeçou."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Antes da viagem, **a versão de férias** fica pronta.",
+   "texto": "Primeiro, avalio sua força e sua rotina antes de você sair. Depois, monto duas sessões curtas de força que cabem no hotel ou na casa de praia. Por fim, acompanho a volta e retomo a carga registrada.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-21/acervo-1.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Volte das férias **de onde parou**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana: medimos sua força e você sai com a versão de férias do treino. Manda para quem viaja amanhã.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
