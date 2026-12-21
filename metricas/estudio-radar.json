@@ -1,15 +1,26 @@
 {
- "atualizado_em": "2026-12-20T14:27:35-03:00",
+ "atualizado_em": "2026-12-21T14:32:13-03:00",
  "em_alta": [
   {
-   "assunto": "glp1-nova-aprovacao-eua",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 62,
+   "assunto": "festas-sem-alcool",
+   "tema": "comportamento",
+   "canais": 5,
+   "nota_max": 71,
    "titulos": [
-    "Novo gets US approval for next-gen obesity drug in race with Lilly",
-    "FDA approves combination GLP-1 drug, offering a new option for weight loss",
-    "F.D.A. Approves Another Powerful GLP-1 for Weight Loss"
+    "Primeiro fim de ano de festas sem álcool? Saiba como lidar com a pressão para beber",
+    "Fim de ano: 7 sinais de que o consumo de álcool está exagerado",
+    "Not so merry Christmas: UK festive season is tipped to be least boozy ever"
+   ]
+  },
+  {
+   "assunto": "openai-modelo-desligado",
+   "tema": "tecnologia",
+   "canais": 3,
+   "nota_max": 12,
+   "titulos": [
+    "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+    "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
+    "OpenAI shuts down AI model after it created virtual world for 'wedding'"
    ]
   }
  ],
