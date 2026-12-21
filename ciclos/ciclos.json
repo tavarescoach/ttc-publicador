@@ -2322,5 +2322,111 @@
    }
   },
   "pacote_em": "2026-12-18T15:28-03:00"
+ },
+ {
+  "id": "c-2026-12-22",
+  "inicio": "2026-12-22",
+  "fim": "2026-12-24",
+  "tema": "Estilo de vida",
+  "sigla": "EST",
+  "pontuacao": {
+   "EST": 5.816,
+   "LON": 5.114,
+   "FOR": 2.75,
+   "EMA": 2.74,
+   "MEN": 2.727,
+   "ESP": 2.232,
+   "GLP": 1.174,
+   "WEA": 0.0
+  },
+  "excluidos": [
+   "FOR",
+   "EMA"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {},
+  "noticias_base": [
+   "20ef2ba0be9d2372",
+   "432f3d1ccedbfc98",
+   "fe03970efd56cf74",
+   "97c8114a4b7c0019",
+   "579814871674c4a8",
+   "6c6f93832c24216b",
+   "c5a0d4d193e78361",
+   "3dfdd1438280d099",
+   "9664c2254b3c0c84",
+   "69df7d966233271d",
+   "f1c5c658fb61167d",
+   "92510d3e187fbf3c",
+   "5cb2ad40e0587a58",
+   "a783f3998aa8ca78"
+  ],
+  "famosos": [
+   {
+    "nome": "Natacha Horana",
+    "noticia_id": "5cb2ad40e0587a58",
+    "titulo": "Natacha Horana exibe corpo sarado em seu primeiro ensaio de rua como musa da Portela",
+    "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/natacha-horana-exibe-corpo-sarado-em-seu-primeiro-ensaio-de-rua-como-musa-da-portela.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-21T14:23:26+00:00",
+    "nota": 50,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/rE-jXI7s1YyMA8uC8kisEPpNOFg=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/z/I/0zbWRYT8ebYMlWcmL8hA/montagem-1797862432349.jpg"
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-22",
+    "quando": "2026-12-22T20:00:00-03:00",
+    "arquivo": "2026-12-22/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-22.jpg",
+    "drive_id": "1wN_r52nM6Zp8ZWrH_jmXPjtRgx9vxlKV",
+    "nome": "IMG_2081.JPEG"
+   },
+   {
+    "dia": "2026-12-23",
+    "quando": "2026-12-23T20:00:00-03:00",
+    "arquivo": "2026-12-23/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-23.jpg",
+    "drive_id": "1-7LMVRoQAsHWKxja1RT3yBGXt4MusYpQ",
+    "nome": "IMG_2508.JPEG"
+   },
+   {
+    "dia": "2026-12-24",
+    "quando": "2026-12-24T20:00:00-03:00",
+    "arquivo": "2026-12-24/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-24.jpg",
+    "drive_id": "1WUwvVWBYYRqKE4P9rb2CnoHbUBJAiQFP",
+    "nome": "IMG_8164.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-22/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-22-acervo-1.jpg",
+    "drive_id": "1-O0r-47bJzpztPNxhWIr2DqZJw2TemJu",
+    "nome": "IMG_4820.JPEG"
+   },
+   {
+    "arquivo": "2026-12-22/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-22-acervo-2.jpg",
+    "drive_id": "1WgkWrTxw5Vb3d0ixOnopulHWSvST8M1B",
+    "nome": "IMG_6763.JPEG"
+   },
+   {
+    "arquivo": "2026-12-22/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-22-acervo-3.jpg",
+    "drive_id": "1m9KxKPxZJlR4abEn55lZCocPHRELxl2m",
+    "nome": "IMG_1913.JPEG"
+   },
+   {
+    "arquivo": "2026-12-22/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-22-acervo-4.jpg",
+    "drive_id": "1oc1DfP7ny8qGEUNvhfn6qZEsBu5eiw7Q",
+    "nome": "78cbcf55-b9f9-47c5-bb90-65dcd641e01b.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-21T15:10-03:00",
+  "status": "escolhido"
  }
 ]
