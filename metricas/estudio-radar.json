@@ -1,15 +1,37 @@
 {
- "atualizado_em": "2026-12-21T14:32:13-03:00",
+ "atualizado_em": "2026-12-22T14:34:19-03:00",
  "em_alta": [
+  {
+   "assunto": "lesao-depois-dos-40",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 74,
+   "titulos": [
+    "How to Avoid Exercise Injuries if You’re Over 40",
+    "How to Avoid Exercise Injuries if You’re Over 40",
+    "Projeto verão: exagerar nos treinos pode provocar lesões no ombro"
+   ]
+  },
   {
    "assunto": "festas-sem-alcool",
    "tema": "comportamento",
-   "canais": 5,
+   "canais": 3,
    "nota_max": 71,
    "titulos": [
     "Primeiro fim de ano de festas sem álcool? Saiba como lidar com a pressão para beber",
-    "Fim de ano: 7 sinais de que o consumo de álcool está exagerado",
-    "Not so merry Christmas: UK festive season is tipped to be least boozy ever"
+    "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+    "'Por que comigo?' era o pensamento que eu tinha por não poder beber"
+   ]
+  },
+  {
+   "assunto": "suplemento-ressaca",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 66,
+   "titulos": [
+    "Do Any Hangover Supplements Really Work?",
+    "Do Any Hangover Supplements Really Work?",
+    "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
    ]
   },
   {
@@ -22,29 +44,26 @@
     "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
     "OpenAI shuts down AI model after it created virtual world for 'wedding'"
    ]
+  },
+  {
+   "assunto": "ia-empregos-jovens",
+   "tema": "tecnologia",
+   "canais": 3,
+   "nota_max": 10,
+   "titulos": [
+    "AI changed work in 2026 – just not how most predicted",
+    "A.I. Is Slowing the Hiring of Young Workers",
+    "Jovens Temem Perder Empregos para a IA. Estudos Indicam Que o Risco É Real"
+   ]
   }
  ],
  "top": [
-  {
-   "titulo": "Aos 93 anos, Ary Fontoura diz que sentiu falta dos exercícios após 25 dias de férias",
-   "canal": "Globo",
-   "assunto": "ary-fontoura-volta-treino",
-   "nota": 85,
-   "gancho": "Ary Fontoura, 93, sentiu falta do treino nas férias. E você?"
-  },
   {
    "titulo": "A Low Resting Heart Rate Is the New Fitness Flex",
    "canal": "Sua referência",
    "assunto": "fc-repouso-status",
    "nota": 84,
    "gancho": "Tem gente mostrando a frequência cardíaca de repouso no app de namoro."
-  },
-  {
-   "titulo": "Virginia Fonseca leva personal para Dubai e fala sobre sacrifício para manter rotina fitness",
-   "canal": "Globo",
-   "assunto": "virginia-treino-viagem",
-   "nota": 82,
-   "gancho": "Virginia levou o personal pra Dubai. E você, parou onde?"
   },
   {
    "titulo": "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
@@ -94,6 +113,20 @@
    "assunto": "teste-forca-geral",
    "nota": 78,
    "gancho": "Você supina o seu peso? Responde sem mentir."
+  },
+  {
+   "titulo": "João Lucas, marido de Sasha, usa pet da família como peso em treino; vídeo",
+   "canal": "Globo",
+   "assunto": "joao-lucas-treino-pet",
+   "nota": 76,
+   "gancho": "João Lucas usou o cachorro como peso. Qual é a sua desculpa nas férias?"
+  },
+  {
+   "titulo": "Quem tem a pegada mais forte? Desafio de força na mão",
+   "canal": "Instagram",
+   "assunto": "sono-forca-muscular",
+   "nota": 76,
+   "gancho": "Quem segura mais tempo na barra: você ou seu sócio?"
   }
  ]
 }
