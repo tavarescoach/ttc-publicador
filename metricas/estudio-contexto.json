@@ -1,22 +1,22 @@
 {
- "atualizado_em": "2026-12-22T00:20-03:00",
- "seguidores": 9686,
+ "atualizado_em": "2026-12-22T14:34-03:00",
+ "seguidores": 9682,
  "explica": "valor = salvos x3 + compartilhamentos x3 + comentários x2 + curtidas; taxa = valor por 100 contas alcançadas; parcial = post com menos de 48 h, números ainda subindo",
  "medianas": {
-  "alcance": 465.5,
-  "valor": 13.5,
-  "taxa": 2.8
+  "alcance": 426.5,
+  "valor": 13.0,
+  "taxa": 2.7
  },
  "por_tipo": {
   "IMAGEM": {
-   "posts": 24,
-   "alcance_medio": 525,
-   "valor_medio": 31.4
+   "posts": 23,
+   "alcance_medio": 516,
+   "valor_medio": 30.5
   },
   "CARROSSEL": {
-   "posts": 16,
-   "alcance_medio": 381,
-   "valor_medio": 10.3
+   "posts": 17,
+   "alcance_medio": 366,
+   "valor_medio": 9.8
   }
  },
  "posts": [
@@ -25,13 +25,13 @@
    "titulo": "Água clara até a canela, pedra grande atrás e o celular bem longe.",
    "tipo": "IMAGEM",
    "quando": "2026-12-10",
-   "alcance": 1145,
-   "views": 2367,
+   "alcance": 1155,
+   "views": 2380,
    "salvos": 12,
    "compart": 3,
    "comentarios": 5,
-   "valor": 237,
-   "taxa": 20.7,
+   "valor": 238,
+   "taxa": 20.6,
    "parcial": false
   },
   {
@@ -39,27 +39,13 @@
    "titulo": "Mar verde, morro no fundo e óculos escuros no rosto.",
    "tipo": "IMAGEM",
    "quando": "2026-12-19",
-   "alcance": 506,
-   "views": 1015,
+   "alcance": 517,
+   "views": 1036,
    "salvos": 0,
    "compart": 1,
    "comentarios": 3,
-   "valor": 67,
-   "taxa": 13.2,
-   "parcial": false
-  },
-  {
-   "id": "18027707873720262",
-   "titulo": "Água transparente até a cintura, mar aberto até onde a vista alcança e um sorriso de lado.",
-   "tipo": "IMAGEM",
-   "quando": "2026-12-05",
-   "alcance": 479,
-   "views": 973,
-   "salvos": 0,
-   "compart": 0,
-   "comentarios": 0,
-   "valor": 49,
-   "taxa": 10.2,
+   "valor": 69,
+   "taxa": 13.3,
    "parcial": false
   },
   {
@@ -81,13 +67,13 @@
    "titulo": "Treino de ontem no @tavarescoachtrainingcenter com meu colega e professor @oliveirabarbosaleo",
    "tipo": "CARROSSEL",
    "quando": "2026-12-10",
-   "alcance": 403,
-   "views": 1084,
+   "alcance": 404,
+   "views": 1088,
    "salvos": 2,
    "compart": 0,
    "comentarios": 0,
    "valor": 43,
-   "taxa": 10.7,
+   "taxa": 10.6,
    "parcial": false
   },
   {
@@ -96,12 +82,12 @@
    "tipo": "IMAGEM",
    "quando": "2026-12-14",
    "alcance": 385,
-   "views": 737,
+   "views": 738,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
-   "valor": 41,
-   "taxa": 10.6,
+   "valor": 42,
+   "taxa": 10.9,
    "parcial": false
   },
   {
@@ -138,7 +124,7 @@
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
    "alcance": 971,
-   "views": 1629,
+   "views": 1630,
    "salvos": 1,
    "compart": 1,
    "comentarios": 1,
@@ -166,7 +152,7 @@
    "tipo": "IMAGEM",
    "quando": "2026-12-09",
    "alcance": 542,
-   "views": 982,
+   "views": 983,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -179,13 +165,13 @@
    "titulo": "Água no peito, sol na cara e nenhuma planilha por perto.",
    "tipo": "IMAGEM",
    "quando": "2026-12-20",
-   "alcance": 275,
-   "views": 520,
+   "alcance": 285,
+   "views": 551,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
-   "valor": 23,
-   "taxa": 8.4,
+   "valor": 25,
+   "taxa": 8.8,
    "parcial": true
   },
   {
@@ -207,8 +193,8 @@
    "titulo": "Ele tá relaxado assim porque eu treinei por ele hoje.",
    "tipo": "IMAGEM",
    "quando": "2026-12-15",
-   "alcance": 794,
-   "views": 1359,
+   "alcance": 797,
+   "views": 1363,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -221,8 +207,8 @@
    "titulo": "Resenha com os amigos, futebol na TV e um chope na mão.",
    "tipo": "IMAGEM",
    "quando": "2026-12-13",
-   "alcance": 383,
-   "views": 661,
+   "alcance": 384,
+   "views": 662,
    "salvos": 0,
    "compart": 0,
    "comentarios": 0,
@@ -298,6 +284,20 @@
    "comentarios": 0,
    "valor": 13,
    "taxa": 2.8,
+   "parcial": false
+  },
+  {
+   "id": "18170584192541049",
+   "titulo": "Rabanada se come com café, sem boletim de ocorrência.",
+   "tipo": "IMAGEM",
+   "quando": "2026-12-19",
+   "alcance": 837,
+   "views": 1481,
+   "salvos": 1,
+   "compart": 0,
+   "comentarios": 0,
+   "valor": 12,
+   "taxa": 1.4,
    "parcial": false
   }
  ]
