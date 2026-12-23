@@ -1,43 +1,10 @@
 {
- "atualizado_em": "2026-12-22T14:34:19-03:00",
+ "atualizado_em": "2026-12-23T14:45:00-03:00",
  "em_alta": [
-  {
-   "assunto": "lesao-depois-dos-40",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 74,
-   "titulos": [
-    "How to Avoid Exercise Injuries if You’re Over 40",
-    "How to Avoid Exercise Injuries if You’re Over 40",
-    "Projeto verão: exagerar nos treinos pode provocar lesões no ombro"
-   ]
-  },
-  {
-   "assunto": "festas-sem-alcool",
-   "tema": "comportamento",
-   "canais": 3,
-   "nota_max": 71,
-   "titulos": [
-    "Primeiro fim de ano de festas sem álcool? Saiba como lidar com a pressão para beber",
-    "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-    "'Por que comigo?' era o pensamento que eu tinha por não poder beber"
-   ]
-  },
-  {
-   "assunto": "suplemento-ressaca",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 66,
-   "titulos": [
-    "Do Any Hangover Supplements Really Work?",
-    "Do Any Hangover Supplements Really Work?",
-    "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
-   ]
-  },
   {
    "assunto": "openai-modelo-desligado",
    "tema": "tecnologia",
-   "canais": 3,
+   "canais": 5,
    "nota_max": 12,
    "titulos": [
     "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
@@ -46,14 +13,47 @@
    ]
   },
   {
-   "assunto": "ia-empregos-jovens",
+   "assunto": "festas-sem-alcool",
+   "tema": "saude",
+   "canais": 4,
+   "nota_max": 70,
+   "titulos": [
+    "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
+    "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+    "'Por que comigo?' era o pensamento que eu tinha por não poder beber"
+   ]
+  },
+  {
+   "assunto": "morte-clint-eastwood",
+   "tema": "cultura",
+   "canais": 4,
+   "nota_max": 40,
+   "titulos": [
+    "Clint Eastwood Lived for Movies and Never Stopped Making Them",
+    "Clint Eastwood, Stoic Action Hero and Oscar-Winning Filmmaker, Dies at Age 96",
+    "Academia do Oscar lamenta morte de Clint Eastwood e destaca legado. Leia"
+   ]
+  },
+  {
+   "assunto": "julgamento-maradona",
+   "tema": "esporte",
+   "canais": 3,
+   "nota_max": 14,
+   "titulos": [
+    "Tribunal Argentino Condena Seis Pessoas por Morte de Maradona; Médico Tem Pena de 10 Anos",
+    "Maradona’s doctor sentenced to 10 years in prison over soccer legend’s death",
+    "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years"
+   ]
+  },
+  {
+   "assunto": "anthropic-agentes-trapaca",
    "tema": "tecnologia",
    "canais": 3,
-   "nota_max": 10,
+   "nota_max": 5,
    "titulos": [
-    "AI changed work in 2026 – just not how most predicted",
-    "A.I. Is Slowing the Hiring of Young Workers",
-    "Jovens Temem Perder Empregos para a IA. Estudos Indicam Que o Risco É Real"
+    "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+    "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+    "Anthropic's internal AI agents could cheat safety controls, report says"
    ]
   }
  ],
@@ -115,11 +115,11 @@
    "gancho": "Você supina o seu peso? Responde sem mentir."
   },
   {
-   "titulo": "João Lucas, marido de Sasha, usa pet da família como peso em treino; vídeo",
-   "canal": "Globo",
-   "assunto": "joao-lucas-treino-pet",
-   "nota": 76,
-   "gancho": "João Lucas usou o cachorro como peso. Qual é a sua desculpa nas férias?"
+   "titulo": "Proteína antes de dormir importa? Primeiro acerte a quantidade do dia",
+   "canal": "Instagram",
+   "assunto": "contar-proteina",
+   "nota": 78,
+   "gancho": "Conta proteína do ovo e esquece o resto do dia?"
   },
   {
    "titulo": "Quem tem a pegada mais forte? Desafio de força na mão",
