@@ -2453,5 +2453,132 @@
     "persona": "rafael"
    }
   }
+ },
+ {
+  "id": "c-2026-12-25",
+  "inicio": "2026-12-25",
+  "fim": "2026-12-27",
+  "tema": "Treino de força",
+  "sigla": "FOR",
+  "pontuacao": {
+   "EST": 3.945,
+   "FOR": 3.801,
+   "LON": 2.001,
+   "EMA": 1.777,
+   "ESP": 1.355,
+   "GLP": 1.302,
+   "WEA": 0.644,
+   "MEN": 0.486
+  },
+  "excluidos": [
+   "EMA",
+   "EST"
+  ],
+  "regra": "2 ciclos anteriores fora",
+  "bonus_calendario": {
+   "EST": "Metas de ano novo"
+  },
+  "noticias_base": [
+   "ed0396d897c79d4c",
+   "16f51466258677f9",
+   "ig-d3240ec20aa96b",
+   "1b4fab750c51f66c",
+   "ig-f10f1c9e13ed0c",
+   "363cb57efbccc629",
+   "043de77d9e5824a0",
+   "ig-c7feccd0cc7fbe",
+   "2a32dfa451bc5141",
+   "c8cb87b1f6c94317",
+   "ig-1963d7bd56d971"
+  ],
+  "famosos": [
+   {
+    "nome": "Mel Maia",
+    "noticia_id": "043de77d9e5824a0",
+    "titulo": "Mel Maia se aventura no CrossFit e mostra progresso",
+    "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/mel-maia-se-aventura-no-crossfit-e-mostra-progresso.ghtml",
+    "canal": "Globo",
+    "data": "2026-12-22T20:38:50+00:00",
+    "nota": 62,
+    "pessoa_br": true,
+    "imagem": "https://s2-quem.glbimg.com/fHAtfWgVqYRfbe_PKEwXDBWkUXM=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/P/X/Llmw8RTGS8Bn0uu4SkKA/capa-1400-x-950-87-.png"
+   },
+   {
+    "nome": "Toguro",
+    "noticia_id": "ig-c7feccd0cc7fbe",
+    "titulo": "\"O que você achou do shape atual do Toguro?\"",
+    "link": "https://www.instagram.com/reel/DhSFHw7AlK8/",
+    "canal": "Instagram",
+    "data": "2026-12-23T08:00:30+00:00",
+    "nota": 52,
+    "pessoa_br": true,
+    "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/980680006_1894649755294140_2610743143973869512_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=b-iIptcigq8Q7kNvwEEGvnk&_nc_oc=Adp5CheRia-XXM1_ly7y82bMRLUOOu_x80_YsJjUarGskf6OKDZ45dQOI3PJdmlZJR0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=F9mxTd_HdoKpLJmtxvXzXw&_nc_tpa=Q5bMBQIm-tRhhB1MkAmZHw9vZ5lOHcVZ_yOVAe5kxpg8TRYwARaNZP47sMB1-GP6h_LIuWaxCsaa4GCgLg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW9qx-gx5dINGoF2tRPkENeeJRR04tiiYkSbZcZr1RNmA&oe=6B31C3E4"
+   },
+   {
+    "nome": "Ben Marshall",
+    "noticia_id": "1f9ed90bab7897e2",
+    "titulo": "Ben Marshall of ‘SNL’ Brings Humor to Gym Anxiety in New Planet Fitness Campaign (Exclusive)",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzRSa2xBSkxsNWI5eTRHdGljMzBvWUp2MWNsYkptS2M5WTlDMWtHblJqcWZSQkhHR3o2ZzBtWmhRNHNXSW5YZldkYy1zVUdzY1A5Q3hHOTBBSDFyazN6VkxIZ250LWN4MFdYd2N5NUtpYmdhejdMRFBRTGplQ3ZLMWhMRFFXNktmYzVXOThKMVBsS2lZcWc?oc=5",
+    "canal": "People",
+    "data": "2026-12-23T14:00:00+00:00",
+    "nota": 44,
+    "pessoa_br": false,
+    "imagem": null
+   }
+  ],
+  "fotos": [
+   {
+    "dia": "2026-12-25",
+    "quando": "2026-12-25T20:00:00-03:00",
+    "arquivo": "2026-12-25/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-25.jpg",
+    "drive_id": "1drzD73BMUg5AUZN7yfs24qJBV50yY6gf",
+    "nome": "IMG_8199.JPEG"
+   },
+   {
+    "dia": "2026-12-26",
+    "quando": "2026-12-26T20:00:00-03:00",
+    "arquivo": "2026-12-26/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-26.jpg",
+    "drive_id": "195ui5CMRSlCzoVeQimT2wPnzDq5cydlR",
+    "nome": "IMG_2786.JPEG"
+   },
+   {
+    "dia": "2026-12-27",
+    "quando": "2026-12-27T20:00:00-03:00",
+    "arquivo": "2026-12-27/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-27.jpg",
+    "drive_id": "1UKTYNCVK0zRhnqrHwe5oJn0JA6pJzFoG",
+    "nome": "IMG_0419.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-25/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-25-acervo-1.jpg",
+    "drive_id": "19oQuWsEGKqSaPeGEX2RxyCjY6vZldbYd",
+    "nome": "IMG_2513.JPEG"
+   },
+   {
+    "arquivo": "2026-12-25/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-25-acervo-2.jpg",
+    "drive_id": "11xDBZwtpLSAn-M1bqCmvMQ3X00w8gwTP",
+    "nome": "IMG_4492.JPEG"
+   },
+   {
+    "arquivo": "2026-12-25/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-25-acervo-3.jpg",
+    "drive_id": "14U95hg5eySrdmTCvkLSTjND6tyN2lyYw",
+    "nome": "IMG_8049.JPEG"
+   },
+   {
+    "arquivo": "2026-12-25/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-25-acervo-4.jpg",
+    "drive_id": "1vWqrbFNKMKP0bTum1vfI7JUGXtTFYh6n",
+    "nome": "IMG_9384.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-24T15:11-03:00",
+  "status": "escolhido"
  }
 ]
