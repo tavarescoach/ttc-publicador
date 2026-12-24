@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-27-carrossel",
+ "data": "2026-12-27",
+ "quando": "2026-12-27T12:00:00-03:00",
+ "tema": "Treino de força",
+ "funil": "fundo",
+ "pauta": "Christopher Lloyd, 88, segue aparecendo na academia: constância com alguém conferindo (ponte, thiago)",
+ "protagonista": {
+  "tipo": "ponte",
+  "persona": "thiago",
+  "desejo": "fazer parte de um método que ele acompanha",
+  "vilao": "a crença de que constância depende de motivação",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Christopher Lloyd, 88, o Doc Brown de De Volta para o Futuro, postou uma selfie na academia segurando um halter ao lado do enteado Jacob Green, com a legenda '88 and still showing up' (The Daily Beast, 22/12/2026; Hello!, dezembro de 2026)",
+  "personagem_nome": "Lloyd",
+  "persona": "thiago",
+  "desejo": "fazer parte de um método que ele acompanha",
+  "vilao": "a crença de que constância depende de motivação",
+  "problema_externo": "treina quando dá e abandona planos na segunda semana",
+  "problema_interno": "sinto que estou perdendo tempo na academia",
+  "problema_filosofico": "",
+  "causa": "em 12 semanas, homens treinados com supervisão direta terminaram com 1RM maior no agachamento e no supino e treinaram com cargas mais altas que os sem supervisão (Mazzetti et al., 2000)",
+  "erro": "comprar infoproduto genérico e abandonar na segunda semana",
+  "em_jogo": "anos de treino sem referência, recomeçando do zero",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan confere a carga registrada e os vídeos de execução toda semana, online ou no TTC",
+  "plano": [
+   "Avaliar treinos, cargas e o tempo disponível",
+   "Montar um plano que cabe na semana dele",
+   "Conferir carga registrada e vídeos de execução toda semana"
+  ],
+  "sucesso": "de quem compra curso e some para quem aparece toda semana com alguém acompanhando",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "salvar para responder hoje",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Fazer parte de algo: um método, um grupo, um treinador que ele acompanha",
+   "dor": "Sensação de estar perdendo tempo: anos treinando e pouca diferença",
+   "erro": "Comprar infoproduto genérico e abandonar na segunda semana",
+   "objecao": "Já comprei curso e não usei"
+  }
+ },
+ "legenda": "Doc Brown tem 88 anos e continua indo à academia. Qual é a sua desculpa mesmo?\n\nChristopher Lloyd postou uma selfie segurando um halter ao lado do enteado, com a legenda \"88 and still showing up\". Aparecer com alguém junto rende mais. Num estudo de 12 semanas, homens que já treinavam e tiveram supervisão direta terminaram com mais força no agachamento e no supino do que os que treinaram sem ninguém conferindo (Mazzetti et al., Med Sci Sports Exerc, 2000).\n\nTalvez a sua cena seja parecida, com anos de academia, a sensação de estar perdendo tempo e um infoproduto abandonado na segunda semana.\n\nSe você já comprou curso e não usou, faltou alguém conferindo. Com meus alunos do online eu confiro a carga registrada e os vídeos de execução toda semana, num plano que cabe na rotina deles.\n\nSalva para responder hoje. E me manda MÉTODO no direct que eu te digo o primeiro passo do seu plano.\n\n#tavarescoach #treinodeforca #consultoriaonline #treino #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Christopher Lloyd, 88, segue indo à academia. Como **chegar lá** treinando hoje?",
+   "pessoa": "Christopher Lloyd",
+   "foto": "",
+   "foto_reproducao": "https://images.hellomagazine.com/horizon/original_aspect_ratio/171c9c54ee0b-christopher-lloyd.png",
+   "credito_reproducao": "Foto: Reprodução/Hello!",
+   "origem_reproducao": "https://www.hellomagazine.com/us/942098/christopher-lloyd-impresses-gym-photo/",
+   "fonte": "The Daily Beast, 22/12/2026",
+   "link_noticia": "https://www.thedailybeast.com/christopher-lloyd-shows-off-physique-at-88",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **fazer parte** de algo que dura.",
+   "texto": "Christopher Lloyd, o Doc Brown de De Volta para o Futuro, postou uma selfie na academia segurando um halter ao lado do enteado. Na legenda escreveu \"88 and still showing up\", algo como 88 anos e ainda aparecendo.",
+   "fonte": "The Daily Beast, 22/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Quando a motivação voltar, **eu volto**.\"",
+   "texto": "Você espera a semana perfeita, o treino novo do momento e aquele pico de vontade de janeiro. Enquanto ele não chega, a academia fica para depois."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Anos treinando e a sensação de estar **perdendo tempo**.",
+   "texto": "Você paga a academia, aparece quando dá e o espelho não muda. Quem começou depois de você parece estar na frente."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "12",
+   "unidade": "semanas",
+   "titulo": "com alguém conferindo renderam **mais força** no agachamento e no supino.",
+   "texto": "Num estudo com 20 homens que já treinavam, quem teve supervisão direta terminou com carga máxima maior no agachamento e no supino e treinou com cargas mais altas ao longo das semanas.",
+   "fonte": "Mazzetti et al., Med Sci Sports Exerc (2000)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "Comprar o **infoproduto** e abandonar na segunda semana.",
+   "texto": "O PDF chega, você segue três treinos e some. Ninguém confere a carga, ninguém pergunta por que você faltou. O curso parado vira mais uma prova de que você não consegue."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Sem registro, cada treino **começa do zero**.",
+   "texto": "Cada semana anotada vira referência para a próxima. É assim que anos de academia passam a aparecer no espelho."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Aos 88, o treino de Lloyd **ainda tem companhia**.",
+   "texto": "**De quem compra curso e some para quem aparece toda semana com alguém acompanhando.** Na foto, o enteado segura o celular e o outro halter."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Comprou curso e não usou? Aqui **alguém confere**.",
+   "texto": "Primeiro, avalio seus treinos, suas cargas e o tempo que você tem. Depois, monto um plano que cabe na sua semana, com treinos de duração fixa. Por fim, confiro a carga registrada e os vídeos de execução toda semana.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-08/foto-pessoal.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Aparecer fica mais fácil **com alguém conferindo**.",
+   "texto": "Me conta onde você treina e quantos dias você tem. Eu te digo o primeiro passo do seu plano, online ou no TTC, em Copacabana. Salva para responder hoje.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

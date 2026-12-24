@@ -2579,6 +2579,32 @@
    }
   ],
   "escolhido_em": "2026-12-24T15:11-03:00",
-  "status": "escolhido"
+  "status": "pacote_pronto",
+  "pecas": [
+   "v2-2026-12-25-estatico",
+   "k-2026-12-25-carrossel",
+   "k-2026-12-25-foto",
+   "v2-2026-12-26-estatico",
+   "k-2026-12-26-carrossel",
+   "k-2026-12-26-foto",
+   "v2-2026-12-27-estatico",
+   "k-2026-12-27-carrossel",
+   "k-2026-12-27-meme"
+  ],
+  "protagonistas": {
+   "2026-12-25": {
+    "tipo": "espelho",
+    "persona": "feminina"
+   },
+   "2026-12-26": {
+    "tipo": "alerta",
+    "persona": "rafael"
+   },
+   "2026-12-27": {
+    "tipo": "ponte",
+    "persona": "thiago"
+   }
+  },
+  "pacote_em": "2026-12-24T15:30-03:00"
  }
 ]

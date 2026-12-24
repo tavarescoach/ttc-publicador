@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-25-carrossel",
+ "data": "2026-12-25",
+ "quando": "2026-12-25T12:00:00-03:00",
+ "tema": "Treino de força",
+ "funil": "meio",
+ "pauta": "Mel Maia, 22, subiu na corda no dia 1 do crossfit: força começa pelo aprendizado, antes do músculo (espelho, feminina)",
+ "protagonista": {
+  "tipo": "espelho",
+  "persona": "feminina",
+  "desejo": "treinar com segurança",
+  "vilao": "a crença de que precisa estar pronta para começar",
+  "nivel_consciencia": 2
+ },
+ "narrativa": {
+  "personagem": "Mel Maia, 22, iniciante no crossfit, postou o vídeo 'Dia 1 aprendendo a subir na corda' e, com orientação da professora, chegou ao topo ('Caramba, arrasei!!'); no início do mês mostrou o antes e depois do kipping pull-up (Quem, 22/12/2026; Quem, 01/12/2026)",
+  "personagem_nome": "Mel",
+  "persona": "feminina",
+  "desejo": "treinar com segurança",
+  "vilao": "a crença de que precisa estar pronta para começar",
+  "problema_externo": "adia a musculação e segue só na esteira",
+  "problema_interno": "tenho medo de ficar grande e de passar vergonha errando",
+  "problema_filosofico": "",
+  "causa": "nas primeiras 2 a 4 semanas, o ganho de força vem principalmente de adaptações neurais, antes do aumento do músculo (Škarabot et al., 2021)",
+  "erro": "começar com tudo na segunda e sumir na terceira semana",
+  "em_jogo": "cada segunda adiada é um dia 1 que não acontece",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia os movimentos, escolhe poucos exercícios para aprender e sobe a carga registrada com a técnica segura",
+  "plano": [
+   "Avaliar os movimentos e a rotina",
+   "Montar três treinos curtos com poucos exercícios",
+   "Acompanhar a carga semana a semana"
+  ],
+  "sucesso": "de quem espera estar pronta para quem aprende treinando",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para a amiga que vive adiando",
+  "ficha_persona": {
+   "consciencia": 2,
+   "objetivo": "Montar uma rotina que caiba em 45 a 60 minutos, 3 a 4 vezes por semana",
+   "desejo": "Segurança",
+   "dor": "Medo de ficar grande com musculação",
+   "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+   "objecao": "Já tive personal e não deu certo"
+  }
+ },
+ "legenda": "Ninguém nasce sabendo subir na corda. Nem a Mel Maia.\n\nA atriz, 22, é iniciante no crossfit e postou o \"Dia 1 aprendendo a subir na corda\". Com a professora orientando, chegou ao topo e comemorou. Nas primeiras semanas de treino, a força sobe principalmente porque o sistema nervoso aprende a usar o músculo que você já tem (Škarabot et al., Eur J Appl Physiol, 2021). O tamanho vem depois, devagar.\n\nTalvez a sua cena seja outra. Medo de ficar grande, vergonha de errar na frente dos outros e a promessa de começar com tudo na segunda. Três semanas depois, o treino some.\n\nSe você já teve personal e não deu certo, o começo pode ser diferente. Com minhas alunas eu avalio primeiro, escolho poucos movimentos para aprender e só subo a carga quando a técnica está segura.\n\nManda para a amiga que vive adiando. E me manda MÉTODO no direct que eu te digo por onde começar com segurança.\n\n#tavarescoach #treinodeforca #musculacaofeminina #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Mel Maia, 22, chegou ao topo da corda no **dia 1**. E você, ainda espera estar pronta?",
+   "pessoa": "Mel Maia",
+   "foto": "",
+   "foto_reproducao": "https://s2-quem.glbimg.com/fHAtfWgVqYRfbe_PKEwXDBWkUXM=/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/P/X/Llmw8RTGS8Bn0uu4SkKA/capa-1400-x-950-87-.png",
+   "credito_reproducao": "Foto: Reprodução/Quem",
+   "origem_reproducao": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/mel-maia-se-aventura-no-crossfit-e-mostra-progresso.ghtml",
+   "fonte": "Quem, 22/12/2026",
+   "link_noticia": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/mel-maia-se-aventura-no-crossfit-e-mostra-progresso.ghtml",
+   "foco": "center 25%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer treinar com **segurança**.",
+   "texto": "Mel Maia é iniciante no crossfit. Gravou o \"Dia 1 aprendendo a subir na corda\" e, com a professora orientando, chegou ao topo. No começo do mês já tinha mostrado a evolução na barra.",
+   "fonte": "Quem, 22/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Só começo quando souber fazer **direito**.\"",
+   "texto": "Você adia a musculação até se sentir pronta, assiste a vídeo, compara com quem já treina. Enquanto isso, o primeiro treino fica sempre para a próxima segunda."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você tem medo de **ficar grande** e de passar vergonha.",
+   "texto": "Medo de pegar peso demais, de errar o movimento na frente dos outros e de o corpo mudar para um lado que você não quer. Parece mais seguro nem começar."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "4",
+   "unidade": "semanas",
+   "titulo": "iniciais em que a força sobe mais por **aprendizado** do que por músculo.",
+   "texto": "Nas primeiras 2 a 4 semanas, o ganho de força vem principalmente do sistema nervoso, que aprende a recrutar o músculo que você já tem. O tamanho cresce depois, devagar, com carga planejada.",
+   "fonte": "Škarabot et al., Eur J Appl Physiol (2021)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "**Começar com tudo** e sumir na terceira semana.",
+   "texto": "Cinco treinos na primeira semana, dor no corpo inteiro e nenhuma carga anotada. Quando a agenda aperta, o treino some. O aprendizado das primeiras semanas pede repetição, e ela vem de uma frequência que você sustenta."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "Cada segunda adiada é **mais um dia 1** que não acontece.",
+   "texto": "O corpo aprende o movimento treinando. Quanto antes ele começa a aprender, mais cedo a carga sobe com segurança."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Ninguém sobe na corda **antes do dia 1**.",
+   "texto": "**De quem espera estar pronta para quem aprende treinando.** Mel chegou ao topo com alguém orientando cada puxada."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "No começo, a gente **aprende** antes de carregar.",
+   "texto": "Primeiro, avalio seus movimentos e a sua rotina. Depois, monto três treinos curtos com poucos exercícios, para o corpo aprender. Por fim, acompanho a carga semana a semana, sem pressa e sem medo de ficar grande.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-3.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Seu dia 1 pode ser **com direção**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana: você sai sabendo quais movimentos aprender primeiro. Manda para a amiga que vive adiando.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

@@ -246,7 +246,7 @@
   "sem_camisa": true,
   "aluno": false,
   "evitar": false,
-  "nota": "Selfie no pôr do sol diante do Morro do Pico (Fernando de Noronha), óculos espelhados, ombros sem camisa; não usada (sem camisa já usado no ciclo, meme no lugar).",
+  "nota": "Selfie no pôr do sol diante do Morro do Pico (Fernando de Noronha), óculos espelhados, ombro sem camisa; estático de 25/12.",
   "rosto": "frente",
   "largura_px": 1534,
   "nitidez": 426.8,
@@ -534,7 +534,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Pulo de pernas abertas no meio de estrada no deserto, moletom branco; bom para meme de comemoração; meme de 30/11.",
+  "nota": "Pulo de pernas abertas no meio de estrada no deserto, moletom branco; foto das 20h de 25/12.",
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1730.4,
@@ -558,7 +558,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "No tatame de jiu-jitsu ao lado de outro homem de camisa Gracie (parece professor, não aluno); não usada.",
+  "nota": "No tatame de jiu-jitsu ao lado de outro homem de camisa Gracie (parece professor, não aluno); slide 9 do carrossel de 26/12.",
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 283.6,
@@ -809,7 +809,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 2517.1,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Na areia com prancha de surfe, óculos espelhados, guarda-sóis ao fundo; não usada em 27/12 (meme no lugar)."
  },
  "1RsLsiKSUA--Rfrh498uGwGTjW-RWtqGV": {
   "rosto": "frente",
@@ -1062,7 +1068,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Rua com casa amarela e placa CALLE SIN SALIDA, jaqueta caramelo e gorro, corpo inteiro; mesma imagem do Dor → Movimento de 30/11 (render detectou), trocada no carrossel de 14/12."
+  "nota": "Rua com casa amarela e placa CALLE SIN SALIDA, jaqueta caramelo e gorro, sorrindo; estático de 27/12."
  },
  "1CP9N6FRRSPDVvEIYH8E8s1RG2GvJcZei": {
   "rosto": "frente",
@@ -1219,7 +1225,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Estrada da Floresta da Tijuca diante das placas (Sumaré), camiseta branca, short marinho e óculos esportivos; slide 9 do carrossel de 08/12."
+  "nota": "Estrada da Floresta da Tijuca diante das placas (Sumaré), camiseta branca, short marinho e óculos; slide 9 de 27/12."
  },
  "1LuvDCWpIAFfQonkzlIh2jjuECyXvFBsm": {
   "rosto": "frente",
@@ -1291,7 +1297,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 267.0,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "No mar turquesa até a coxa, sorrindo e olhando para o lado; meme de 27/12."
  },
  "1yu6dy0WhYC22LxumDopEAtDoF0y60AcW": {
   "rosto": "frente",
@@ -1365,7 +1377,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 618.0,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "No mar de água clara até a cintura, paredão de pedra atrás, sorrindo de braços abertos; foto das 20h de 26/12."
  },
  "1CusN09Hbzp6rEmV5GKZuawGRO-oB5AdU": {
   "rosto": "frente",
@@ -1401,7 +1419,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 866.8,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "casa",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Selfie de polo preta num apartamento com vista para Copacabana e o Pão de Açúcar, rosto nítido; estático de 26/12."
  },
  "1YF6217_9ZHtYixJeihZem-U_TKLZc3yF": {
   "rosto": "frente",
@@ -1564,7 +1588,7 @@
   "sem_camisa": false,
   "aluno": false,
   "evitar": false,
-  "nota": "Selfie no espelho do TTC de jaqueta verde, fazendo V, parede 'Talento, raça e obrigação'; estático de 03/12."
+  "nota": "Selfie no espelho do TTC de jaqueta verde, fazendo V, parede 'Talento, raça e obrigação'; estático de 03/12 e slide 9 de 25/12."
  },
  "1MZ6tCkHIAqFTGOsgMapd2f2mux5qMza8": {
   "rosto": "frente",
@@ -1600,7 +1624,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1178.4,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "evento",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": true,
+  "nota": "Clube de tiro segurando alvo de papel, abafador no pescoço; fora do contexto da marca."
  },
  "1IA5NRfvXZ4mYeU-xkGMZFqrp0H3cu7mu": {
   "rosto": "frente",
@@ -1810,7 +1840,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 433.0,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "concentrado",
+  "contexto": "ttc",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Luan apresentando um estudo projetado na parede do TTC, com uma mulher convidada ao lado; não usar sem saber quem é ela."
  },
  "1z3E9Z-0wroMiPy7CpkHHqJ0bBR87m51j": {
   "rosto": "frente",
@@ -1942,7 +1978,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 4322.5,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "serio",
+  "contexto": "viagem",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": true,
+  "nota": "Deitado em barco de pedal, óculos espelhados, pose de exibição."
  },
  "1wUfJJMnOv_cXw93J0FJFum97gEaTwzNg": {
   "rosto": "frente",
@@ -2015,7 +2057,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 4507.2,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Sentado numa pedra à beira de lago congelado no altiplano, gorro e jaqueta caramelo, óculos; rosto pequeno; foto do ciclo de 25/12 não usada (já saiu no Dor → Movimento de 08/12)."
  },
  "1DsfftRuQdhCPlssYSXQdN4X2q-kzmUOZ": {
   "rosto": "frente",
@@ -2255,7 +2303,13 @@
   "rosto": "frente",
   "largura_px": 1700,
   "nitidez": 6194.6,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Salto diante da fachada de uma catedral gótica, rosto pequeno; bom para foto de viagem, não para estático."
  },
  "1PVP6h2bc5DK9jrdMFSDKooknoUBOi-Za": {
   "rosto": "frente",

@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-26-carrossel",
+ "data": "2026-12-26",
+ "quando": "2026-12-26T12:00:00-03:00",
+ "tema": "Treino de força",
+ "funil": "meio",
+ "pauta": "Vingegaard largou a musculação em 2019 e voltou: cardio sozinho não segura osso e força (alerta, rafael)",
+ "protagonista": {
+  "tipo": "alerta",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que o cardio já cuida de tudo",
+  "nivel_consciencia": 3
+ },
+ "narrativa": {
+  "personagem": "Jonas Vingegaard, bicampeão do Tour de France (2022 e 2023), contou que fez musculação antes de entrar na equipe, em 2019, e parou; há dois ou três meses voltou ao treino de força buscando potência, durabilidade e saúde dos ossos, e disse que quase todo mundo no ciclismo tem osso fraco (Cyclingnews, 18/12/2026; Atleta Pro, 22/12/2026)",
+  "personagem_nome": "Vingegaard",
+  "persona": "rafael",
+  "desejo": "envelhecer forte",
+  "vilao": "a crença de que o cardio já cuida de tudo",
+  "problema_externo": "faz pedal ou corrida longa no fim de semana e nenhuma carga durante a semana",
+  "problema_interno": "faço exercício e mesmo assim tenho medo do próximo exame",
+  "problema_filosofico": "",
+  "causa": "revisão de 31 estudos: o ciclismo de estrada não mostrou benefício para o osso; em vários estudos, ciclistas de estrada tinham densidade óssea mais baixa que sedentários, sobretudo na coluna (Olmedillas et al., 2012)",
+  "erro": "compensar no fim de semana com pedal ou corrida longa",
+  "em_jogo": "músculo e osso que carregam você daqui a 20 anos",
+  "guia_empatia": "",
+  "guia_autoridade": "Luan avalia força e rotina, encaixa duas sessões curtas de força ao lado do cardio e acompanha a carga registrada",
+  "plano": [
+   "Avaliar força, rotina e o cardio que já faz",
+   "Encaixar duas sessões curtas de força na semana",
+   "Acompanhar a carga registrada e ajustar o volume do cardio"
+  ],
+  "sucesso": "de quem só soma quilômetros para quem treina para envelhecer forte",
+  "cta_direto": "MÉTODO no direct",
+  "cta_transicao": "mandar para o amigo do pedal de sábado",
+  "ficha_persona": {
+   "consciencia": 3,
+   "objetivo": "Recuperar força perdida nos últimos anos e treinar sem dor nas costas ou no ombro",
+   "desejo": "Envelhecer forte, sem virar o pai que parou de se mexer aos 50",
+   "dor": "Medo de um problema de saúde sério, reforçado por exame ou caso na família",
+   "erro": "Achar que vai compensar no fim de semana, com treino pesado ou corrida longa",
+   "objecao": "Minha agenda muda muito, não consigo horário fixo"
+  }
+ },
+ "legenda": "Se até o Vingegaard voltou para a musculação, o seu pedal de sábado também precisa de companhia.\n\nO dinamarquês, bicampeão do Tour de France, largou o treino de força em 2019 e voltou nos últimos meses. Disse que quer mais potência e durabilidade, e que a força faz bem para os ossos, porque no ciclismo quase todo mundo tem osso fraco. Uma revisão de 31 estudos não encontrou benefício do ciclismo de estrada para o osso e viu, em vários deles, densidade óssea mais baixa nos ciclistas, sobretudo na coluna (Olmedillas et al., BMC Medicine, 2012).\n\nA cena você conhece. A semana aperta, o treino some e o sábado vira pedal longo ou corrida longa para compensar. O fôlego melhora e o medo do próximo exame continua.\n\nSe a sua agenda muda muito, o plano já nasce com isso. Com meus alunos eu encaixo duas sessões curtas de força na semana, ao lado do cardio que eles gostam, e acompanho a carga registrada.\n\nManda para o amigo do pedal de sábado. E me manda MÉTODO no direct que eu te digo como encaixar a força na sua semana.\n\n#tavarescoach #treinodeforca #ciclismo #copacabana #personaltrainer",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Vingegaard largou a musculação em 2019 e **voltou agora**. E o seu treino?",
+   "pessoa": "Jonas Vingegaard",
+   "foto": "",
+   "foto_reproducao": "https://i0.wp.com/www.atletapro.com.br/wp-content/uploads/2026/12/pogacar-vingegaard-camisa-amarela-tour-de-france-2022.jpg?fit=1920%2C1200&ssl=1",
+   "credito_reproducao": "Foto: Reprodução/Atleta Pro",
+   "origem_reproducao": "https://www.atletapro.com.br/vingegaard-musculacao-bater-pogacar-tour-2027/",
+   "fonte": "Cyclingnews, 18/12/2026",
+   "link_noticia": "https://cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O caso",
+   "titulo": "Você também quer **envelhecer forte**.",
+   "texto": "Jonas Vingegaard, bicampeão do Tour, parou a musculação ao entrar na equipe, em 2019. Há dois ou três meses voltou ao treino de força atrás de potência, durabilidade e saúde dos ossos.",
+   "fonte": "Cyclingnews, 18/12/2026"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "A crença",
+   "titulo": "\"Eu pedalo e corro. **Já estou em dia**.\"",
+   "texto": "Você soma quilômetros, o relógio mostra o recorde e o coração agradece. O músculo e o osso recebem pouca carga para continuar fortes com o passar dos anos."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "preto",
+   "rotulo": "Como você se sente",
+   "titulo": "Você se exercita e ainda tem medo do **próximo exame**.",
+   "texto": "Seu pai parou de se mexer cedo, alguém da família teve fratura ou o médico falou em densidade óssea. O medo de um problema de saúde sério continua, mesmo com todo o cardio."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "marinho",
+   "rotulo": "A causa",
+   "numero": "31",
+   "unidade": "estudos",
+   "titulo": "e o ciclismo de estrada **não mostrou ganho** para o osso.",
+   "texto": "Em vários deles, ciclistas de estrada tinham densidade óssea mais baixa que sedentários, sobretudo na coluna. Os autores sugerem somar treino de impacto ou de força.",
+   "fonte": "Olmedillas et al., BMC Medicine (2012)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O erro",
+   "titulo": "**Compensar no fim de semana** com pedal ou corrida longa.",
+   "texto": "A semana aperta, o treino some e o sábado vira três horas de bicicleta. O fôlego agradece. Para o osso e o músculo, o estímulo que conta é carga que sobe aos poucos, duas vezes por semana."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "marinho",
+   "rotulo": "O que está em jogo",
+   "titulo": "A força de hoje **carrega você** daqui a 20 anos.",
+   "texto": "Subir escada com mala, levantar o filho, pedalar sem dor nas costas. Tudo isso pede músculo e osso que recebem carga."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "O que o caso revela",
+   "titulo": "Até um bicampeão do Tour **voltou para a carga**.",
+   "texto": "**De quem só soma quilômetros para quem treina para envelhecer forte.** Vingegaard ficou anos longe da musculação e voltou atrás de osso e força."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "A força entra **na agenda que você tem**.",
+   "texto": "Primeiro, avalio sua força, sua rotina e o cardio que você já faz. Depois, encaixo duas sessões curtas de força na semana, mesmo quando a agenda muda. Por fim, acompanho a carga registrada e ajusto o volume do pedal.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-28/acervo-4.jpg",
+   "foco": "35% 30%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Pedale, corra e **leve carga**.",
+   "texto": "Avaliação Estratégica no TTC, em Copacabana: medimos sua força e montamos as duas sessões que cabem na sua semana. Manda para o amigo do pedal de sábado.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}
