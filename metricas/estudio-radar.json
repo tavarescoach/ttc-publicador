@@ -1,59 +1,15 @@
 {
- "atualizado_em": "2026-12-23T14:45:00-03:00",
+ "atualizado_em": "2026-12-24T14:35:00-03:00",
  "em_alta": [
-  {
-   "assunto": "openai-modelo-desligado",
-   "tema": "tecnologia",
-   "canais": 5,
-   "nota_max": 12,
-   "titulos": [
-    "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-    "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
-    "OpenAI shuts down AI model after it created virtual world for 'wedding'"
-   ]
-  },
-  {
-   "assunto": "festas-sem-alcool",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 70,
-   "titulos": [
-    "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
-    "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-    "'Por que comigo?' era o pensamento que eu tinha por não poder beber"
-   ]
-  },
   {
    "assunto": "morte-clint-eastwood",
    "tema": "cultura",
-   "canais": 4,
+   "canais": 3,
    "nota_max": 40,
    "titulos": [
     "Clint Eastwood Lived for Movies and Never Stopped Making Them",
-    "Clint Eastwood, Stoic Action Hero and Oscar-Winning Filmmaker, Dies at Age 96",
+    "Clint Eastwood’s Life in Photos: From Young ‘Dirty Harry’ Star to Fatherhood and His Death at 96",
     "Academia do Oscar lamenta morte de Clint Eastwood e destaca legado. Leia"
-   ]
-  },
-  {
-   "assunto": "julgamento-maradona",
-   "tema": "esporte",
-   "canais": 3,
-   "nota_max": 14,
-   "titulos": [
-    "Tribunal Argentino Condena Seis Pessoas por Morte de Maradona; Médico Tem Pena de 10 Anos",
-    "Maradona’s doctor sentenced to 10 years in prison over soccer legend’s death",
-    "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years"
-   ]
-  },
-  {
-   "assunto": "anthropic-agentes-trapaca",
-   "tema": "tecnologia",
-   "canais": 3,
-   "nota_max": 5,
-   "titulos": [
-    "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-    "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-    "Anthropic's internal AI agents could cheat safety controls, report says"
    ]
   }
  ],
@@ -108,18 +64,18 @@
    "gancho": "Tenho hérnia. Vou esperar a dor passar. Quantas vezes você já disse isso?"
   },
   {
-   "titulo": "Supino com o peso do corpo: um teste simples de força geral",
-   "canal": "Instagram",
-   "assunto": "teste-forca-geral",
-   "nota": 78,
-   "gancho": "Você supina o seu peso? Responde sem mentir."
-  },
-  {
    "titulo": "Proteína antes de dormir importa? Primeiro acerte a quantidade do dia",
    "canal": "Instagram",
    "assunto": "contar-proteina",
    "nota": 78,
    "gancho": "Conta proteína do ovo e esquece o resto do dia?"
+  },
+  {
+   "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
+   "canal": "Instagram",
+   "assunto": "exercicio-dieta-longevidade",
+   "nota": 76,
+   "gancho": "Você cuida do prato e falta no treino? Olha essa conta."
   },
   {
    "titulo": "Quem tem a pegada mais forte? Desafio de força na mão",
