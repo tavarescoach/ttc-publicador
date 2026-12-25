@@ -281,10 +281,11 @@ Escreve o conteúdo dos 3 dias do ciclo temático (diretrizes/ciclo.md). Ningué
      tema do ciclo, "Me manda MÉTODO no direct que…" com o motivo (o que a pessoa recebe) e 3 hashtags. Pedido: `{"formato": "foto", "id", "data", "quando",
      "arquivo", "tema", "pauta", "legenda"}`.
    - Escreva `render/fontes/<id>.json` para estáticos e carrosséis (diretrizes/carrossel.md, seção Fontes).
-   - Stories (v3, desde 26/11/2026): escreva o plano de cada dia do ciclo em `ciclos/stories/<dia>.json` (formato e
-     regras no bloco v3 de `diretrizes/stories.md`): série, assunto (para a foto do fundo), palavra do tema, abertura (só o título, até 12 palavras,
-     sem "Hoje:"), virada com artigo verificado (DOI ou PubMed), resultado com critério mensurável. O robô "Preparar
-     stories" monta as 5 telas sozinho às 18h da véspera. Sem plano, só sai o Post novo.
+   - Stories (story único, desde 25/12/2026): escreva o plano de cada dia do ciclo em `ciclos/stories/<dia>.json` (formato
+     e regras no bloco v4 de `diretrizes/stories.md`): tema, assunto (para a foto do fundo), palavra do tema e o campo
+     `story` com `nivel` de Maslow (sem repetir o de ontem), rótulo, headline de até 8 palavras com a informação inteira,
+     apoio de até 12 palavras e fonte/link só se houver número. O robô "Preparar stories" monta a tela única das 13h
+     sozinho às 18h da véspera. Sem o campo `story`, não sai story no dia.
 4. Rode `python render/revisar.py render/pedidos/<id>.json` em cada pedido e corrija todo "problema".
    Desde 05/12/2026 (auditoria, `revisar_auditoria_1205`) barra também: estático sem foto do Luan, sem rosto ou fora
    das 07:00; legenda de estático, carrossel ou Dor → Movimento abrindo com "Eu"; convite "Me manda <PALAVRA> no

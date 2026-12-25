@@ -1,6 +1,47 @@
 # Stories do @tavarescoach — como planejar e entregar
 
-> **Vale primeiro (26/11/2026): Linha Editorial v3 + refinamentos do Luan.** Onde conflitar com o resto deste arquivo, vale este bloco. Doc completo: "Linha Editorial v3 — Evolução sem acaso" (claude.ai/artifact/Y4ksMStNr3BQmAgomNtTDQ). Templates no Canva: "Templates Stories v3 — Abertura, Virada, Ponto A→B, Post novo, Convite (26/11)".
+> **Vale primeiro (25/12/2026): STORY ÚNICO (v4).** Substitui o arco de 5 telas do bloco v3 abaixo. O resto do v3 (visual, foto do assunto, banco de fotos, palavra do dia) continua valendo.
+>
+> **Por quê:** o arco de 5 telas dividia uma ideia em pedaços; nenhuma tela valia a parada sozinha e o público (e o próprio Luan) passava sem ler.
+>
+> - **Um story por dia, às 13:00.** Sem abertura, virada, resultado, convite das 21h nem cartão "Post novo".
+> - **Assunto:** o tema do ciclo de 3 dias. **Ângulo:** um nível de Maslow por dia.
+> - **Teste dos 3 segundos:** quem ler só a headline e passar já leva a informação inteira. O resto da tela é bônus.
+> - **Tela (no máximo 25 palavras no total):** rótulo (1 a 2 palavras) · **headline** (até 8 palavras, a informação-chave, o maior texto) · apoio (até 12 palavras, o que fazer) · convite automático "Responde com **PALAVRA**".
+>
+> **Níveis de Maslow (campo `nivel`)** — use a pirâmide como mapa de motivos, não como escada:
+>
+> | `nivel` | O que a persona sente | Gatilho | Exemplo |
+> |---|---|---|---|
+> | `fisiologico` | cansaço à tarde, sono ruim, dor, fome | corpo, agora, sensação | "Dormir mal desfaz o treino de ontem" |
+> | `seguranca` | medo de lesão, exame ruim, saúde na família | proteção, risco evitável | "Dor no joelho pede ajuste, não pausa" |
+> | `pertencimento` | filhos, praia com amigos, vergonha social | cena com outras pessoas | "Seu filho copia o que você faz" |
+> | `estima` | espelho, controle perdido, camisa na praia | respeito, competência, controle | "Treino perfeito perde para treino repetido" |
+> | `autorrealizacao` | envelhecer forte, virar outra pessoa | identidade, futuro | "Aos 60 você vai agradecer este treino" |
+>
+> **Regras de copy da headline**
+> 1. Uma necessidade, uma ideia. Nada de "e" juntando duas teses.
+> 2. A informação vai na headline. Proibido gancho que só promete ("Hoje", "Você sabia", "Olha isso", "Atenção").
+> 3. Concreto vence abstrato: "joelho", "camisa", "16h" no lugar de "saúde", "autoestima", "rotina".
+> 4. Uma das 4 fórmulas: **hábito + custo escondido** ("Treinar cansado rouba a sua força") · **crença corrigida** ("Dor no joelho pede ajuste, não pausa") · **cena + causa** ("Cansado às 16h? Começou às 23h.") · **número + consequência** (só com artigo verificado, DOI ou PubMed, em `fonte` e `link`).
+> 5. Perda pesa mais que ganho, sobretudo em `fisiologico` e `seguranca`. Perda não é alarme: sem diagnóstico, medo de doença nem escassez falsa.
+> 6. "Você" ou a cena do leitor. O vilão é um hábito ou uma crença, nunca uma pessoa.
+> 7. Rodízio: nunca o mesmo nível em dois dias seguidos; `fisiologico` + `seguranca` no máximo 3 vezes em 7 dias.
+> 8. O apoio entrega a ação; não repete a headline com outras palavras.
+> 9. Palavra do convite = palavra do assunto do dia (JOELHO, SONO). Nunca MÉTODO ou PONTO A.
+> 10. Valem as regras de sempre: sem travessão, sem vícios de IA (skill copy-social-ttc), saúde só em nível geral. Destaque em vermelho (`**...**`) em 1 a 2 palavras da headline.
+>
+> **Plano do dia** `ciclos/stories/<AAAA-MM-DD>.json` (escrito pelo pacote do ciclo):
+> `{"data": "2026-12-26", "serie": "Força que fica", "tema": "FOR", "assunto": "forca", "palavra": "CARGA",`
+> ` "story": {"nivel": "seguranca", "rotulo": "Osso forte", "headline": "Só pedalar **não fortalece** o seu osso.",`
+> ` "apoio": "Some duas sessões de força por semana ao seu cardio.", "fonte": "opcional", "link": "DOI/PubMed se houver fonte"}}`
+> Opcional: `"horario": "HH:MM"` para trocar as 13:00 num dia. Sem o campo `story`, não sai story no dia (o resumo avisa).
+>
+> **Robô:** `"formato": "unico"` em `v3` de `acervo/config.json`. "Preparar stories" (18h da véspera) monta a tela com a foto do assunto e roda `revisar_story`, que barra: headline acima de 8 palavras, apoio acima de 12, tela acima de 25, gancho que só promete, nível ausente ou repetido de ontem, base acima de 3 em 7 dias, número sem link verificado, palavra ausente ou fixa. Para voltar ao arco de 5 telas, apague `"formato"`. Teste: `python acervo/stories.py <data> --ensaio`.
+>
+> **Medir:** comparar 14 dias do story único com os 14 anteriores em alcance, saídas e respostas por palavra (`metricas/palavras.json`).
+
+> **Antes valia (26/11/2026, arco substituído pelo story único em 25/12/2026): Linha Editorial v3 + refinamentos do Luan.** Onde conflitar com o resto deste arquivo, vale este bloco. Doc completo: "Linha Editorial v3 — Evolução sem acaso" (claude.ai/artifact/Y4ksMStNr3BQmAgomNtTDQ). Templates no Canva: "Templates Stories v3 — Abertura, Virada, Ponto A→B, Post novo, Convite (26/11)".
 >
 > - **Arco diário, 100% robô (sem enquete, caixinha nem sticker):** 07:30 Abertura · 10:00 Virada (a decisão + artigo) · 12:05 Post novo · 13:00 Ponto A→B (resultado esperado + critério que dá para medir) · 21:00 Convite.
 > - **Abertura (tela 1):** só o título com a ideia central do dia, até 12 palavras. Sem "Hoje:" e sem rótulo de dia. Ex.: "O joelho parou de doer. Já pode voltar?"

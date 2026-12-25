@@ -615,7 +615,11 @@ def revisar_meme(p):
 MAX_PALAVRAS_STORY = 15
 DESTINOS = {"post", "direct", "respostas", "perfil"}
 # Stories v3 (Linha Editorial v3 + decisões de 26/11/2026): limite de palavras por tela (título + texto)
-MAX_PALAVRAS_V3 = {"abertura": 12, "virada": 30, "post_novo": 15, "resultado": 30, "convite": 20}
+MAX_PALAVRAS_V3 = {"abertura": 12, "virada": 30, "post_novo": 15, "resultado": 30, "convite": 20, "unico": 25}
+# Story único (v4, 25/12/2026): headline até 8 palavras, apoio até 12, tela inteira até 25 (com o convite)
+UNICO_HEADLINE, UNICO_APOIO = 8, 12
+NIVEIS_MASLOW = {"fisiologico", "seguranca", "pertencimento", "estima", "autorrealizacao"}
+GANCHO_VAZIO = r"^\s*(?:hoje\b|voc[êe] sabia|olha (?:isso|s[óo])|aten[çc][ãa]o|sabia que|vem ver|descubra)"
 FONTE_VERIFICADA = re.compile(r"(doi\.org/|10\.\d{4,}/|pubmed\.ncbi\.nlm\.nih\.gov/|ncbi\.nlm\.nih\.gov/pmc/)", re.I)
 
 
@@ -633,6 +637,31 @@ def _regras_v3(t):
             p.append("Número na tela sem artigo verificado: troque por aplicação prática sem número ou ponha a fonte.")
     if tela == "resultado" and not texto:
         p.append("Resultado sem critério que dá para medir (teste, carga, tempo ou dor de 0 a 10).")
+    if tela == "unico":
+        n_head = len(re.findall(r"\w+", titulo))
+        n_apoio = len(re.findall(r"\w+", texto))
+        if not titulo:
+            p.append("Story sem headline.")
+        if n_head > UNICO_HEADLINE:
+            p.append(f"Headline com {n_head} palavras (máximo {UNICO_HEADLINE}): a informação inteira tem que caber em 3 segundos.")
+        if n_apoio > UNICO_APOIO:
+            p.append(f"Apoio com {n_apoio} palavras (máximo {UNICO_APOIO}).")
+        if re.search(GANCHO_VAZIO, titulo, re.I):
+            p.append("Headline que só promete (\"Hoje\", \"Você sabia\", \"Olha isso\"): a informação vai na headline.")
+        nivel = (t.get("nivel") or "").lower()
+        if nivel not in NIVEIS_MASLOW:
+            p.append("Plano sem nível de Maslow válido (fisiologico, seguranca, pertencimento, estima, autorrealizacao).")
+        elif nivel == (t.get("nivel_ontem") or "").lower():
+            p.append(f"Mesmo nível de Maslow de ontem ({nivel}): alterne.")
+        elif nivel in ("fisiologico", "seguranca") and t.get("base_semana", 0) >= t.get("max_base", 3):
+            p.append("Fisiológico ou segurança já saiu 3 vezes em 7 dias: use pertencimento, estima ou autorrealização.")
+        if re.search(r"\d", titulo + " " + texto) and not FONTE_VERIFICADA.search(t.get("link") or ""):
+            p.append("Número na tela sem artigo verificado (DOI ou PubMed): tire o número ou ponha a fonte com link.")
+        palavra = (t.get("palavra") or "").upper()
+        if not palavra:
+            p.append("Story sem a palavra do tema do dia para o convite.")
+        elif re.search(r"\b(m[ée]todo|ponto a)\b", palavra, re.I):
+            p.append("Convite com palavra fixa (MÉTODO/PONTO A): nos stories a palavra é a do tema do dia.")
     if tela == "convite":
         palavra = (t.get("palavra") or "").upper()
         if not palavra:
@@ -665,7 +694,7 @@ def revisar_story(t, agora=None):
     elif q < agora + dt.timedelta(hours=JANELA_MIN_H):
         problemas.append(f"Horário muito próximo ({q.astimezone(BRT):%d/%m %H:%M}): sem tempo para você vetar.")
 
-    palavras = len(re.findall(r"\w+", " ".join(_txt(t.get(c)) for c in ("titulo", "texto") if t.get(c))))
+    palavras = len(re.findall(r"\w+", " ".join(_txt(t.get(c)) for c in ("titulo", "texto", "cta") if t.get(c))))
     maximo = MAX_PALAVRAS_V3.get(t.get("tela"), MAX_PALAVRAS_STORY) if t.get("modelo") == "v3" else MAX_PALAVRAS_STORY
     if palavras > maximo:
         problemas.append(f"{palavras} palavras na tela (máximo {maximo}).")

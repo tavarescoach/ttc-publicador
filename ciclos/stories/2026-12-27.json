@@ -4,19 +4,10 @@
  "tema": "FOR",
  "assunto": "forca",
  "palavra": "CONSTÂNCIA",
- "abertura": {
-  "titulo": "Doc Brown, 88, segue na academia. **E você, sumiu?**"
- },
- "virada": {
-  "titulo": "Em 12 semanas, homens com **supervisão direta** terminaram com mais força no agachamento e no supino do que os sem supervisão.",
-  "fonte": "Mazzetti et al., 2000, Med Sci Sports Exerc",
-  "link": "https://pubmed.ncbi.nlm.nih.gov/10862549/"
- },
- "resultado": {
-  "titulo": "O que eu espero ver: **quatro semanas seguidas** sem faltar treino.",
-  "criterio": "Critério: treinos feitos por semana, conferidos no registro."
- },
- "convite": {
-  "titulo": "Responde este story com **CONSTÂNCIA** e me conta quantos dias você treina."
+ "story": {
+  "nivel": "estima",
+  "rotulo": "Constância",
+  "headline": "Treino perfeito **perde** para treino repetido.",
+  "apoio": "Quatro semanas sem faltar valem mais que um treino épico."
  }
 }

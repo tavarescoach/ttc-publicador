@@ -6,7 +6,7 @@ Vale para toda sessão que mexa em pacote, feed, stories ou revisão. Estado da 
 - Um tema por ciclo de 3 dias, escolhido por fórmula fixa (abaixo), sem IA.
 - FAM sai do sorteio: a pessoa conhecida do dia vai na capa do carrossel das 12h (desde 26/11/2026 o estático não usa famoso; veja `estatico.md`). Concorrem 8 temas: FOR, EMA, EST, ESP (centrais) e GLP, LON, MEN, WEA (cruzados).
 - 20h: ~~carrossel no dia 2 do ciclo~~ (fora desde 05/12/2026); foto pessoal nos dias 1, 2 e 3 (meme no D3).
-- Stories: desde 26/11/2026 valem os stories v3 (abertura 7h30, virada 10h, post novo 12h05, resultado 13h, convite 21h; bloco v3 de diretrizes/stories.md). A tabela abaixo (6h, 8h, 10h, 12h30) é o modelo v2, só para voltar atrás.
+- Stories: desde 25/12/2026 vale o STORY ÚNICO (um por dia às 13h, assunto do tema do ciclo, ângulo por nível de Maslow; bloco v4 de diretrizes/stories.md). Antes, desde 26/11/2026, valiam os stories v3 (abertura 7h30, virada 10h, post novo 12h05, resultado 13h, convite 21h; bloco v3 de diretrizes/stories.md). A tabela abaixo (6h, 8h, 10h, 12h30) é o modelo v2, só para voltar atrás.
 - (v2) Stories automáticos novos (6h, 8h, 10h, 12h30) substituem os automáticos antigos. Stories com sticker (enquete, caixinha, quiz) viram opcionais na Tela Hoje: nada trava se o Luan não postar.
 - Reels suspensos (sem editor de vídeo).
 - Publicação sem aprovação prévia: o que passa na revisão entra agendado; o Luan só veta. Isso inclui temas de saúde (GLP-1, hormônio, suplemento, lesão, saúde mental), com a revisão de saúde mais rígida (abaixo).

@@ -154,6 +154,8 @@ Estrutura em 5 partes: **Gancho (0–3 s) → Tensão → Explicação (até 3 p
 
 ## 9. Stories
 
+**Desde 25/12/2026 vale o story único** (bloco v4 de `diretrizes/stories.md`): uma tela às 13h, headline de até 8 palavras com a informação inteira, apoio de até 12, um nível de Maslow por dia. O que vem abaixo é o modelo antigo.
+
 Siga `stories-estrategia.md` (arco do dia, eco e prelúdio, pontes manuais). Para o texto:
 - Até 15 palavras por tela, uma ideia, leitura em 3 segundos.
 - Pergunta de sticker é pergunta de verdade, na voz do leitor ou do Luan ("Quantas horas você dormiu ontem?"). Pode, porque a resposta vem dele.

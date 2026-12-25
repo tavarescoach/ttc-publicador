@@ -2,7 +2,10 @@
 
 Uso: python acervo/stories.py AAAA-MM-DD [--ensaio] [--local DIR]
 
-Modelo v3 ("modelo": "v3" em acervo/config.json), Linha Editorial v3 de 26/11/2026. Texto do dia em
+Story único (v4, desde 25/12/2026, "formato": "unico" em v3 de acervo/config.json): uma tela por dia às 13h
+com headline, apoio e convite, a partir do campo "story" do plano (diretrizes/stories.md, bloco v4). Sem post novo.
+
+Modelo v3 ("modelo": "v3" em acervo/config.json), Linha Editorial v3 de 26/11/2026, só para voltar atrás. Texto do dia em
 ciclos/stories/<data>.json, escrito pelo pacote do ciclo (PIPELINE.md). Gera:
 - 07:30 Abertura: só o título com a ideia central (time-lapse de trabalho);
 - 10:00 Virada: a decisão + fonte do artigo (time-lapse de treino);
@@ -396,6 +399,8 @@ def planejar_v3(data, cfg, indice, rotacao, fila, tags):
         return {}  # fundo liso da marca
 
     base = {"modelo": "v3", "tema": tema, "serie": serie, "palavra": palavra, "assunto": assunto}
+    if c3.get("formato") == "unico":
+        return planejar_unico(data, c3, texto, base, fundo, avisos)
     if texto.get("abertura"):
         a = texto["abertura"]
         plano.append({**base, "id": sid("abertura"), "tela": "abertura", "quando": q(h["abertura"]),
@@ -423,6 +428,33 @@ def planejar_v3(data, cfg, indice, rotacao, fila, tags):
         plano.append({**base, "id": sid("convite"), "tela": "convite", "quando": q(h["convite"]), "aponta": "direct",
                       "rotulo": rot["convite"], "titulo": titulo, **fundo("convite")})
     return plano, avisos
+
+
+def planejar_unico(data, c3, texto, base, fundo, avisos):
+    """Story único do dia (v4, 25/12/2026): uma tela às 13h com headline, apoio e convite. Sem post novo.
+
+    Plano: {"tema", "assunto", "palavra", "story": {"nivel", "rotulo", "headline", "apoio", "fonte", "link"}}.
+    """
+    u = c3["unico"]
+    st = texto.get("story")
+    if not st:
+        avisos[:] = [a for a in avisos if not a.startswith("Sem plano")]
+        avisos.append(f"Sem story no plano (ciclos/stories/{data}.json, campo \"story\"): nenhum story hoje.")
+        return [], avisos
+    hora = texto.get("horario") or u["horario"]
+    ontem = (dt.date.fromisoformat(data) - dt.timedelta(days=1)).isoformat()
+    nivel_ontem = ((ler_plano(ontem) or {}).get("story") or {}).get("nivel")
+    d0 = dt.date.fromisoformat(data)
+    semana = [((ler_plano((d0 - dt.timedelta(days=i)).isoformat()) or {}).get("story") or {}).get("nivel") for i in range(1, 7)]
+    base_semana = sum(1 for n in semana if n in ("fisiologico", "seguranca"))
+    palavra = base["palavra"]
+    cta = u["convite"].format(palavra=palavra) if palavra else ""
+    tela = {**base, "id": f"{data}-st-{hora.replace(':', '')}", "tela": "unico", "quando": f"{data}T{hora}:00-03:00",
+            "aponta": "direct", "rotulo": st.get("rotulo") or (base.get("assunto") or "").upper(),
+            "titulo": st.get("headline", ""), "texto": st.get("apoio"), "cta": cta, "fonte": st.get("fonte"),
+            "link": st.get("link"), "nivel": (st.get("nivel") or "").strip().lower(), "nivel_ontem": nivel_ontem,
+            "base_semana": base_semana, "max_base": u.get("max_base_por_semana", 3), **fundo("unico")}
+    return [tela], avisos
 
 
 def planejar(data, cfg, indice, rotacao, fila):
@@ -492,7 +524,9 @@ def main(argv):
         video = "trecho" in s
         nome = f"{s['id'].split('-st-')[1]}"
         arq_bucket = f"{data}/story-{nome}.{'mp4' if video else 'png'}"
-        tela = {k: s[k] for k in ("rotulo", "titulo", "texto", "imagem", "fonte", "modelo") if s.get(k)}
+        tela = {k: s[k] for k in ("rotulo", "titulo", "texto", "imagem", "fonte", "modelo", "cta") if s.get(k)}
+        if s.get("tela") == "unico":
+            tela["grande"] = True
         pos = None
         if video:
             local, pos = story_em_video(s, tela, tmp, nome, local_dir)
@@ -531,7 +565,7 @@ def main(argv):
         subir(local, arq_bucket, "video/mp4" if video else "image/png")
         import render as rnd  # noqa: E402  (grava card e revisão como os carrosséis)
         rnd.salvar_revisao(rev)
-        legenda = f"Palavra do dia: {s['palavra']}" if s.get("tela") == "convite" and s.get("palavra") else ""
+        legenda = f"Palavra do dia: {s['palavra']}" if s.get("tela") in ("convite", "unico") and s.get("palavra") else ""
         rnd.gravar_card({"id": s["id"], "data": data, "quando": s["quando"], "pauta": _limpo(s["titulo"]),
                          "legenda": legenda, "tema": s.get("tema")}, [arq_bucket], tipo="STORY", etapa=etapa)
         if video:
@@ -541,7 +575,7 @@ def main(argv):
         if s.get("foto"):
             rotacao.setdefault("fotos", []).append({"id": s["foto"]["id"], "nome": s["foto"]["name"], "data": data,
                                                     "uso": f"story-{s['tela']}"})
-        if s.get("tela") == "convite" and s.get("palavra"):
+        if s.get("tela") in ("convite", "unico") and s.get("palavra"):
             registrar_palavra(data, s["palavra"], s.get("serie"))
     if not ensaio:
         import render as rnd  # noqa: E402

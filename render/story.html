@@ -43,6 +43,12 @@ body.v3 .rot{font-size:30px;margin-bottom:30px}
 body.v3 h1{font-size:96px;line-height:1.12;letter-spacing:-2.4px}
 body.v3 h1.medio{font-size:76px;line-height:1.14;letter-spacing:-1.8px}
 body.v3 .p{font-size:38px;margin-top:34px;font-weight:400}
+/* story único (v4, 25/12/2026): headline gigante, apoio curto, convite em vermelho */
+body.v3 h1.grande{font-size:122px;line-height:1.04;letter-spacing:-3px}
+body.v3 .grande-p{font-size:44px;margin-top:40px;line-height:1.25;font-weight:500;color:#E2E8F0}
+.cta{margin-top:38px;font-size:40px;font-weight:700;color:var(--txt);display:flex;align-items:center;gap:18px}
+.cta:before{content:"";width:14px;height:14px;border-radius:50%;background:var(--red);flex:none}
+.cta b{color:var(--red)}
 body.v3 .post{left:320px;width:440px;height:540px;border-radius:24px;border:3px solid rgba(148,163,184,.85)}
 body.v3 .rod{left:70px;right:80px;top:1500px;font-size:27px}
 /* v2: caixa sobre o vídeo */
@@ -76,9 +82,10 @@ if (!S.fundo && !S.transparente) h += `<img class="marca" src="assets/marca-l.pn
 h += `<img class="logo" src="assets/logo-lt.png" alt="">`;
 if (S.imagem) h += `<div class="post" style="top:${S.imagem_topo||360}px"><img src="${S.imagem}" alt=""></div>`;
 const pos = S.ancora === "baixo" ? `bottom:${1920-(v3?1430:1490)}px` : `top:${S.topo||660}px`;
-const medio = v3 && (S.titulo||"").replace(/\*\*/g,"").length > 60 ? "medio" : "";
+const medio = S.grande ? "grande" : (v3 && (S.titulo||"").replace(/\*\*/g,"").length > 60 ? "medio" : "");
 h += `<div class="bloco" style="${pos}"><div class="barra"></div><div class="rot">${S.rotulo||""}</div><h1 class="${medio}">${md(S.titulo)}</h1>`
-  + `${S.texto?`<div class="p">${md(S.texto)}</div>`:""}${S.fonte?`<div class="fonte">Fonte: ${S.fonte}</div>`:""}</div>`;
+  + `${S.texto?`<div class="p${S.grande?" grande-p":""}">${md(S.texto)}</div>`:""}${S.cta?`<div class="cta"><span>${md(S.cta)}</span></div>`:""}`
+  + `${S.fonte?`<div class="fonte">Fonte: ${S.fonte}</div>`:""}</div>`;
 if (S.vaga) h += `<div class="vaga" style="top:${S.vaga.y}px;height:${S.vaga.h}px">${S.vaga.txt}</div>`;
 h += `<div class="rod"><span>@tavarescoach</span><span>${v3?"Evolução sem acaso.":"Corpo forte, evolução sem acaso."}</span></div>`;
 document.getElementById("raiz").innerHTML = h;

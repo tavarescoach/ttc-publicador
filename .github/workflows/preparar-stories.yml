@@ -1,7 +1,7 @@
 name: Preparar stories
 
-# Stories automáticos do dia seguinte, modelo v3 (diretrizes/stories.md): abertura 7h30, virada 10h, post novo 12h05,
-# resultado 13h e convite 21h, com o texto de ciclos/stories/<data>.json (pacote do ciclo) e fundo de time-lapse ou
+# Story automático do dia seguinte, story único desde 25/12/2026 (diretrizes/stories.md, bloco v4): uma tela às 13h,
+# (com "formato" apagado em acervo/config.json volta o arco v3 de 5 telas), com o texto de ciclos/stories/<data>.json (pacote do ciclo) e fundo de time-lapse ou
 # foto (banco ou acervo, com rotação). Revisão automática em cada um.
 # Roda todo dia às 18h (Brasília), depois do pacote do ciclo, para o dia seguinte. Com "ativo": false em acervo/config.json, roda em ensaio
 # (só gera prévias em render/previas/stories/<data>/, não agenda nada).

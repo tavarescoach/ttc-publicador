@@ -57,6 +57,20 @@
  "inicio_stories": "2026-10-26",
  "_inicio_stories": "Primeiro dia com stories automáticos publicados. Antes disso o robô só gera prévias.",
  "v3": {
+  "formato": "unico",
+  "_formato": "Story único (Luan, 25/12/2026): uma tela por dia às 13h, assunto do tema do ciclo, ângulo por nível de Maslow, sem o cartão Post novo. Para voltar ao arco de 5 telas, apague \"formato\".",
+  "unico": {
+   "horario": "13:00",
+   "convite": "Responde com **{palavra}**",
+   "niveis": [
+    "fisiologico",
+    "seguranca",
+    "pertencimento",
+    "estima",
+    "autorrealizacao"
+   ],
+   "max_base_por_semana": 3
+  },
   "horarios": {
    "abertura": "07:30",
    "virada": "10:00",
@@ -69,7 +83,8 @@
    "virada": "foto",
    "post_novo": "foto",
    "resultado": "foto",
-   "convite": "foto"
+   "convite": "foto",
+   "unico": "foto"
   },
   "_midia": "Estética aprovada pelo Luan em 26/11 (templates do Canva): foto de academia escura em tom azul-marinho, texto direto sobre a foto. Fontes: render/assets/fundos (fotos do template, já no tom, também espelhadas), pasta banco do Drive e fotos do acervo com contexto treino/ttc (o robô aplica o mesmo tom). video:<slot> continua possível (time-lapse com o mesmo tom), mas não é o padrão.",
   "pastas_foto": [
