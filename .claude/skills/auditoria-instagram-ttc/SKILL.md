@@ -18,7 +18,7 @@ Montada em 06/11/2026 a partir de quatro skills abertas, adaptadas aos dados que
 2. Comparar o perfil com ele mesmo antes de comparar com o mercado. As médias de engajamento do mercado (1–3% por alcance) só servem de referência secundária.
 3. Separar o que o robô publicou (AUTO) do que o Luan postou no app (MAN). As decisões de automação dependem disso.
 4. Separar efeito de post fora da curva do efeito de sistema. Se os 3 melhores posts trouxeram mais de 70% dos seguidores, a média engana; usar a mediana.
-5. Posts com menos de 24 h ficam de fora. Insights de stories só existem por 24 h: não entram em auditoria de período.
+5. Posts com menos de 24 h ficam de fora. Insights de stories só existem por 24 h na API; desde 25/12/2026 o robô de métricas guarda cada story em `metricas/stories.json` (alcance, respostas, saídas). Para stories, use esse arquivo e `python metricas/comparar_stories.py`.
 6. Dado de saúde, aluno ou direct: só números agregados. Nada de texto de mensagem.
 7. Não fabricar problema: se um formato vai bem, dizer que vai bem.
 
