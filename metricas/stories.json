@@ -1,0 +1,59 @@
+{
+ "_doc": "Um item por story publicado (id da mídia). Insights de story somem em 24 h; o coletor roda 7h17 e 19h17.",
+ "itens": {
+  "18186372085449788": {
+   "quando": "2026-12-25T13:01-03:00",
+   "fila_id": "2026-12-25-st-1300",
+   "formato": "arco",
+   "alcance": 0,
+   "views": 7,
+   "respostas": 0,
+   "compart": 0,
+   "interacoes": 0,
+   "seguiram": 0,
+   "visitas_perfil": 0,
+   "navegacao": 0,
+   "saiu": null,
+   "avancou": null,
+   "voltou": null,
+   "pulou_conta": null,
+   "coletado_em": "2026-12-25T13:48-03:00"
+  },
+  "18020292092995000": {
+   "quando": "2026-12-25T12:31-03:00",
+   "fila_id": "2026-12-25-st-1205",
+   "formato": "arco",
+   "alcance": 6,
+   "views": 10,
+   "respostas": 0,
+   "compart": 0,
+   "interacoes": 0,
+   "seguiram": 0,
+   "visitas_perfil": 0,
+   "navegacao": 6,
+   "saiu": null,
+   "avancou": 5,
+   "voltou": null,
+   "pulou_conta": 1,
+   "coletado_em": "2026-12-25T13:48-03:00"
+  },
+  "18156930361558578": {
+   "quando": "2026-12-25T07:31-03:00",
+   "fila_id": "2026-12-25-st-0730",
+   "formato": "arco",
+   "alcance": 19,
+   "views": 27,
+   "respostas": 0,
+   "compart": 0,
+   "interacoes": 0,
+   "seguiram": 0,
+   "visitas_perfil": 0,
+   "navegacao": 19,
+   "saiu": 4,
+   "avancou": 14,
+   "voltou": null,
+   "pulou_conta": 1,
+   "coletado_em": "2026-12-25T13:48-03:00"
+  }
+ }
+}
