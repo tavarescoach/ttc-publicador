@@ -3,6 +3,8 @@
 Lê a API do Instagram (mesmo token do robô de publicação) e grava:
 - metricas/painel.json   resumo para o painel (também enviado a materiais/metricas/painel.json)
 - metricas/historico.json um retrato por dia (seguidores, alcance), para séries e comparações
+- metricas/stories.json   números de cada story (alcance, respostas, saídas, avanços), guardados antes de a API
+  apagá-los (insights de story só existem por 24 h). Desde 25/12/2026, para comparar o story único com o arco antigo.
 
 Guarda só números. Do direct, conta mensagens com MÉTODO (por dia e quantas pessoas),
 sem guardar texto nem identificação de ninguém.
@@ -196,6 +198,67 @@ def enviar(painel):
         print(f"Painel atualizado (HTTP {r.status}).")
 
 
+def _valor(item):
+    if "total_value" in item:
+        return (item["total_value"] or {}).get("value")
+    return (item.get("values") or [{}])[0].get("value")
+
+
+def stories():
+    """Guarda os números dos stories das últimas 24 h em metricas/stories.json (o último retrato de cada story vale)."""
+    caminho = os.path.join(PASTA, "stories.json")
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            reg = json.load(f)
+    except Exception:
+        reg = {"_doc": "Um item por story publicado (id da mídia). Insights de story somem em 24 h; o coletor roda 7h17 e 19h17.",
+               "itens": {}}
+    try:
+        with open(os.path.join(os.path.dirname(PASTA), "fila.json"), encoding="utf-8") as f:
+            fila = {i.get("media_id"): i for i in json.load(f) if i.get("tipo") == "STORY" and i.get("media_id")}
+    except Exception:
+        fila = {}
+    try:
+        lista = api("me/stories", fields="id,timestamp,media_type,permalink").get("data", [])
+    except Exception as e:
+        avisos.append(f"stories: {e}")
+        return 0
+    for m in lista:
+        ins = {}
+        for metr in ("reach,replies,shares,total_interactions,views,follows,profile_visits", "reach,replies,shares,views"):
+            try:
+                for item in api(f"{m['id']}/insights", metric=metr).get("data", []):
+                    ins[item["name"]] = _valor(item)
+                break
+            except Exception as e:
+                ultimo = e
+        else:
+            avisos.append(f"insights story {m['id']}: {ultimo}")
+        nav = {}
+        try:
+            d = api(f"{m['id']}/insights", metric="navigation", breakdown="story_navigation_action_type")
+            item = (d.get("data") or [{}])[0]
+            ins["navigation"] = _valor(item)
+            for b in ((item.get("total_value") or {}).get("breakdowns") or []):
+                for r in b.get("results", []):
+                    nav[str((r.get("dimension_values") or ["?"])[0]).lower()] = r.get("value")
+        except Exception as e:
+            avisos.append(f"navegação story {m['id']}: {e}")
+        quando = dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).astimezone(BRT)
+        f = fila.get(m["id"], {})
+        reg["itens"][m["id"]] = {
+            "quando": quando.isoformat(timespec="minutes"), "fila_id": f.get("id"),
+            "formato": "unico" if quando.date().isoformat() >= "2026-12-26" else "arco",
+            "alcance": ins.get("reach"), "views": ins.get("views"), "respostas": ins.get("replies"),
+            "compart": ins.get("shares"), "interacoes": ins.get("total_interactions"), "seguiram": ins.get("follows"),
+            "visitas_perfil": ins.get("profile_visits"), "navegacao": ins.get("navigation"),
+            "saiu": nav.get("tap_exit"), "avancou": nav.get("tap_forward"), "voltou": nav.get("tap_back"),
+            "pulou_conta": nav.get("swipe_forward"), "coletado_em": AGORA.isoformat(timespec="minutes")}
+    with open(caminho, "w", encoding="utf-8") as fh:
+        json.dump(reg, fh, ensure_ascii=False, indent=1)
+    return len(lista)
+
+
 def main():
     if not TOKEN:
         print("Falta IG_TOKEN.")
@@ -205,6 +268,7 @@ def main():
     serie = serie_seguidores(c["seguidores"]) if c.get("seguidores") is not None else []
     ps = posts()
     met = metodo(uid)
+    n_stories = stories()
     recentes = [p for p in ps if p["quando"] >= (AGORA - dt.timedelta(days=30)).isoformat()]
     painel = {
         "gerado_em": AGORA.isoformat(timespec="minutes"),
@@ -240,7 +304,7 @@ def main():
     except Exception as e:
         print(f"::warning::não enviei ao painel: {e}")
     print(f"Seguidores {c.get('seguidores')} · saldo 7d {c.get('saldo_7d')} · alcance 7d {c.get('reach_7d')} · "
-          f"{len(ps)} posts · MÉTODO 7d {(met or {}).get('total_7d')} · {len(avisos)} aviso(s)")
+          f"{len(ps)} posts · {n_stories} stories · MÉTODO 7d {(met or {}).get('total_7d')} · {len(avisos)} aviso(s)")
     for a in avisos[:10]:
         print("aviso:", a)
     return 0
