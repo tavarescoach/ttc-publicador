@@ -37,6 +37,10 @@ Decisão do Luan depois da auditoria: os posts estavam corretos e sem graça. **
 - **Palavra-chave na primeira linha** da legenda (antes de 125 caracteres) e **no máximo 5 hashtags**.
 - Regras completas, tabela de pedidos por formato e reels: `references/instagram.md`. Leia antes de escrever legenda,
   gancho ou CTA.
+- **Gatilhos mentais** (`references/gatilhos.md`, com a pesquisa por trás de cada um): todo post escolhe **um gatilho
+  de credibilidade** (especificidade, autoridade, prova social, prova) e **um de emoção** (curiosidade, imaginação,
+  dor e prazer, identificação, quebra de padrão) e registra no pedido em `gatilhos` (ex.: `["especificidade",
+  "curiosidade"]`). Medo só colado na solução; escassez e exclusividade só se forem reais; inimigo é crença ou hábito.
 
 ## 1. Antes de escrever
 
