@@ -141,9 +141,12 @@ de aluno inventado, nada de alarmismo de saúde.
 
 Detalhes em `.claude/skills/copy-social-ttc/references/instagram.md`. A revisão barra, desde 28/12/2026:
 
-1. **Um pedido só por post.** Salvar, enviar, comentar ou mandar uma palavra no direct: escolha um.
+1. **Um pedido principal + uma pergunta de conversa** (Princípios do conteúdo, 25/12/2026; `diretrizes/principios.md`).
+   Pedido principal: salvar, enviar ou palavra no direct, escolha um. A pergunta para comentar ("E você, já tentou
+   isso?") pode vir junto e não conta como segundo pedido. Comentar também pode ser o pedido único. Isca vazia
+   ("comenta SIM", "marca um amigo") é barrada.
    - Carrossel D1: `enviar` ("manda para quem…") ou `salvar`. Carrossel D2: `salvar`. Carrossel D3: `metodo`.
-   - Estático: `salvar` ou `enviar` (ou a palavra do tema no direct, com motivo). Nunca dois.
+   - Estático: `salvar` ou `enviar` (ou a palavra do tema no direct, com motivo). Nunca dois pedidos principais.
    - Foto pessoal e meme: MÉTODO no direct, com motivo.
 2. **Palavra-chave na primeira linha.** A `palavra_chave` aparece nos primeiros 125 caracteres da legenda (antes do
    "mais").

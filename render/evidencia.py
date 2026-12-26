@@ -4,7 +4,7 @@ Duas partes, usadas por render/revisar.py:
 - revisar_evidencia: carrossel do ciclo no Formato Evidência (ficha `pauta_evidencia`, estudos com DOI ou PMID
   conferidos na PubMed ou na Crossref, capa com o Luan, sem famoso).
 - revisar_instagram: regras de legenda do Instagram para todo post de feed a partir de INICIO_V4
-  (um pedido só, `palavra_chave` nos primeiros 125 caracteres).
+  (um pedido principal + uma pergunta de conversa, sem isca, `palavra_chave` nos primeiros 125 caracteres).
 
 Também roda sozinho: python render/evidencia.py render/pedidos/<id>.json
 Sem rede (ou com REVISAR_SEM_REDE=1), a conferência dos estudos vira aviso e o resto da revisão continua.
@@ -22,6 +22,10 @@ MIDIA = "supabase.co/storage/v1/object/public/midia/"
 OBJETIVOS = {"BAR", "PLA", "CAR", "DOR", "AGD", "EXA", "ENE", "LON"}
 PERSONAS = {"rafael", "thiago", "feminina"}
 PEDIDOS = {"salvar", "enviar", "comentar", "metodo"}
+# Princípios do conteúdo (25/12/2026): um pedido principal + uma pergunta de conversa.
+# Comentar não conta como segundo pedido; dois pedidos principais continuam barrados.
+PEDIDOS_PRINCIPAIS = {"salvar", "enviar", "metodo"}
+ISCA = r"\bcomenta (?:sim|eu|eu quero|ai|aí)\b|\bmarca (?:um|uma|aquele|aquela|quem|algu[eé]m|o seu|a sua)\b"
 CORTE_LEGENDA = 125  # caracteres antes do "mais" no Instagram
 ID_CARROSSEL_CICLO = re.compile(r"^k-\d{4}-\d{2}-\d{2}-carrossel$")
 FORMATOS_FEED = {None, "carrossel", "estatico_v2", "estatico", "foto", "meme", "dor_movimento"}
@@ -73,10 +77,20 @@ def aplica_evidencia(p):
 
 
 # ------------------------------------------------------------ pedidos da legenda
+def _corpo_legenda(legenda):
+    """Legenda sem a parte de referências (depois de "Referência") e sem hashtags, em minúsculas."""
+    corpo = re.split(r"\n\s*refer[eê]ncias?\s*:?", legenda or "", flags=re.I)[0]
+    return re.sub(r"#\w+", "", corpo).lower()
+
+
+def tem_pergunta(legenda):
+    """A legenda faz uma pergunta ao leitor (abre conversa nos comentários)."""
+    return "?" in _corpo_legenda(legenda)
+
+
 def pedidos_da_legenda(legenda):
     """Tipos de pedido que a legenda faz. A parte de referências (depois de "Referência") não conta."""
-    corpo = re.split(r"\n\s*refer[eê]ncias?\s*:?", legenda or "", flags=re.I)[0]
-    corpo = re.sub(r"#\w+", "", corpo).lower()
+    corpo = _corpo_legenda(legenda)
     achados = []
     for nome, rx in PEDIDO_RX.items():
         if re.search(rx, corpo):
@@ -96,11 +110,15 @@ def revisar_instagram(p):
     legenda = p.get("legenda") or ""
     problemas, avisos = [], []
     pedidos = pedidos_da_legenda(legenda)
-    if len(pedidos) > 1:
-        problemas.append("Mais de um pedido na legenda (" + ", ".join(pedidos) + "): escolha um só "
-                         "(salvar, enviar, comentar ou palavra no direct).")
-    elif not pedidos:
-        avisos.append("Legenda sem pedido (salvar, enviar, comentar ou palavra no direct).")
+    principais = [x for x in pedidos if x in PEDIDOS_PRINCIPAIS]
+    if len(principais) > 1:
+        problemas.append("Mais de um pedido principal na legenda (" + ", ".join(principais) + "): escolha um só "
+                         "(salvar, enviar ou palavra no direct). Uma pergunta para comentar pode ficar junto.")
+    elif not pedidos and not tem_pergunta(legenda):
+        avisos.append("Legenda sem pedido (salvar, enviar, comentar ou palavra no direct) e sem pergunta.")
+    corpo = _corpo_legenda(legenda)
+    if re.search(ISCA, corpo):
+        problemas.append("Isca de engajamento na legenda (\"comenta SIM\", \"marca um amigo\"): troque por uma pergunta de verdade.")
     chave = str(p.get("palavra_chave") or "").strip()
     if not chave:
         problemas.append("Falta `palavra_chave` (a palavra que a pessoa buscaria, ex. \"barriga\"), que vai na 1ª linha da legenda.")
@@ -242,8 +260,11 @@ def revisar_evidencia(p, conferir=conferir_estudo):
             problemas.append("`pauta_evidencia.pedido` precisa ser salvar, enviar, comentar ou metodo.")
         else:
             achados = pedidos_da_legenda(legenda)
+            principais = [x for x in achados if x in PEDIDOS_PRINCIPAIS]
             if achados and pedido not in achados:
                 problemas.append(f"O pedido da ficha é \"{pedido}\" e a legenda pede {', '.join(achados)}.")
+            elif pedido == "comentar" and principais:
+                problemas.append(f"O pedido da ficha é \"comentar\" e a legenda pede {', '.join(principais)} como pedido principal.")
             if ficha.get("dia_ciclo") == 3 and pedido != "metodo":
                 problemas.append("Carrossel do D3: o pedido é MÉTODO (diretrizes/evidencia.md, seção 8).")
             cta = next((s for s in reversed(slides) if s.get("tipo") == "cta"), None)
