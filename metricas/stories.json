@@ -5,19 +5,19 @@
    "quando": "2026-12-25T13:01-03:00",
    "fila_id": "2026-12-25-st-1300",
    "formato": "arco",
-   "alcance": 7,
-   "views": 10,
+   "alcance": 44,
+   "views": 45,
    "respostas": 0,
    "compart": 0,
    "interacoes": 0,
    "seguiram": 0,
    "visitas_perfil": 0,
-   "navegacao": 6,
-   "saiu": null,
-   "avancou": 5,
-   "voltou": null,
-   "pulou_conta": 1,
-   "coletado_em": "2026-12-25T14:14-03:00"
+   "navegacao": 43,
+   "saiu": 5,
+   "avancou": 34,
+   "voltou": 2,
+   "pulou_conta": 2,
+   "coletado_em": "2026-12-25T23:21-03:00"
   },
   "18020292092995000": {
    "quando": "2026-12-25T12:31-03:00",
@@ -54,6 +54,24 @@
    "voltou": null,
    "pulou_conta": 1,
    "coletado_em": "2026-12-25T14:14-03:00"
+  },
+  "18511767025099479": {
+   "quando": "2026-12-25T15:43-03:00",
+   "fila_id": null,
+   "formato": "arco",
+   "alcance": 37,
+   "views": 47,
+   "respostas": 0,
+   "compart": 0,
+   "interacoes": 2,
+   "seguiram": 0,
+   "visitas_perfil": 0,
+   "navegacao": 40,
+   "saiu": 7,
+   "avancou": 28,
+   "voltou": null,
+   "pulou_conta": 5,
+   "coletado_em": "2026-12-25T23:21-03:00"
   }
  }
 }

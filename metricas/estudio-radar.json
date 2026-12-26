@@ -1,10 +1,21 @@
 {
- "atualizado_em": "2026-12-24T14:35:00-03:00",
+ "atualizado_em": "2026-12-25T14:35:00-03:00",
  "em_alta": [
+  {
+   "assunto": "ia-conselho-medico-pressao",
+   "tema": "tecnologia",
+   "canais": 4,
+   "nota_max": 62,
+   "titulos": [
+    "Quanto mais se conversa com IA, pior pode ser o conselho médico, diz estudo",
+    "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "A.I. Models Gave Sound Health Advice, Until They Faced Pushback"
+   ]
+  },
   {
    "assunto": "morte-clint-eastwood",
    "tema": "cultura",
-   "canais": 3,
+   "canais": 4,
    "nota_max": 40,
    "titulos": [
     "Clint Eastwood Lived for Movies and Never Stopped Making Them",
@@ -20,6 +31,13 @@
    "assunto": "fc-repouso-status",
    "nota": 84,
    "gancho": "Tem gente mostrando a frequência cardíaca de repouso no app de namoro."
+  },
+  {
+   "titulo": "Samara Felippo e a filha treinam antes da ceia de Natal e mostram tanquinhos",
+   "canal": "Globo",
+   "assunto": "samara-felippo-treino-ceia",
+   "nota": 82,
+   "gancho": "Samara Felippo, 48, treinou antes da ceia. E você, largou em dezembro?"
   },
   {
    "titulo": "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
@@ -62,13 +80,6 @@
    "assunto": "dor-hernia-treino-forca",
    "nota": 80,
    "gancho": "Tenho hérnia. Vou esperar a dor passar. Quantas vezes você já disse isso?"
-  },
-  {
-   "titulo": "Proteína antes de dormir importa? Primeiro acerte a quantidade do dia",
-   "canal": "Instagram",
-   "assunto": "contar-proteina",
-   "nota": 78,
-   "gancho": "Conta proteína do ovo e esquece o resto do dia?"
   },
   {
    "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
