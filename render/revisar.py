@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from protagonista import revisar_protagonista  # Formato Protagonista e ficha da persona (26/11/2026)
+from evidencia import e_v4, revisar_evidencia, revisar_instagram  # Linha Editorial v4 (25/12/2026)
 
 BRT = dt.timezone(dt.timedelta(hours=-3))
 JANELA_MIN_H = 3  # horas mínimas entre a revisão e a publicação para dar tempo de vetar
@@ -257,8 +258,8 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
     tags = re.findall(r"#\w+", legenda)
     if not tags:
         avisos.append("Legenda sem hashtags.")
-    elif len(tags) > 8:
-        problemas.append(f"Hashtags demais ({len(tags)}); o padrão é 3 a 5.")
+    elif len(tags) > 5:  # limite do Instagram desde dezembro de 2025
+        problemas.append(f"Hashtags demais ({len(tags)}): o Instagram aceita no máximo 5 (padrão 3 a 5).")
 
     formato = p.get("formato")
     if formato == "dor_movimento":
@@ -290,9 +291,11 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
             avisos.append(f"Só {len(slides)} slides (o padrão é 9 a 10).")
         if slides and slides[-1].get("tipo") != "cta":
             problemas.append("O último slide não é o convite (CTA).")
-        if slides and slides[-1].get("tipo") == "cta" and "MÉTODO" not in (slides[-1].get("cta") or "Me manda **MÉTODO** no direct."):
+        # v4 (25/12/2026): um pedido só por post; MÉTODO é obrigatório só no D3 (render/evidencia.py)
+        v4 = e_v4(p)
+        if not v4 and slides and slides[-1].get("tipo") == "cta" and "MÉTODO" not in (slides[-1].get("cta") or "Me manda **MÉTODO** no direct."):
             problemas.append("O convite final não tem MÉTODO.")
-        if "MÉTODO" not in legenda.upper():
+        if not v4 and "MÉTODO" not in legenda.upper():
             problemas.append("A legenda não tem o CTA MÉTODO.")
         # números precisam de fonte
         for i, s in enumerate(slides, 1):
@@ -331,10 +334,16 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
     problemas += pr
     avisos += av
 
-    # Formato Protagonista e ficha da persona (diretrizes/protagonista.md, seção 10)
+    # Formato Protagonista e ficha da persona (diretrizes/protagonista.md, seção 10; só antes de 28/12/2026)
     pr, av = revisar_protagonista(p)
     problemas += pr
     avisos += av
+
+    # Linha Editorial v4 (25/12/2026): Formato Evidência e regras de legenda do Instagram (diretrizes/evidencia.md)
+    for regra in (revisar_evidencia, revisar_instagram):
+        pr, av = regra(p)
+        problemas += pr
+        avisos += av
 
     # pedido marcado para o Luan conferir antes de sair (ex.: primeiros carrosséis de um formato novo)
     if p.get("conferir"):
@@ -404,6 +413,7 @@ def revisar_auditoria_1205(p, legenda, q):
     3. O convite tem motivo: "Me manda MÉTODO no direct." sozinho barra; diga o que a pessoa ganha ao mandar.
     4. Carrossel não sai à noite (mediana 211); 20h é foto pessoal ou meme.
     5. Capa do carrossel de notícia do ciclo leva a pessoa conhecida (famoso 380 × Luan 217 de mediana).
+       Até 27/12/2026: desde a Linha Editorial v4 a capa leva o Luan (render/evidencia.py).
     """
     out, av = [], []
     formato = p.get("formato")
@@ -443,8 +453,8 @@ def revisar_auditoria_1205(p, legenda, q):
         out.append(f"Carrossel às {q.astimezone(BRT):%H:%M}: desde 05/12/2026 a noite é de foto pessoal ou meme.")
     # 5. capa de notícia com famoso
     slides = p.get("slides") or []
-    if carrossel and ID_CARROSSEL_CICLO.match(str(p.get("id", ""))) and slides and slides[0].get("tipo") == "capa" \
-            and not slides[0].get("pessoa"):
+    if carrossel and not e_v4(p) and ID_CARROSSEL_CICLO.match(str(p.get("id", ""))) and slides \
+            and slides[0].get("tipo") == "capa" and not slides[0].get("pessoa"):  # v4: capa com o Luan, sem famoso
         out.append("Capa do carrossel do ciclo sem pessoa conhecida (`pessoa`): a capa de notícia leva o famoso; "
                    "o Luan entra no slide 9.")
     return out, av

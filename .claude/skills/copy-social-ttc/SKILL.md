@@ -27,6 +27,17 @@ Decisão do Luan depois da auditoria: os posts estavam corretos e sem graça. **
 - **Freio que fica:** número com fonte, nada de inventar aluno, resultado ou fala, nada de alarme de saúde ("isso mata"), nada de promessa com prazo.
 - "Afirmar, não perguntar" e "calma = autoridade" passam a valer só para o miolo.
 
+## 0.2 Linha Editorial v4 e regras do Instagram (25/12/2026, valem sobre o resto desta skill)
+
+- Desde 28/12/2026 os temas são **objetivos do público** e todo post se apoia em estudo com DOI ou PMID
+  (`diretrizes/evidencia.md`). Sem famosos e sem notícia como gancho: o gancho sai da dor, do erro ou da cena do leitor;
+  o estudo é a Causa, no meio.
+- **Um pedido só por post** (salvar, enviar, comentar ou palavra no direct). O "→ mandar MÉTODO no direct" do funil
+  acima fica para o D3 do ciclo, a foto pessoal e o meme.
+- **Palavra-chave na primeira linha** da legenda (antes de 125 caracteres) e **no máximo 5 hashtags**.
+- Regras completas, tabela de pedidos por formato e reels: `references/instagram.md`. Leia antes de escrever legenda,
+  gancho ou CTA.
+
 ## 1. Antes de escrever
 
 Leia, se existirem: `diretrizes/marca.md` (marca, público, palavras proibidas), a diretriz do formato (`diretrizes/carrossel.md`, `diretrizes/reels.md`), o pacote da semana e `metricas/painel.json` (o que mais funcionou nos últimos 30 dias). Anote em uma linha cada:

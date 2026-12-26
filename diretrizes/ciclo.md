@@ -1,5 +1,17 @@
 # Ciclo temático de 3 dias (especificação aprovada em 24/10/2026)
 
+## Decisões do Luan (25/12/2026): Linha Editorial v4 (valem sobre o resto deste arquivo)
+- Desde o ciclo de 28/12/2026 o tema do ciclo é um **objetivo do público** (`diretrizes/temas.md`), escolhido por
+  rodízio em `ciclo/escolher.py` (`"modo": "objetivos"` em `ciclo/config.json`). A pontuação por notícias da seção 1
+  não escolhe mais o tema.
+- **Famosos saíram de vez:** nada de `famosos`, `pessoa` ou foto de terceiros na capa. A capa do carrossel leva foto
+  do Luan. O robô não lista mais notícias com pessoa conhecida.
+- Cada ciclo leva `persona` (alterna rafael e thiago) e `estudos` (candidatos da PubMed para o objetivo).
+- Carrossel no **Formato Evidência** (`diretrizes/evidencia.md`): estudo com DOI ou PMID conferido, ficha
+  `pauta_evidencia`, um pedido só por post e palavra-chave na primeira linha da legenda.
+- A grade de 05/12/2026 continua: 07h estático (ou Dor → Movimento), 12h carrossel, 13h story, 20h foto (meme no D3).
+
+
 Vale para toda sessão que mexa em pacote, feed, stories ou revisão. Estado da implementação no fim do arquivo.
 
 ## Decisões do Luan (24/10/2026)

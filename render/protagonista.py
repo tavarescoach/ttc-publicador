@@ -11,6 +11,7 @@ import sys
 import unicodedata
 
 INICIO = "2026-11-28"  # primeiro ciclo escrito no formato novo
+INICIO_V4 = "2026-12-28"  # Formato Evidência (Linha Editorial v4) substitui o Protagonista
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PERSONAS_JSON = os.path.join(AQUI, "..", "diretrizes", "personas.json")
 MIDIA = "supabase.co/storage/v1/object/public/midia/"
@@ -69,7 +70,8 @@ def aplica(p):
     if p.get("protagonista") or p.get("narrativa"):
         return True
     data = str(p.get("data") or p.get("quando") or "")[:10]
-    return str(p.get("id") or "").startswith("k-") and data >= INICIO
+    # desde 28/12/2026 o ciclo segue o Formato Evidência (render/evidencia.py); o Protagonista fica para posts antigos
+    return str(p.get("id") or "").startswith("k-") and INICIO <= data < INICIO_V4
 
 
 def revisar_protagonista(p, personas=None):

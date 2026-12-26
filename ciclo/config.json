@@ -4,6 +4,72 @@
  "inicio": "2026-10-28",
  "_inicio": "Data (AAAA-MM-DD) do primeiro dia do primeiro ciclo. Depois disso os ciclos se emendam de 3 em 3 dias.",
  "dias": 3,
+ "modo": "objetivos",
+ "_modo": "objetivos (Linha Editorial v4, 25/12/2026): rodízio dos objetivos do público, sem notícia. noticias: a pontuação antiga do Radar (seção 1 de diretrizes/ciclo.md).",
+ "objetivos": {
+  "BAR": "Perder a barriga sem perder massa",
+  "PLA": "Sair do platô",
+  "CAR": "Subir carga com técnica",
+  "DOR": "Treinar forte sem dor",
+  "AGD": "Treino que cabe na agenda",
+  "EXA": "Melhorar os exames",
+  "ENE": "Energia e sono",
+  "LON": "Envelhecer forte"
+ },
+ "ordem": [
+  "BAR",
+  "PLA",
+  "AGD",
+  "DOR",
+  "EXA",
+  "CAR",
+  "ENE",
+  "LON"
+ ],
+ "_ordem": "Desempate do rodízio (o primeiro ciclo da v4 sai com BAR).",
+ "janela_objetivo": 4,
+ "_janela_objetivo": "Um objetivo não volta antes de N ciclos.",
+ "personas_objetivo": {
+  "BAR": [
+   "rafael",
+   "thiago"
+  ],
+  "PLA": [
+   "thiago"
+  ],
+  "CAR": [
+   "thiago"
+  ],
+  "DOR": [
+   "rafael",
+   "thiago"
+  ],
+  "AGD": [
+   "rafael"
+  ],
+  "EXA": [
+   "rafael"
+  ],
+  "ENE": [
+   "rafael",
+   "thiago"
+  ],
+  "LON": [
+   "rafael"
+  ]
+ },
+ "filtro_pubmed": "AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt] OR practice guideline[pt] OR guideline[pt])",
+ "busca_pubmed": {
+  "BAR": "(\"weight loss\"[tiab] OR \"energy restriction\"[tiab] OR \"caloric restriction\"[tiab] OR \"fat loss\"[tiab]) AND (\"lean mass\"[tiab] OR \"fat-free mass\"[tiab] OR \"resistance training\"[tiab] OR \"visceral\"[tiab])",
+  "PLA": "\"resistance training\"[tiab] AND (\"progressive overload\"[tiab] OR \"training volume\"[tiab] OR \"periodization\"[tiab] OR \"muscle failure\"[tiab] OR \"rest interval\"[tiab])",
+  "CAR": "(\"muscle strength\"[tiab] OR \"maximal strength\"[tiab] OR \"1RM\"[tiab]) AND (\"squat\"[tiab] OR \"deadlift\"[tiab] OR \"bench press\"[tiab] OR \"resistance training\"[tiab])",
+  "DOR": "(\"low back pain\"[tiab] OR \"shoulder pain\"[tiab] OR \"knee pain\"[tiab] OR \"tendinopathy\"[tiab]) AND (\"resistance training\"[tiab] OR \"exercise therapy\"[tiab] OR \"strength training\"[tiab])",
+  "AGD": "\"resistance training\"[tiab] AND (\"minimal dose\"[tiab] OR \"training frequency\"[tiab] OR \"time-efficient\"[tiab] OR \"low-volume\"[tiab] OR \"detraining\"[tiab])",
+  "EXA": "(\"resistance training\"[tiab] OR \"exercise training\"[tiab] OR \"walking\"[tiab]) AND (\"insulin sensitivity\"[tiab] OR \"blood pressure\"[tiab] OR \"HbA1c\"[tiab] OR \"cholesterol\"[tiab] OR \"postprandial glucose\"[tiab])",
+  "ENE": "(\"sleep quality\"[tiab] OR \"sleep duration\"[tiab] OR \"fatigue\"[tiab]) AND (\"exercise\"[tiab] OR \"resistance training\"[tiab] OR \"caffeine\"[tiab] OR \"alcohol\"[tiab])",
+  "LON": "(\"older adults\"[tiab] OR \"aging\"[tiab] OR \"middle-aged\"[tiab]) AND (\"muscle strength\"[tiab] OR \"sarcopenia\"[tiab] OR \"all-cause mortality\"[tiab] OR \"cardiorespiratory fitness\"[tiab]) AND (\"resistance training\"[tiab] OR \"physical activity\"[tiab] OR \"exercise\"[tiab])"
+ },
+ "_busca_pubmed": "Termos da busca de estudos candidatos por objetivo (ciclo/escolher.py). Últimos 10 anos, até 8 candidatos.",
  "temas": {
   "FOR": "Treino de força",
   "EMA": "Emagrecimento",

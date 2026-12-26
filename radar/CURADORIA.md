@@ -1,5 +1,9 @@
 # Radar — curadoria (sessão em segundo plano)
 
+> **Linha Editorial v4 (25/12/2026):** o tema do ciclo não sai mais das notícias (`ciclo/escolher.py` faz rodízio dos
+> objetivos do público e busca estudos na PubMed). A curadoria continua alimentando a tela do Radar e o Estúdio, mas
+> notícias de famosos não entram mais na pipeline do ciclo; `pessoa` e `protagonista` ficam só como informação.
+
 Roda 2x por dia (~6h17 e ~14h17, Brasília), 30 min depois da coleta. Ninguém está olhando: não pergunte nada.
 
 ## Entrada
