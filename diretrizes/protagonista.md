@@ -1,5 +1,10 @@
 # Formato Protagonista: linha editorial dos posts que partem de notícia
 
+> **ARQUIVADO em 25/12/2026.** Desde o ciclo de 28/12/2026 vale o Formato Evidência (`diretrizes/evidencia.md`):
+> os temas são objetivos do público e as notícias de famosos saíram da pipeline. Este arquivo fica só como histórico
+> e para revisar posts de antes de 28/12/2026.
+
+
 Versão 1 · aprovado pelo Luan em 26/11/2026 · cópia de trabalho do doc `claude/formato-protagonista.md` do Project.
 Vale para todo post que parte de notícia (Estúdio e Pacote do ciclo). Não substitui `diretrizes/conteudo.md` (v2):
 curadoria do Radar, fotos, ciclo de 3 dias e voz continuam valendo. O que muda é **quem é o protagonista** e **como o

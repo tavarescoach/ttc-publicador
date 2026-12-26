@@ -1292,20 +1292,30 @@ function demoTarefas(){
 }
 
 // ---- calendário editorial: tema de cada publicação (diretrizes/temas.md)
+// Linha Editorial v4 (25/12/2026): desde 28/12/2026 o tema é um dos 8 objetivos do público (tipo "central").
+// Os temas antigos ficam como "cruzado" (contorno) só para reconhecer os posts já publicados.
 const TEMAS = [
-  {nome:"Treino de força", sigla:"FOR", tipo:"central", c:"#1D4ED8", cc:"#E6EDFC"},
-  {nome:"Emagrecimento",   sigla:"EMA", tipo:"central", c:"#B45309", cc:"#FBF0E2"},
-  {nome:"Estilo de vida",  sigla:"EST", tipo:"central", c:"#0F766E", cc:"#E2F2EF"},
-  {nome:"Esportes",        sigla:"ESP", tipo:"central", c:"#7C3AED", cc:"#F0EAFD"},
+  {nome:"Perder a barriga sem perder massa", sigla:"BAR", tipo:"central", c:"#B45309", cc:"#FBF0E2"},
+  {nome:"Sair do platô",                     sigla:"PLA", tipo:"central", c:"#1D4ED8", cc:"#E6EDFC"},
+  {nome:"Subir carga com técnica",           sigla:"CAR", tipo:"central", c:"#1E3A8A", cc:"#E3E8F6"},
+  {nome:"Treinar forte sem dor",             sigla:"DOR", tipo:"central", c:"#BE123C", cc:"#FCE7EC"},
+  {nome:"Treino que cabe na agenda",         sigla:"AGD", tipo:"central", c:"#0F766E", cc:"#E2F2EF"},
+  {nome:"Melhorar os exames",                sigla:"EXA", tipo:"central", c:"#7C3AED", cc:"#F0EAFD"},
+  {nome:"Energia e sono",                    sigla:"ENE", tipo:"central", c:"#A16207", cc:"#FBF3DC"},
+  {nome:"Envelhecer forte",                  sigla:"LON", tipo:"central", c:"#15803D", cc:"#E3F3E8"},
+  {nome:"Treino de força", sigla:"FOR", tipo:"cruzado"},
+  {nome:"Emagrecimento",   sigla:"EMA", tipo:"cruzado"},
+  {nome:"Estilo de vida",  sigla:"EST", tipo:"cruzado"},
+  {nome:"Esportes",        sigla:"ESP", tipo:"cruzado"},
   {nome:"Famosos",         sigla:"FAM", tipo:"cruzado"},
   {nome:"GLP-1",           sigla:"GLP", tipo:"cruzado"},
   {nome:"Longevidade",     sigla:"LON", tipo:"cruzado"},
   {nome:"Saúde mental",    sigla:"MEN", tipo:"cruzado"},
   {nome:"Tecnologia e dados", sigla:"WEA", tipo:"cruzado"},
 ];
-// temas de apoio: aceitos se vierem no campo, contam para o tema central
+// temas de apoio antigos: aceitos se vierem no campo, contam para o tema antigo
 const APOIO = {GFO:["Ganho de força","FOR"],TEC:["Técnica","FOR"],PRG:["Progressão de carga","FOR"],DOS:["Dose semanal","FOR"],
-  MAS:["Perder gordura sem perder massa","EMA"],PLA:["Platô","EMA"],ABD:["Gordura abdominal","EMA"],DIE:["Dieta sem extremismo","EMA"],
+  MAS:["Perder gordura sem perder massa","EMA"],PLT:["Platô","EMA"],ABD:["Gordura abdominal","EMA"],DIE:["Dieta sem extremismo","EMA"],
   SON:["Sono","EST"],ROT:["Rotina e consistência","EST"],POS:["Postura e dor","EST"],SED:["Trabalho sentado","EST"],
   PER:["Performance","ESP"],REC:["Recuperação esportiva","ESP"],HIB:["Treino híbrido","ESP"]};
 const normT = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
@@ -1345,7 +1355,7 @@ function desenharCalendario(){
     const daSem = itens.filter(x => x.dia >= sIni && x.dia <= sFim && FEED.includes(x.r.tipo));
     const diasCentral = new Set(daSem.filter(x => x.t && x.t.tipo === "central").map(x => x.dia)).size;
     const ok = diasCentral >= 2;
-    html += `<div class="cal-sem"><span>${fmt(sIni)} · ${daSem.length} no feed</span><span class="${ok ? "ok" : "av"}" title="Dias com tema central (mínimo 2 por semana)">${diasCentral} ${diasCentral === 1 ? "dia" : "dias"} central${ok ? "" : " · mín. 2"}</span></div>`;
+    html += `<div class="cal-sem"><span>${fmt(sIni)} · ${daSem.length} no feed</span><span class="${ok ? "ok" : "av"}" title="Dias com um objetivo da linha editorial (mínimo 2 por semana)">${diasCentral} ${diasCentral === 1 ? "dia" : "dias"} com objetivo${ok ? "" : " · mín. 2"}</span></div>`;
     for (let i = 0; i < 7; i++){
       const dia = somaDias(sIni, i), doDia = itens.filter(x => x.dia === dia && !cal.esconder.has(chave(x)));
       const [y,m,d] = dia.split("-").map(Number), dt = new Date(Date.UTC(y,m-1,d,12));
@@ -1375,9 +1385,10 @@ function desenharCalendario(){
   const checks = [];
   const semTema = cont.get("SEM") || 0;
   checks.push(semTema ? {c:"ruim", t:`${semTema} ${semTema === 1 ? "publicação sem tema" : "publicações sem tema"} da lista`, s:"Toque no ??? para escolher o tema."} : {c:"", t:"Todas as publicações têm tema"});
-  const centrais = TEMAS.filter(t => t.tipo === "central");
-  const faltam = centrais.filter(t => !cont.get(t.sigla));
-  if (total >= 4) checks.push(faltam.length ? {c:"av", t:`Faltam temas centrais: ${faltam.map(t => t.nome).join(", ")}`, s:"Os 4 centrais deveriam aparecer em 14 dias."} : {c:"", t:"Os 4 temas centrais aparecem"});
+  // objetivos (v4): quantos diferentes no período; o rodízio pede o mesmo objetivo só depois de 4 ciclos
+  const objs = TEMAS.filter(t => t.tipo === "central" && cont.get(t.sigla));
+  const antigos = ordem.filter(k => k !== "SEM" && meta(k).tipo !== "central").length;
+  if (total >= 4) checks.push(objs.length >= 3 ? {c:"", t:`${objs.length} objetivos diferentes no período`} : {c: antigos ? "" : "av", t:`${objs.length} ${objs.length === 1 ? "objetivo" : "objetivos"} no período`, s: antigos ? "Parte do período ainda é da linha antiga." : "Em 14 dias cabem 4 ou 5 ciclos com objetivos diferentes."});
   const dom = ordem.filter(k => k !== "SEM").map(k => [k, cont.get(k)]).sort((a,b) => b[1]-a[1])[0];
   if (dom && total >= 4){
     const pct = Math.round(100 * dom[1] / total);
@@ -1386,10 +1397,11 @@ function desenharCalendario(){
   // mesmo tema 3 dias de feed seguidos
   const porDia = [...new Set(feed.map(x => x.dia))].sort().map(d => ({d, ks:new Set(feed.filter(x => x.dia === d && x.t).map(x => x.t.base.sigla))}));
   let seq = null;
-  for (let i = 2; i < porDia.length && !seq; i++)
+  // o ciclo dura 3 dias: só avisa quando o mesmo tema passa de 3 dias seguidos
+  for (let i = 3; i < porDia.length && !seq; i++)
     for (const k of porDia[i].ks)
-      if (porDia[i-1].ks.has(k) && porDia[i-2].ks.has(k) && somaDias(porDia[i-2].d, 2) === porDia[i].d){ seq = [k, porDia[i-2].d]; break; }
-  if (seq) checks.push({c:"av", t:`${meta(seq[0]).nome} em 3 dias seguidos a partir de ${fmt(seq[1])}`, s:"Intercale com outro tema."});
+      if (porDia[i-1].ks.has(k) && porDia[i-2].ks.has(k) && porDia[i-3].ks.has(k) && somaDias(porDia[i-3].d, 3) === porDia[i].d){ seq = [k, porDia[i-3].d]; break; }
+  if (seq) checks.push({c:"av", t:`${meta(seq[0]).nome} em 4 dias seguidos a partir de ${fmt(seq[1])}`, s:"Cada objetivo dura um ciclo de 3 dias."});
   const saude = feed.filter(x => x.t && x.t.sigla === "GLP" && !["publicado"].includes(x.r.etapa)).length;
   if (saude) checks.push({c:"av", t:`${saude} ${saude === 1 ? "publicação" : "publicações"} de GLP-1 a sair`, s:"Tema de saúde: passa por você antes de publicar."});
   $("calChecks").innerHTML = checks.map(k => `<li class="${k.c}"><span>${esc(k.t)}${k.s ? `<small>${esc(k.s)}</small>` : ""}</span></li>`).join("");

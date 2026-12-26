@@ -1,5 +1,12 @@
 # Pipeline do Estúdio (sessão em segundo plano)
 
+> **Linha Editorial v4 (25/12/2026, vale sobre tudo abaixo desde o ciclo de 28/12/2026):** os temas são objetivos do
+> público (`diretrizes/temas.md`) e todo post se apoia em estudo científico com DOI ou PMID conferido
+> (`diretrizes/evidencia.md`). **Notícias de famosos saíram da pipeline:** onde este arquivo fala de notícia, pessoa
+> conhecida, `famosos`, Formato Protagonista, `protagonista`, `narrativa` ou foto de terceiros na capa, vale o Formato
+> Evidência. Regras de legenda do Instagram (um pedido só, palavra-chave na 1ª linha, até 5 hashtags) em
+> `.claude/skills/copy-social-ttc/references/instagram.md`.
+
 > Ciclo temático de 3 dias (aprovado em 24/10/2026, em implementação): ver `diretrizes/ciclo.md`. Onde ele contradiz regras antigas deste arquivo (aprovação de saúde, pacote de sábado, stories), vale o ciclo.
 >
 > **Formato Protagonista (aprovado em 26/11/2026):** todo post que parte de notícia segue `diretrizes/protagonista.md`
@@ -194,9 +201,28 @@ O tipo vem do campo `tipo_pauta` da tese (`noticia` | `tese` | `guia`). Sem tipo
 
 ## Tema editorial
 
-Cada pauta, carrossel, reels e story leva um campo `tema` com um valor exato da lista em `diretrizes/temas.md`. O painel usa esse campo para o calendário (sigla, equilíbrio e alerta de fora da linha). Sem `tema`, a publicação aparece como fora da lista.
+Cada pauta, carrossel, reels e story leva um campo `tema` com um valor exato da lista em `diretrizes/temas.md` (desde 28/12/2026, um dos 8 objetivos). O painel usa esse campo para o calendário (sigla, equilíbrio e alerta de fora da linha). Sem `tema`, a publicação aparece como fora da lista.
 
 ## CICLO pacote (tarefa agendada "Pacote do ciclo", todo dia 15h07)
+
+> **Desde o ciclo de 28/12/2026 (Linha Editorial v4), estas regras valem sobre os passos 2 e 3 abaixo:**
+> - Leia `diretrizes/evidencia.md` e `diretrizes/temas.md` no lugar de `protagonista.md`. O ciclo traz `tema`
+>   (objetivo), `persona` e `estudos` (candidatos da PubMed). Não há `famosos`: não busque notícia nem pessoa conhecida.
+> - Escolha os estudos do ciclo a partir de `estudos` (leia o resumo de cada um na PubMed) ou traga outro melhor, sempre
+>   com DOI ou PMID. Siga a escada da seção 3 de `evidencia.md`: D1 o problema, D2 a ciência, D3 a solução.
+> - **Carrossel 12h:** arco de 10 slides da seção 6 de `evidencia.md`. O pedido leva `palavra_chave`,
+>   `pauta_evidencia` (ficha da seção 5) e `evidencia` (estudos com `trecho` copiado do resumo). Capa com foto do Luan
+>   do `acervo` do ciclo (URL do bucket), sem `pessoa` e sem `foto_reproducao`. Slide 9 continua `texto_foto` com
+>   foto do Luan. Um pedido só: D1 `enviar` ou `salvar`, D2 `salvar`, D3 `metodo` (MÉTODO no slide 10 e na legenda).
+>   Fora do D3, escreva o `cta` do slide 10 por extenso.
+> - **Estático, foto pessoal e meme:** mesmas regras de antes, mas com um pedido só (o estático pede `salvar`,
+>   `enviar` ou a palavra do tema no direct, nunca dois) e `palavra_chave` nos primeiros 125 caracteres da legenda.
+> - Toda legenda: `palavra_chave` nos primeiros 125 caracteres, até 5 hashtags, referência completa com DOI quando
+>   houver estudo.
+> - Stories: assunto e headline saem do objetivo do ciclo; número só com o DOI ou PMID no campo `fonte`.
+> - Registre em `ciclos/ciclos.json` os estudos usados (`estudos_usados`: lista de PMID ou DOI), para não repetir.
+> - `python render/revisar.py` passa a rodar também `render/evidencia.py`, que confere os DOIs na PubMed ou na
+>   Crossref. Corrija todo "problema" antes do push.
 
 Escreve o conteúdo dos 3 dias do ciclo temático (diretrizes/ciclo.md). Ninguém está olhando: não pergunte nada.
 0. **O robô "Ciclo temático" pode atrasar horas** (o agendador do GitHub rodou o das 14h50 às 16h58 e às 18h53).

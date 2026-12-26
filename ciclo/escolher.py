@@ -11,6 +11,10 @@ Na véspera:
    sem repetir até usar todas, e sobe para o bucket;
 5. grava o ciclo em ciclos/ciclos.json (status "escolhido"). A tarefa "Pacote do ciclo" (15h07) escreve o conteúdo.
 Com "ativo": false em ciclo/config.json (ou --simular), só grava ciclos/simulacao.json.
+
+Linha Editorial v4 (25/12/2026, "modo": "objetivos" em ciclo/config.json): o tema é um objetivo do público, escolhido por
+rodízio (escolher_objetivo), sem notícia nem famoso; a persona alterna entre rafael e thiago; o ciclo leva `estudos`,
+candidatos da PubMed para o objetivo (buscar_estudos). Regras em diretrizes/temas.md e diretrizes/evidencia.md.
 """
 import datetime as dt
 import glob
@@ -152,6 +156,80 @@ def _ord(d):
     return dt.date.fromisoformat(d).toordinal() if d else 0
 
 
+# ------------------------------------------------------------ Linha Editorial v4: objetivos
+def escolher_objetivo(ciclos, cfg):
+    """Rodízio dos objetivos (diretrizes/temas.md). Devolve (sigla, persona, regra)."""
+    objetivos = cfg["objetivos"]
+    janela = int(cfg.get("janela_objetivo", 4))
+    ordem = cfg.get("ordem") or list(objetivos)
+    personas = cfg.get("personas_objetivo", {})
+    recentes = [c.get("sigla") for c in ciclos[-janela:] if c.get("modo") == "objetivos"]
+    cand = [s for s in objetivos if s not in recentes] or list(objetivos)
+    regra = f"rodízio: fora os objetivos dos últimos {janela} ciclos"
+    ultima = next((c.get("persona") for c in reversed(ciclos) if c.get("persona") in ("rafael", "thiago")), None)
+    vez = "thiago" if ultima == "rafael" else "rafael"
+    servem = [s for s in cand if vez in personas.get(s, ["rafael", "thiago"])]
+    if servem:
+        cand = servem
+        regra += f"; persona da vez: {vez}"
+    ultimo_uso = {s: "" for s in objetivos}
+    for c in ciclos:
+        if c.get("modo") == "objetivos" and c.get("sigla") in ultimo_uso:
+            ultimo_uso[c["sigla"]] = c["inicio"]
+    sigla = min(cand, key=lambda s: (ultimo_uso[s], ordem.index(s) if s in ordem else 99))
+    persona = vez if vez in personas.get(sigla, ["rafael", "thiago"]) else personas.get(sigla, [vez])[0]
+    return sigla, persona, regra + "; usado há mais tempo"
+
+
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+
+
+def _get_json(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": "ttc-publicador/1.0 (ciclo temático)"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def buscar_estudos(sigla, cfg, ciclos, hoje, n=8):
+    """Candidatos da PubMed para o objetivo: revisões, meta-análises, ensaios e diretrizes dos últimos 10 anos.
+    Pula os estudos usados nos últimos 60 dias. Sem rede, devolve [] (a sessão do pacote busca sozinha)."""
+    termo = cfg.get("busca_pubmed", {}).get(sigla)
+    if not termo:
+        return []
+    termo = f'({termo}) {cfg.get("filtro_pubmed", "")} AND ("{hoje.year - 10}"[dp]:"3000"[dp]) AND english[la]'
+    usados = set()
+    limite = (hoje - dt.timedelta(days=60)).isoformat()
+    for c in ciclos:
+        if c.get("inicio", "") >= limite:
+            usados |= {str(x) for x in c.get("estudos_usados", [])}
+    try:
+        busca = _get_json(EUTILS + "esearch.fcgi?" + urllib.parse.urlencode(
+            {"db": "pubmed", "term": termo, "retmax": 25, "sort": "relevance", "retmode": "json"}))
+        ids = busca.get("esearchresult", {}).get("idlist", [])
+        if not ids:
+            return []
+        res = _get_json(EUTILS + "esummary.fcgi?" + urllib.parse.urlencode(
+            {"db": "pubmed", "id": ",".join(ids), "retmode": "json"})).get("result", {})
+    except Exception as e:
+        print(f"::warning::PubMed sem resposta ({e}); o pacote busca os estudos sozinho.")
+        return []
+    out = []
+    for pmid in ids:
+        r = res.get(pmid) or {}
+        doi = next((a.get("value") for a in r.get("articleids", []) if a.get("idtype") == "doi"), "")
+        if pmid in usados or (doi and doi in usados):
+            continue
+        autores = r.get("authors") or []
+        out.append({"pmid": pmid, "doi": doi, "titulo": r.get("title", "").rstrip("."),
+                    "revista": r.get("source", ""), "ano": str(r.get("pubdate", ""))[:4],
+                    "primeiro_autor": autores[0].get("name", "") if autores else "",
+                    "tipos": [t for t in r.get("pubtype", []) if t != "Journal Article"],
+                    "link": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"})
+        if len(out) >= n:
+            break
+    return out
+
+
 # ------------------------------------------------------------ fotos pessoais
 def escolher_fotos(n, data_ref, rotacao):
     evitar = {k for k, v in ler(TAGS, {}).items() if isinstance(v, dict) and v.get("evitar")}
@@ -215,12 +293,19 @@ def main(argv):
     fim = inicio + dt.timedelta(days=cfg["dias"] - 1)
 
     agora = dt.datetime.combine(hoje, dt.time(14, 50), BRT) if "--hoje" in argv else dt.datetime.now(BRT)
-    itens = noticias(agora, 72)
-    pts, base, bonus = pontuar(itens, cfg, pesos_fontes(), inicio, fim)
-    sigla, regra = escolher(pts, ciclos, cfg)
+    v4 = cfg.get("modo") == "objetivos"
+    if v4:  # Linha Editorial v4: objetivo do público por rodízio, sem notícia nem famoso
+        sigla, persona, regra = escolher_objetivo(ciclos, cfg)
+        pts, base, bonus = {}, {sigla: []}, {}
+        estudos = buscar_estudos(sigla, cfg, ciclos, hoje)
+    else:
+        itens = noticias(agora, 72)
+        pts, base, bonus = pontuar(itens, cfg, pesos_fontes(), inicio, fim)
+        sigla, regra = escolher(pts, ciclos, cfg)
+        persona, estudos = None, []
 
     famosos = []
-    for h in (24, 72, 168):
+    for h in (() if v4 else (24, 72, 168)):
         famosos = [{"nome": it["pessoa"], "noticia_id": it["id"], "titulo": it.get("titulo"), "link": it.get("link"),
                     "canal": it.get("canal"), "data": it.get("publicado_em"), "nota": it.get("nota"),
                     "pessoa_br": bool(it.get("pessoa_br")), "imagem": it.get("imagem")}
@@ -254,20 +339,26 @@ def main(argv):
         if not simular:
             rotacao.setdefault("fotos", []).append({"id": arq["id"], "nome": arq["name"], "data": dia})
 
+    nomes = cfg["objetivos"] if v4 else cfg["temas"]
     ciclo = {"id": f"c-{inicio}", "inicio": inicio.isoformat(), "fim": fim.isoformat(),
-             "tema": cfg["temas"][sigla], "sigla": sigla,
+             "tema": nomes[sigla], "sigla": sigla,
              "pontuacao": dict(sorted(pts.items(), key=lambda x: -x[1])),
              "excluidos": [c["sigla"] for c in ciclos[-2:]], "regra": regra, "bonus_calendario": bonus,
              "noticias_base": base[sigla][:15], "famosos": famosos[:8], "fotos": fotos, "acervo": acervo,
              "escolhido_em": agora.isoformat(timespec="minutes"), "status": "escolhido"}
+    if v4:
+        ciclo.update({"modo": "objetivos", "persona": persona, "estudos": estudos})
+        for k in ("pontuacao", "bonus_calendario", "noticias_base", "famosos"):
+            ciclo.pop(k, None)
     if simular:
         gravar(SIMULACAO, ciclo)
-        print(f"[simulação] {inicio}–{fim}: {sigla} · {ciclo['pontuacao']}")
+        print(f"[simulação] {inicio}–{fim}: {sigla} · {ciclo.get('persona') or ciclo.get('pontuacao')} · {len(estudos)} estudo(s)")
         return 0
     ciclos.append(ciclo)
     gravar(CICLOS, ciclos)
     gravar(ROTACAO, rotacao)
-    print(f"Ciclo {ciclo['id']} ({inicio}–{fim}): {ciclo['tema']} · {len(famosos)} notícia(s) com pessoa · {len(fotos)} foto(s) + {len(acervo)} extra(s)")
+    extra = f"persona {persona} · {len(estudos)} estudo(s)" if v4 else f"{len(famosos)} notícia(s) com pessoa"
+    print(f"Ciclo {ciclo['id']} ({inicio}–{fim}): {ciclo['tema']} · {extra} · {len(fotos)} foto(s) + {len(acervo)} extra(s)")
     return 0
 
 
