@@ -2394,7 +2394,10 @@
   "aluno": false,
   "evitar": false,
   "rosto": "sem_rosto",
-  "nota": "Barra com anilhas de 5 kg no chão do TTC, air bike e remo ao fundo, vitrine da galeria; sem pessoas. Boa de fundo de story (levantamento/geral)."
+  "nota": "Barra com anilhas de 5 kg no chão do TTC, air bike e remo ao fundo, vitrine da galeria; sem pessoas. Boa de fundo de story (levantamento/geral).",
+  "largura_px": 2160,
+  "nitidez": 0.0,
+  "dor_movimento": "bloqueada"
  },
  "179WNI5fpIAmKwOxoujB2y6Q-cJ7ESBaK": {
   "contexto": "treino",
@@ -2406,7 +2409,10 @@
   "aluno": true,
   "evitar": false,
   "largura_px": 984,
-  "nota": "Supino no rack do TTC com ajudante segurando a barra e outra pessoa ao fundo; foto de WhatsApp (984 px). Fica de fora até o Luan confirmar quem aparece."
+  "nota": "Supino no rack do TTC com ajudante segurando a barra e outra pessoa ao fundo; foto de WhatsApp (984 px). Fica de fora até o Luan confirmar quem aparece.",
+  "rosto": "frente",
+  "nitidez": 75.1,
+  "dor_movimento": "bloqueada"
  },
  "1K6qS98E-0SpAJLNMw7lUk6luuMULTg6H": {
   "expressao": "neutro",
