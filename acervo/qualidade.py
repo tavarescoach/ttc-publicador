@@ -1,6 +1,6 @@
 """Etiqueta a qualidade das fotos do acervo para a linha Dor → Movimento (diretrizes/dor-movimento.md, seção 6.1).
 
-Para cada foto de acervo/indice.json (pasta "fotos") que ainda não tem `nitidez` em acervo/tags.json, baixa o ORIGINAL
+Para cada foto de acervo/indice.json (pastas "fotos" e "midias-treino") que ainda não tem `nitidez` em acervo/tags.json, baixa o ORIGINAL
 do Google Drive e grava em tags.json:
   rosto         "frente" (o detector achou rosto) ou "sem_rosto"
   largura_px    largura do original
@@ -58,7 +58,7 @@ def main():
         sys.exit("Falta o segredo GDRIVE_API_KEY.")
     indice = json.load(open(INDICE, encoding="utf-8"))
     tags = json.load(open(TAGS, encoding="utf-8"))
-    pendentes = [f for f in indice["pastas"].get("fotos", [])
+    pendentes = [f for p in ("fotos", "midias-treino") for f in indice["pastas"].get(p, [])
                  if f["name"].lower().endswith(LEGIVEIS)
                  and not (isinstance(tags.get(f["id"]), dict) and "nitidez" in tags[f["id"]])]
     print(f"{len(pendentes)} fotos sem etiqueta de qualidade; esta execução avalia até {a.max}.")
