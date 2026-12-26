@@ -6666,5 +6666,17 @@
     "origem": "painel",
     "tema": "FOR",
     "erro": "cancelado pelo Luan em 25/12: story único a partir de 26/12"
+  },
+  {
+    "id": "2026-12-26-st-1300",
+    "quando": "2026-12-26T16:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-26/story-1300.png"
+    ],
+    "legenda": "Palavra do dia: CARGA",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "FOR"
   }
 ]
