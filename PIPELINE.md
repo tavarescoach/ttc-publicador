@@ -1,10 +1,13 @@
 # Pipeline do Estúdio (sessão em segundo plano)
 
+> **Princípios do conteúdo (25/12/2026):** leia `diretrizes/principios.md` antes de qualquer pauta. Todo conteúdo resolve
+> um problema real, tem base científica (nunca inventa dado) e busca seguidores → envios → salvamentos → comentários.
+
 > **Linha Editorial v4 (25/12/2026, vale sobre tudo abaixo desde o ciclo de 28/12/2026):** os temas são objetivos do
 > público (`diretrizes/temas.md`) e todo post se apoia em estudo científico com DOI ou PMID conferido
 > (`diretrizes/evidencia.md`). **Notícias de famosos saíram da pipeline:** onde este arquivo fala de notícia, pessoa
 > conhecida, `famosos`, Formato Protagonista, `protagonista`, `narrativa` ou foto de terceiros na capa, vale o Formato
-> Evidência. Regras de legenda do Instagram (um pedido só, palavra-chave na 1ª linha, até 5 hashtags) em
+> Evidência. Regras de legenda do Instagram (um pedido principal + uma pergunta de conversa, palavra-chave na 1ª linha, até 5 hashtags; princípios em `diretrizes/principios.md`) em
 > `.claude/skills/copy-social-ttc/references/instagram.md`.
 
 > Ciclo temático de 3 dias (aprovado em 24/10/2026, em implementação): ver `diretrizes/ciclo.md`. Onde ele contradiz regras antigas deste arquivo (aprovação de saúde, pacote de sábado, stories), vale o ciclo.
@@ -213,9 +216,9 @@ Cada pauta, carrossel, reels e story leva um campo `tema` com um valor exato da 
 > - **Carrossel 12h:** arco de 10 slides da seção 6 de `evidencia.md`. O pedido leva `palavra_chave`,
 >   `pauta_evidencia` (ficha da seção 5) e `evidencia` (estudos com `trecho` copiado do resumo). Capa com foto do Luan
 >   do `acervo` do ciclo (URL do bucket), sem `pessoa` e sem `foto_reproducao`. Slide 9 continua `texto_foto` com
->   foto do Luan. Um pedido só: D1 `enviar` ou `salvar`, D2 `salvar`, D3 `metodo` (MÉTODO no slide 10 e na legenda).
+>   foto do Luan. Um pedido principal (+ uma pergunta de conversa): D1 `enviar` ou `salvar`, D2 `salvar`, D3 `metodo` (MÉTODO no slide 10 e na legenda).
 >   Fora do D3, escreva o `cta` do slide 10 por extenso.
-> - **Estático, foto pessoal e meme:** mesmas regras de antes, mas com um pedido só (o estático pede `salvar`,
+> - **Estático, foto pessoal e meme:** mesmas regras de antes, mas com um pedido principal + uma pergunta opcional (o estático pede `salvar`,
 >   `enviar` ou a palavra do tema no direct, nunca dois) e `palavra_chave` nos primeiros 125 caracteres da legenda.
 > - Toda legenda: `palavra_chave` nos primeiros 125 caracteres, até 5 hashtags, referência completa com DOI quando
 >   houver estudo.

@@ -32,7 +32,8 @@ Decisão do Luan depois da auditoria: os posts estavam corretos e sem graça. **
 - Desde 28/12/2026 os temas são **objetivos do público** e todo post se apoia em estudo com DOI ou PMID
   (`diretrizes/evidencia.md`). Sem famosos e sem notícia como gancho: o gancho sai da dor, do erro ou da cena do leitor;
   o estudo é a Causa, no meio.
-- **Um pedido só por post** (salvar, enviar, comentar ou palavra no direct). O "→ mandar MÉTODO no direct" do funil
+- **Um pedido principal por post** (salvar, enviar ou palavra no direct) **+ uma pergunta de conversa**, se couber
+  (Princípios do conteúdo, `diretrizes/principios.md`). Comentar sozinho também vale. O "→ mandar MÉTODO no direct" do funil
   acima fica para o D3 do ciclo, a foto pessoal e o meme.
 - **Palavra-chave na primeira linha** da legenda (antes de 125 caracteres) e **no máximo 5 hashtags**.
 - Regras completas, tabela de pedidos por formato e reels: `references/instagram.md`. Leia antes de escrever legenda,
@@ -100,7 +101,7 @@ Valem para slides, telas de reels, stories, legendas e roteiros falados, **fora 
 4. **Revelação com dois-pontos.** "O segredo: constância." / "A verdade: ninguém te conta." / "Spoiler:" → Frase normal.
 5. **Cauda de vírgulas.** Afirmação completa seguida de vírgula e mais três complementos. → Termine na afirmação; o benefício que importa ganha frase própria.
 6. **Aberturas e fechos de fábrica.** "Vamos falar sobre…", "Hoje eu vou te contar…", "Ninguém te conta isso…", "Pouca gente sabe…", "A real é que…", "Isso muda tudo.", "Simples assim.", "E tudo bem.", "Leia de novo.", "Salva antes que suma", "Você não está sozinho."
-7. **Isca de engajamento.** "Concorda?", "Comenta aí", "Marca alguém", "Deixa seu like". Termine no ponto ou numa pergunta que você realmente quer ver respondida (caixinha com tema).
+7. **Isca de engajamento.** "Concorda?", "Comenta aí", "Marca alguém", "Deixa seu like". Pergunta de verdade, sobre a vida do leitor, é liberada e desejada no fim da legenda ("E você, treina antes ou depois do trabalho?").
 8. **Palavras-coringa.** jornada, transformar/transformação, potencializar, desbloquear, próximo nível, virar a chave, ressignificar, poderoso, incrível, revolucionário, segredo, hack. → Troque pelo fato que ela esconde.
 9. **Travessão (—) em texto curto.** Capa, slide, tela de reels, story, legenda: nenhum. Use ponto, vírgula ou quebra de linha.
 10. **Emoji como marcador** de lista (✅ 🔥 💪 no começo de cada linha).

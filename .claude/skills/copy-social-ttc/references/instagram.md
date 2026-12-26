@@ -20,9 +20,13 @@ O que isso muda no texto:
 - Salvamento pede utilidade que se usa depois: plano da semana, lista, critério para avaliar.
 - Tempo assistido (reels) e deslize até o fim (carrossel) pedem um gancho que cumpre a promessa logo.
 
-## 2. Um pedido só por post
+## 2. Um pedido principal + uma pergunta
 
-Cada post pede uma coisa. Dois pedidos dividem a atenção e nenhum acontece.
+Cada post tem um pedido principal (salvar, enviar ou palavra no direct). Dois pedidos principais dividem a atenção e
+nenhum acontece. Uma pergunta de conversa pode vir junto, porque comentário é sinal de conversa e porta para o direct
+(Princípios do conteúdo, 25/12/2026). Ex.: "Salva para o próximo treino. E você, já tentou isso?"
+
+A pergunta é de verdade: curta, sobre a vida do leitor, com resposta que você quer ler.
 
 | Pedido | Quando usar | Forma (não é texto final) |
 |---|---|---|
@@ -70,19 +74,19 @@ porque o carrossel vive de salvamento.
 - A palavra-chave aparece na tela no começo (ajuda retenção e busca).
 - Legenda queimada no vídeo, dentro da área segura; não depender da legenda automática.
 - Duração padrão de 15 a 30 s, a não ser que o roteiro peça mais (duração por funil em `references/narracao-broll.md`).
-- Um pedido só, por volta de 70% do vídeo ou 5 s antes de onde as pessoas costumam sair.
+- Um pedido principal (mais uma pergunta, se couber), por volta de 70% do vídeo ou 5 s antes de onde as pessoas costumam sair.
 - Vídeo original: sem marca d'água de TikTok ou CapCut, sem repostar conteúdo de outros.
 - Reels de teste (Trial Reels) para testar gancho com quem não segue, antes de publicar para todos.
 - Diagnóstico: muita visualização e pouco seguidor = o assunto não ficou claro; saída antes de 3 s = gancho fraco.
 
 ## 6. Conferência (antes de entregar)
 
-- [ ] Um pedido só, e o mesmo no slide final e na legenda.
+- [ ] Um pedido principal, o mesmo no slide final e na legenda; no máximo uma pergunta de conversa junto.
 - [ ] `palavra_chave` nos primeiros 125 caracteres da legenda.
 - [ ] Até 5 hashtags, de nicho.
 - [ ] O gancho promete o que o post entrega.
 - [ ] Dá vontade de mandar para alguém ou de salvar?
 - [ ] Nenhuma isca da lista da seção 2.
 
-A revisão automática (`render/revisar.py`) barra, desde 28/12/2026: mais de um pedido na legenda, palavra-chave fora
+A revisão automática (`render/revisar.py`) barra, desde 28/12/2026: mais de um pedido principal na legenda, isca de engajamento, palavra-chave fora
 dos primeiros 125 caracteres, mais de 5 hashtags.
