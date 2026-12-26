@@ -255,6 +255,10 @@ def revisar_evidencia(p, conferir=conferir_estudo):
                 if pedido != "metodo" and tem_metodo:
                     problemas.append(f"O slide final pede MÉTODO e o pedido do post é \"{pedido}\": escreva o `cta` por extenso.")
 
+    # gatilhos mentais (copy-social-ttc/references/gatilhos.md): só aviso
+    if not p.get("gatilhos"):
+        avisos.append("Sem `gatilhos` no pedido (um de credibilidade e um de emoção, references/gatilhos.md).")
+
     # estudos (seção 4)
     estudos = p.get("evidencia") or []
     if not estudos:

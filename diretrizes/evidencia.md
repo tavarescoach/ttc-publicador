@@ -94,7 +94,9 @@ Vai no pedido JSON do carrossel, no campo `pauta_evidencia`. Substitui `protagon
 | `guia` | O que o Luan faz com os alunos? | Aplicação real, sem aluno inventado |
 | `pedido` | Qual é o único pedido do post? | `salvar`, `enviar`, `comentar` ou `metodo` (seção 8) |
 
-E no pedido também: `palavra_chave` (a palavra que a pessoa buscaria, ex. "barriga") e `evidencia` (seção 4).
+E no pedido também: `palavra_chave` (a palavra que a pessoa buscaria, ex. "barriga"), `evidencia` (seção 4) e
+`gatilhos` (um de credibilidade e um de emoção, de `.claude/skills/copy-social-ttc/references/gatilhos.md`; a revisão
+só avisa quando falta).
 
 ```json
 "palavra_chave": "barriga",
