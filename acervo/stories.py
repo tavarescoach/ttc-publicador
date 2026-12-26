@@ -91,10 +91,10 @@ def escolher_trecho(slot, data, indice, rotacao, cfg):
     Clipe curto (o acervo de treino tem muitos de 1 a 4 s): junta clipes de vídeos diferentes até ~12 s,
     cada um com no máximo `parte_max_s`.
     """
-    pasta = {"trabalho": "timelapse-trabalho", "treino": "timelapse-treino"}[slot]
+    pastas = {"trabalho": ["timelapse-trabalho"], "treino": ["timelapse-treino", "midias-treino"]}[slot]
     videos, vistos_chave = [], set()
     tags = ler(TAGS, {})
-    for a in indice.get("pastas", {}).get(pasta, []):
+    for a in [a for p in pastas for a in indice.get("pastas", {}).get(p, [])]:
         if not a.get("mimeType", "").startswith("video/") or duracao_s(a) < cfg.get("clipe_min_s", 1):
             continue
         if isinstance(tags.get(a["id"]), dict) and tags[a["id"]].get("evitar"):  # fora de contexto (ex.: barco no lago)

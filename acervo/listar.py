@@ -1,4 +1,4 @@
-"""Lista o acervo do Google Drive (pasta "TTC Acervo") e grava acervo/indice.json.
+"""Lista o acervo do Google Drive (pasta "TTC Acervo" + PASTAS_EXTRAS) e grava acervo/indice.json.
 
 Usa a chave GDRIVE_API_KEY (Google Drive API, pasta pública por link). Só leitura.
 Uso: python acervo/listar.py
@@ -13,6 +13,10 @@ import urllib.request
 
 PASTA_RAIZ = "1rIv77LwguHTyfA4CX_KrAqgbx2iT7I8U"
 SUBPASTAS = ["fotos", "timelapse-trabalho", "timelapse-treino", "banco"]  # banco: fotos de banco de imagem (stories v3)
+# Pastas fora do "TTC Acervo", listadas pelo id (precisam estar como "qualquer pessoa com o link pode ver").
+PASTAS_EXTRAS = {
+    "midias-treino": "1tka7rArGsBshY6QxnLqZeXuH2VELn6sH",  # "midias de treino": vídeos e fotos de treino novos (Luan, 25/12/2026)
+}
 API = "https://www.googleapis.com/drive/v3/files"
 CAMPOS = ("nextPageToken,files(id,name,mimeType,size,createdTime,modifiedTime,"
           "imageMediaMetadata(width,height,time),videoMediaMetadata(width,height,durationMillis))")
@@ -50,6 +54,11 @@ def main():
             indice["pastas"][nome] = []
             continue
         arquivos = [f for f in listar(raiz[nome]["id"], chave) if not f["mimeType"].endswith("folder")]
+        arquivos.sort(key=lambda f: f["name"])
+        indice["pastas"][nome] = arquivos
+        print(f"{nome}: {len(arquivos)} arquivo(s)")
+    for nome, pasta_id in PASTAS_EXTRAS.items():
+        arquivos = [f for f in listar(pasta_id, chave) if not f["mimeType"].endswith("folder")]
         arquivos.sort(key=lambda f: f["name"])
         indice["pastas"][nome] = arquivos
         print(f"{nome}: {len(arquivos)} arquivo(s)")

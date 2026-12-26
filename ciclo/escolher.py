@@ -232,9 +232,18 @@ def buscar_estudos(sigla, cfg, ciclos, hoje, n=8):
 
 # ------------------------------------------------------------ fotos pessoais
 def escolher_fotos(n, data_ref, rotacao):
-    evitar = {k for k, v in ler(TAGS, {}).items() if isinstance(v, dict) and v.get("evitar")}
-    fotos = [f for f in ler(os.path.join(RAIZ, "acervo", "indice.json"), {}).get("pastas", {}).get("fotos", [])
+    tags = ler(TAGS, {})
+    evitar = {k for k, v in tags.items() if isinstance(v, dict) and v.get("evitar")}
+    pastas = ler(os.path.join(RAIZ, "acervo", "indice.json"), {}).get("pastas", {})
+    fotos = [f for f in pastas.get("fotos", [])
              if f.get("mimeType") in ("image/jpeg", "image/png") and f.get("id") not in evitar]
+
+    # "midias de treino": só foto já etiquetada com o rosto do Luan, sem aluno não autorizado e sem camisa
+    def pessoal_ok(t):
+        return (isinstance(t, dict) and t.get("rosto") == "frente" and not t.get("evitar") and not t.get("sem_camisa")
+                and not (t.get("aluno") and not t.get("autorizado")))
+    fotos += [f for f in pastas.get("midias-treino", [])
+              if f.get("mimeType") in ("image/jpeg", "image/png") and pessoal_ok(tags.get(f.get("id")))]
     usadas = {u["id"]: u["data"] for u in rotacao.get("fotos", [])}
     if not fotos:
         return []

@@ -89,7 +89,8 @@
   "_midia": "Estética aprovada pelo Luan em 26/11 (templates do Canva): foto de academia escura em tom azul-marinho, texto direto sobre a foto. Fontes: render/assets/fundos (fotos do template, já no tom, também espelhadas), pasta banco do Drive e fotos do acervo com contexto treino/ttc (o robô aplica o mesmo tom). video:<slot> continua possível (time-lapse com o mesmo tom), mas não é o padrão.",
   "pastas_foto": [
    "banco",
-   "fotos"
+   "fotos",
+   "midias-treino"
   ],
   "repetir_foto_apos_dias": 14,
   "rotulos": {
