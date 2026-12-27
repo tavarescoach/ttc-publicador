@@ -2606,5 +2606,183 @@
    }
   },
   "pacote_em": "2026-12-24T15:30-03:00"
+ },
+ {
+  "id": "c-2026-12-28",
+  "inicio": "2026-12-28",
+  "fim": "2026-12-30",
+  "tema": "Perder a barriga sem perder massa",
+  "sigla": "BAR",
+  "excluidos": [
+   "EST",
+   "FOR"
+  ],
+  "regra": "rodízio: fora os objetivos dos últimos 4 ciclos; persona da vez: rafael; usado há mais tempo",
+  "fotos": [
+   {
+    "dia": "2026-12-28",
+    "quando": "2026-12-28T20:00:00-03:00",
+    "arquivo": "2026-12-28/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-28.jpg",
+    "drive_id": "120GYBMAZRa95dLTwlysWaxs_n4I5QA_m",
+    "nome": "IMG_8830.JPEG"
+   },
+   {
+    "dia": "2026-12-29",
+    "quando": "2026-12-29T20:00:00-03:00",
+    "arquivo": "2026-12-29/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-29.jpg",
+    "drive_id": "1UxxNok2EDJf5PTfb7z1w4Kqxk29woLnP",
+    "nome": "IMG_2608.JPEG"
+   },
+   {
+    "dia": "2026-12-30",
+    "quando": "2026-12-30T20:00:00-03:00",
+    "arquivo": "2026-12-30/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-30.jpg",
+    "drive_id": "1qiXzctbsWT05eZlCpDhUgOvqRSKFwPSz",
+    "nome": "cc804fe2-7e06-471c-9e24-1d3f44447746.jpg"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-28/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-28-acervo-1.jpg",
+    "drive_id": "1DsfftRuQdhCPlssYSXQdN4X2q-kzmUOZ",
+    "nome": "IMG_8241.JPEG"
+   },
+   {
+    "arquivo": "2026-12-28/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-28-acervo-2.jpg",
+    "drive_id": "1R0VMbx8Pt79A3z8ONs_E5ZRxEP1WcrZW",
+    "nome": "IMG_7365.JPEG"
+   },
+   {
+    "arquivo": "2026-12-28/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-28-acervo-3.jpg",
+    "drive_id": "1nzFi4TKlt6vD-WCYrLXuXi1iiK2lRvFZ",
+    "nome": "IMG_0703.JPEG"
+   },
+   {
+    "arquivo": "2026-12-28/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-28-acervo-4.jpg",
+    "drive_id": "1mj77_vTkBjUDUz1jvlql981FoxPBZE_4",
+    "nome": "IMG_7633.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-27T15:11-03:00",
+  "status": "escolhido",
+  "modo": "objetivos",
+  "persona": "rafael",
+  "estudos": [
+   {
+    "pmid": "40405489",
+    "doi": "10.1080/15502783.2025.2507949",
+    "titulo": "Comparison of concurrent, resistance, or aerobic training on body fat loss: a systematic review and meta-analysis",
+    "revista": "J Int Soc Sports Nutr",
+    "ano": "2025",
+    "primeiro_autor": "Lafontant K",
+    "tipos": [
+     "Comparative Study",
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/40405489/"
+   },
+   {
+    "pmid": "35443107",
+    "doi": "10.1056/NEJMoa2114833",
+    "titulo": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+    "revista": "N Engl J Med",
+    "ano": "2022",
+    "primeiro_autor": "Liu D",
+    "tipos": [
+     "Comparative Study",
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/35443107/"
+   },
+   {
+    "pmid": "40298934",
+    "doi": "10.1093/nutrit/nuaf053",
+    "titulo": "Systematic Review and Meta-analysis of Randomized Clinical Trials Comparing Time-Restricted Eating With and Without Caloric Restriction for Weight Loss",
+    "revista": "Nutr Rev",
+    "ano": "2026",
+    "primeiro_autor": "Fernandes-Alves D",
+    "tipos": [
+     "Systematic Review",
+     "Meta-Analysis"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/40298934/"
+   },
+   {
+    "pmid": "29596307",
+    "doi": "10.3390/nu10040423",
+    "titulo": "Resistance Training Prevents Muscle Loss Induced by Caloric Restriction in Obese Elderly Individuals: A Systematic Review and Meta-Analysis",
+    "revista": "Nutrients",
+    "ano": "2018",
+    "primeiro_autor": "Sardeli AV",
+    "tipos": [
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/29596307/"
+   },
+   {
+    "pmid": "33975325",
+    "doi": "10.1159/000514427",
+    "titulo": "Impact of Protein Intake during Weight Loss on Preservation of Fat-Free Mass, Resting Energy Expenditure, and Physical Function in Overweight Postmenopausal Women: A Randomized Controlled Trial",
+    "revista": "Obes Facts",
+    "ano": "2021",
+    "primeiro_autor": "Englert I",
+    "tipos": [
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/33975325/"
+   },
+   {
+    "pmid": "41093698",
+    "doi": "10.1016/j.orcp.2025.10.001",
+    "titulo": "The impact of exercise on fat free mass reduction during very low energy diet-induced weight loss in adults with overweight or obesity: A systematic review and meta-analysis",
+    "revista": "Obes Res Clin Pract",
+    "ano": "2025",
+    "primeiro_autor": "Lowrie FJ",
+    "tipos": [
+     "Meta-Analysis",
+     "Systematic Review",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/41093698/"
+   },
+   {
+    "pmid": "39719170",
+    "doi": "10.1016/j.metabol.2024.156113",
+    "titulo": "Effect of glucagon-like peptide-1 receptor agonists and co-agonists on body composition: Systematic review and network meta-analysis",
+    "revista": "Metabolism",
+    "ano": "2025",
+    "primeiro_autor": "Karakasis P",
+    "tipos": [
+     "Network Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/39719170/"
+   },
+   {
+    "pmid": "36071711",
+    "doi": "10.12688/f1000research.75539.3",
+    "titulo": "Effects of exercise training and dietary supplement on fat free mass and bone mass density during weight loss - a systematic review and meta-analysis",
+    "revista": "F1000Res",
+    "ano": "2022",
+    "primeiro_autor": "Roth A",
+    "tipos": [
+     "Meta-Analysis",
+     "Network Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/36071711/"
+   }
+  ]
  }
 ]
