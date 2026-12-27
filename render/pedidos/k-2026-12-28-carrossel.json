@@ -1,0 +1,135 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-28-carrossel",
+ "data": "2026-12-28",
+ "quando": "2026-12-28T12:00:00-03:00",
+ "tema": "Perder a barriga sem perder massa",
+ "funil": "meio",
+ "pauta": "O problema: abdominal todo dia não tira a barriga (gordura localizada)",
+ "persona": "rafael",
+ "palavra_chave": "barriga",
+ "pauta_evidencia": {
+  "objetivo": "BAR",
+  "dia_ciclo": 1,
+  "persona": "rafael",
+  "cena": "Cem abdominais por noite no tapete da sala e a camisa social continua marcando",
+  "erro": "Achar que vai compensar no fim de semana, com treino pesado ou corrida longa",
+  "vilao": "a crença de que treinar a barriga queima a gordura da barriga",
+  "aplicacao": [
+   "Troque metade dos abdominais por força no corpo inteiro",
+   "Faça dois cardios em que conversar fique difícil",
+   "Meça a cintura no mesmo dia da semana"
+  ],
+  "criterio": "cintura descendo a cada duas semanas com a carga do treino mantida",
+  "guia": "Com os alunos, o treino começa pelos exercícios de corpo inteiro e o abdominal fica nos últimos minutos",
+  "pedido": "enviar"
+ },
+ "evidencia": [
+  {
+   "doi": "10.1519/JSC.0b013e31827e8681",
+   "pmid": "23222084",
+   "primeiro_autor": "Ramírez-Campillo R",
+   "ano": 2013,
+   "revista": "J Strength Cond Res",
+   "tipo": "ensaio",
+   "populacao": "11 adultos jovens (7 homens e 4 mulheres) que treinaram só uma perna por 12 semanas",
+   "resultado": "A gordura da perna treinada não mudou de forma significativa; a perda de gordura apareceu nos braços e no tronco.",
+   "trecho": "A significant (p < 0.05) decrease in fat mass was observed in the upper extremities and trunk"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2507949",
+   "pmid": "40405489",
+   "primeiro_autor": "Lafontant K",
+   "ano": 2025,
+   "revista": "J Int Soc Sports Nutr",
+   "tipo": "meta-análise",
+   "populacao": "adultos metabolicamente saudáveis",
+   "resultado": "Aeróbico e treino combinado reduziram mais massa de gordura absoluta que a força sozinha; o percentual de gordura não diferiu entre os tipos de treino.",
+   "trecho": "AT and CT are more effective than RT alone in reducing absolute fat mass"
+  }
+ ],
+ "gatilhos": [
+  "prova",
+  "identificacao"
+ ],
+ "legenda": "Abdominal toda noite e a barriga continua igual? A gordura da barriga sai do corpo todo.\n\nNum estudo de 12 semanas, adultos treinaram só uma perna. A gordura da perna treinada não mudou de forma significativa, e a perda apareceu nos braços e no tronco (Ramírez-Campillo et al., 2013). Uma meta-análise de 2025 mostrou que, em média, aeróbico e treino combinado tiram mais massa de gordura do que a força sozinha.\n\nSe você faz cem abdominais por noite e a camisa continua marcando, o esforço está indo para o lugar que menos responde.\n\nCom meus alunos, o abdominal fica para o fim. O que mexe na barriga é força no corpo inteiro, cardio que cansa de verdade e uma semana que se repete.\n\nQual exercício você mais repete achando que tira barriga? Manda para quem faz abdominal toda noite.\n\nReferências:\nRamírez-Campillo R. et al. J Strength Cond Res, 2013. doi:10.1519/JSC.0b013e31827e8681\nLafontant K. et al. J Int Soc Sports Nutr, 2025. doi:10.1080/15502783.2025.2507949\n\n#gorduraabdominal #emagrecimento #treinodeforca #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Abdominal todo dia **não tira** a sua barriga.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-28/acervo-1.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Cem abdominais por noite e a camisa **continua marcando**.",
+   "texto": "Você termina a série no tapete da sala, sente queimar e vai dormir achando que a barriga diminuiu um pouco. Na semana seguinte, a camisa social aperta no mesmo lugar."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O erro",
+   "titulo": "Queimar a gordura **onde o músculo trabalha**.",
+   "texto": "Você aumenta as séries de abdominal e encurta o treino de pernas para sobrar tempo. Parece lógico treinar a barriga quando o problema é a barriga."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "12",
+   "unidade": "semanas",
+   "titulo": "treinando **uma perna só** não tiraram a gordura dela.",
+   "texto": "Onze jovens adultos treinaram só uma das pernas, três vezes por semana. No fim, a gordura da perna treinada não mudou de forma significativa.",
+   "fonte": "Ramírez-Campillo et al., J Strength Cond Res (2013)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "A gordura saiu **de outro lugar**.",
+   "texto": "No mesmo estudo, a perda de gordura apareceu nos braços e no tronco, longe do músculo treinado. O corpo escolhe de onde tira a gordura, e o treino local não decide isso.",
+   "fonte": "Ramírez-Campillo et al., J Strength Cond Res (2013)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Cardio somado à força tirou **mais gordura**.",
+   "texto": "Uma meta-análise comparou os tipos de treino em adultos saudáveis. Em média, o aeróbico e o treino combinado reduziram mais massa de gordura do que a força sozinha.",
+   "fonte": "Lafontant et al., J Int Soc Sports Nutr (2025)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "Nesta semana",
+   "titulo": "Três trocas para **esta semana**.",
+   "texto": "Troque metade dos abdominais por força no corpo inteiro. Faça dois cardios em que conversar fique difícil. Meça a cintura no mesmo dia da semana, antes do café."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "A cintura desce e a **carga se mantém**.",
+   "texto": "**Esse é o sinal de que a gordura está saindo e o músculo fica.** Confira a cada duas semanas, com a mesma fita e no mesmo horário."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "O abdominal fica **no fim do treino**.",
+   "texto": "Com meus alunos, o treino começa por agachamento, remada e empurrar, que pedem o corpo inteiro. O abdominal entra nos últimos minutos. O que mexe na barriga é a semana toda, com cardio e comida no lugar.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-4.jpg",
+   "foco": "center 35%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Conhece alguém **no tapete** toda noite?",
+   "texto": "A barriga dele sai com a semana inteira de treino. Esse resumo poupa meses de série de abdominal.",
+   "cta": "Manda para quem faz **abdominal** toda noite."
+  }
+ ]
+}

@@ -2671,7 +2671,7 @@
    }
   ],
   "escolhido_em": "2026-12-27T15:11-03:00",
-  "status": "escolhido",
+  "status": "pacote_pronto",
   "modo": "objetivos",
   "persona": "rafael",
   "estudos": [
@@ -2783,6 +2783,24 @@
     ],
     "link": "https://pubmed.ncbi.nlm.nih.gov/36071711/"
    }
-  ]
+  ],
+  "pecas": [
+   "v2-2026-12-28-estatico",
+   "k-2026-12-28-carrossel",
+   "k-2026-12-28-foto",
+   "v2-2026-12-29-estatico",
+   "k-2026-12-29-carrossel",
+   "k-2026-12-29-foto",
+   "v2-2026-12-30-estatico",
+   "k-2026-12-30-carrossel",
+   "k-2026-12-30-meme"
+  ],
+  "estudos_usados": [
+   "23222084",
+   "40405489",
+   "21558571",
+   "29596307"
+  ],
+  "pacote_em": "2026-12-27T15:30-03:00"
  }
 ]

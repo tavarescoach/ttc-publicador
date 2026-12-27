@@ -881,7 +881,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 963.9,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "natureza",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Na água verde-clara entre pedras, óculos escuros, sorrindo; parecida com a foto das 20h de 26/12, não usada no ciclo de 28/12."
  },
  "1NvD0m8hrjTbb1GEnUHU-cL39RRO1ZJvg": {
   "rosto": "frente",
@@ -1353,7 +1359,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 142.8,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "praia",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Na areia com toalha branca na cintura, mãos atrás da cabeça, guarda-sóis ao fundo; parece da mesma sessão da foto de 30/10; foto das 20h de 29/12."
  },
  "1WHAdoxfcKX47BL3OIh1PjSZxo_AGHT3y": {
   "rosto": "frente",
@@ -1861,10 +1873,16 @@
   "dor_movimento": "ok"
  },
  "1R0VMbx8Pt79A3z8ONs_E5ZRxEP1WcrZW": {
-  "rosto": "frente",
+  "rosto": "perfil",
   "largura_px": 1586,
   "nitidez": 927.3,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "surpreso",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Saltando com as pernas abertas diante da Torre Eiffel, jaqueta preta; rosto pequeno; meme de 30/12."
  },
  "1bu_tbGOLAl83fPouAg0P05ZES0Fj7Nsf": {
   "rosto": "frente",
@@ -1894,7 +1912,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 2338.2,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Na neve com jaqueta branca, gorro e óculos de neve, montanhas ao fundo; capa do carrossel de 29/12."
  },
  "11aePMByydPM1l8aezdaBD8SlVVqpy61f": {
   "rosto": "frente",
@@ -2069,7 +2093,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 1146.7,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "viagem",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Altiplano com lago e montanhas, jaqueta caramelo, gorro e óculos espelhados, sorrindo; capa do carrossel de 28/12."
  },
  "1v7WmTrqh30AJso5HoJcAcolgK5aTHtf0": {
   "rosto": "frente",
@@ -2177,7 +2207,13 @@
   "rosto": "frente",
   "largura_px": 1536,
   "nitidez": 481.1,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "rindo",
+  "contexto": "casa",
+  "sem_camisa": false,
+  "aluno": false,
+  "evitar": false,
+  "nota": "Sentado, camiseta preta com estampa de aranha, sorrindo com uma caixa de papelão nas mãos; foto das 20h de 28/12."
  },
  "1Y2b5pkd7XlMkfMI-OxowkdDBLfXKNtI5": {
   "rosto": "frente",
@@ -2379,10 +2415,16 @@
   "dor_movimento": "ok"
  },
  "1qiXzctbsWT05eZlCpDhUgOvqRSKFwPSz": {
-  "rosto": "frente",
+  "rosto": "sem_rosto",
   "largura_px": 1200,
   "nitidez": 806.3,
-  "dor_movimento": "ok"
+  "dor_movimento": "ok",
+  "expressao": "neutro",
+  "contexto": "treino",
+  "sem_camisa": true,
+  "aluno": false,
+  "evitar": true,
+  "nota": "De costas, sem camisa, diante do espelho da academia; sem rosto e pose de exibição. Não usada em 30/12 (meme no lugar)."
  },
  "1sXiNA7EJ4KBePVef-5W40TV1fNeLL_nS": {
   "contexto": "ttc",

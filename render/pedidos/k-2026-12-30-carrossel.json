@@ -1,0 +1,144 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-30-carrossel",
+ "data": "2026-12-30",
+ "quando": "2026-12-30T12:00:00-03:00",
+ "tema": "Perder a barriga sem perder massa",
+ "funil": "fundo",
+ "pauta": "A solução: o plano da semana para perder a barriga sem perder músculo, com agenda de executivo",
+ "persona": "rafael",
+ "palavra_chave": "barriga",
+ "pauta_evidencia": {
+  "objetivo": "BAR",
+  "dia_ciclo": 3,
+  "persona": "rafael",
+  "cena": "Agenda cheia, jantar de trabalho duas vezes por semana e a barriga crescendo devagar desde os 35",
+  "erro": "Começar com tudo na segunda e sumir em 3 semanas",
+  "vilao": "o hábito de treinar só quando sobra tempo",
+  "aplicacao": [
+   "Marque três treinos de força de corpo inteiro na agenda",
+   "Faça dois cardios em que conversar fique difícil",
+   "Corte pouco na comida, com proteína em todas as refeições"
+  ],
+  "criterio": "cintura e carga anotadas a cada duas semanas",
+  "guia": "Avaliação inicial, três treinos que cabem na agenda com versão curta para viagem e reavaliação mensal de cintura e carga",
+  "pedido": "metodo"
+ },
+ "evidencia": [
+  {
+   "doi": "10.1519/JSC.0b013e31827e8681",
+   "pmid": "23222084",
+   "primeiro_autor": "Ramírez-Campillo R",
+   "ano": 2013,
+   "revista": "J Strength Cond Res",
+   "tipo": "ensaio",
+   "populacao": "11 adultos jovens (7 homens e 4 mulheres) que treinaram só uma perna por 12 semanas",
+   "resultado": "A gordura da perna treinada não mudou de forma significativa; a perda de gordura apareceu nos braços e no tronco.",
+   "trecho": "A significant (p < 0.05) decrease in fat mass was observed in the upper extremities and trunk"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2507949",
+   "pmid": "40405489",
+   "primeiro_autor": "Lafontant K",
+   "ano": 2025,
+   "revista": "J Int Soc Sports Nutr",
+   "tipo": "meta-análise",
+   "populacao": "adultos metabolicamente saudáveis",
+   "resultado": "Aeróbico e treino combinado reduziram mais massa de gordura absoluta que a força sozinha; o percentual de gordura não diferiu entre os tipos de treino.",
+   "trecho": "AT and CT are more effective than RT alone in reducing absolute fat mass"
+  },
+  {
+   "doi": "10.3390/nu10040423",
+   "pmid": "29596307",
+   "primeiro_autor": "Sardeli AV",
+   "ano": 2018,
+   "revista": "Nutrients",
+   "tipo": "meta-análise",
+   "populacao": "idosos com obesidade em restrição calórica (6 ensaios randomizados)",
+   "resultado": "O treino de força evitou 93,5% da perda de massa magra causada pela dieta, com perda de gordura parecida.",
+   "trecho": "RT reduced 93.5% of CR-induced LBM loss (0.819 kg [0.364 to 1.273])"
+  }
+ ],
+ "gatilhos": [
+  "autoridade",
+  "empatia"
+ ],
+ "legenda": "Se eu tivesse que perder a barriga hoje, com agenda de executivo, faria só três coisas.\n\nForça três vezes por semana, em horário fixo. Dois cardios que cansam de verdade. E uma dieta com corte pequeno e proteína em todas as refeições.\n\nNada disso é segredo. Treinar só um músculo não tira a gordura de cima dele (Ramírez-Campillo et al., 2013), cardio somado à força tira mais gordura em média (Lafontant et al., 2025) e a força segura o músculo durante a dieta (Sardeli et al., 2018).\n\nPara saber se está funcionando, esquece a balança diária. Cintura a cada duas semanas e carga anotada no treino. Se a agenda muda muito, o plano tem versão curta para viagem.\n\nQual dessas três coisas mais falta na sua semana? Me manda MÉTODO no direct que eu te digo por onde começar na sua rotina.\n\nReferências:\nRamírez-Campillo R. et al. J Strength Cond Res, 2013. doi:10.1519/JSC.0b013e31827e8681\nLafontant K. et al. J Int Soc Sports Nutr, 2025. doi:10.1080/15502783.2025.2507949\nSardeli AV. et al. Nutrients, 2018. doi:10.3390/nu10040423\n\n#gorduraabdominal #emagrecimento #treinodeforca #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "O que eu faria para perder a barriga **sem perder músculo**.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-04/foto-pessoal.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Agenda cheia e a barriga **crescendo devagar**.",
+   "texto": "Você trabalha até tarde, tem jantar de negócios duas vezes por semana e treina quando sobra tempo. A camisa aperta um pouco mais a cada ano."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que você já tentou",
+   "titulo": "Começar com tudo na segunda e **sumir em três semanas**.",
+   "texto": "Você monta o treino perfeito, corta o carboidrato e acorda de madrugada. Na terceira semana uma viagem quebra a rotina e tudo volta ao zero."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Abdominal não tira **a gordura da barriga**.",
+   "texto": "Quem treinou só uma perna perdeu gordura nos braços e no tronco, longe do músculo treinado. A gordura sai do corpo todo, na ordem que o corpo decide.",
+   "fonte": "Ramírez-Campillo et al., J Strength Cond Res (2013)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Cardio somado à força tira **mais gordura**.",
+   "texto": "Em média, o treino combinado reduziu mais massa de gordura do que a força sozinha, em adultos saudáveis. A força continua no plano porque é ela que segura o músculo.",
+   "fonte": "Lafontant et al., J Int Soc Sports Nutr (2025)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Dieta com força **preserva a massa magra**.",
+   "texto": "Em idosos com obesidade, quem fez dieta com treino de força perdeu gordura como quem só fez dieta, e perdeu bem menos músculo no caminho.",
+   "fonte": "Sardeli et al., Nutrients (2018)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O plano da semana",
+   "titulo": "Três treinos fixos e **dois cardios**.",
+   "texto": "Marque três treinos de força de corpo inteiro na agenda, como reunião. Faça dois cardios em que conversar fique difícil. Corte pouco na comida, com proteína em todas as refeições."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "Cintura e carga **anotadas** a cada duas semanas.",
+   "texto": "**A balança diária confunde mais do que ajuda.** Se a cintura desce e a carga se mantém, a gordura está saindo e o músculo fica. Semana de viagem pede o mínimo, com dois treinos curtos."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Avaliação, plano na agenda e **reavaliação**.",
+   "texto": "Primeiro, avalio a composição, as cargas e os horários reais da sua semana. Depois, monto três treinos que cabem na agenda, com versão curta para viagem. A cada mês, reavalio cintura e carga.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-04/acervo-1.jpg",
+   "foco": "center 35%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Quer o plano **da sua semana**?",
+   "texto": "Me conta quantos dias você tem e como está a sua agenda. Eu te digo por onde começar, no TTC, em Copacabana, ou online.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

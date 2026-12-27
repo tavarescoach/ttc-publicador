@@ -1,0 +1,136 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-29-carrossel",
+ "data": "2026-12-29",
+ "quando": "2026-12-29T12:00:00-03:00",
+ "tema": "Perder a barriga sem perder massa",
+ "funil": "meio",
+ "pauta": "A ciência: dieta rápida demais leva o músculo junto; ritmo lento e força preservam a massa magra",
+ "persona": "rafael",
+ "palavra_chave": "dieta",
+ "pauta_evidencia": {
+  "objetivo": "BAR",
+  "dia_ciclo": 2,
+  "persona": "rafael",
+  "cena": "Segunda corta tudo, quinta está sem força no treino e no sábado a fome vence",
+  "erro": "Dieta radical ou jejum por conta própria, seguida de efeito sanfona",
+  "vilao": "a crença de que quanto mais rápido a balança cai, melhor",
+  "aplicacao": [
+   "Corte pouco e mantenha o corte por semanas",
+   "Mantenha os treinos de força pesados",
+   "Pese-se uma vez por semana, sempre no mesmo dia"
+  ],
+  "criterio": "carga dos exercícios principais mantida ou subindo a cada duas semanas",
+  "guia": "Todo aluno registra a carga; se ela cai durante a dieta, o corte diminui e a comida é revista com o nutricionista",
+  "pedido": "salvar"
+ },
+ "evidencia": [
+  {
+   "doi": "10.1123/ijsnem.21.2.97",
+   "pmid": "21558571",
+   "primeiro_autor": "Garthe I",
+   "ano": 2011,
+   "revista": "Int J Sport Nutr Exerc Metab",
+   "tipo": "ensaio randomizado",
+   "populacao": "atletas de elite com 4 treinos de força por semana",
+   "resultado": "Perdendo 0,7% do peso por semana, a massa magra subiu; perdendo 1,4%, ficou igual. Os autores recomendam 0,7% por semana.",
+   "trecho": "a weekly body-weight (BW) loss of 0.7% slow reduction (SR) vs. 1.4% fast reduction (FR)"
+  },
+  {
+   "doi": "10.3390/nu10040423",
+   "pmid": "29596307",
+   "primeiro_autor": "Sardeli AV",
+   "ano": 2018,
+   "revista": "Nutrients",
+   "tipo": "meta-análise",
+   "populacao": "idosos com obesidade em restrição calórica (6 ensaios randomizados)",
+   "resultado": "O treino de força evitou 93,5% da perda de massa magra causada pela dieta, com perda de gordura parecida.",
+   "trecho": "RT reduced 93.5% of CR-induced LBM loss (0.819 kg [0.364 to 1.273])"
+  }
+ ],
+ "gatilhos": [
+  "especificidade",
+  "medo_dor_prazer"
+ ],
+ "legenda": "Dieta radical é o jeito mais rápido de perder o músculo que você levou anos para construir.\n\nNum estudo com atletas de elite que faziam 4 treinos de força por semana, quem perdeu 0,7% do peso por semana ganhou massa magra. Quem perdeu 1,4% ficou com a massa igual, e os autores recomendaram o ritmo lento (Garthe et al., 2011). Numa meta-análise com idosos com obesidade, o treino de força evitou 93,5% da perda de massa magra causada pela dieta (Sardeli et al., 2018).\n\nVocê conhece a cena. Segunda corta tudo, quinta está sem força, sábado desiste.\n\nCom meus alunos, a carga no treino mostra se a dieta está certa. Se ela cai, o corte está grande demais.\n\nJá começou uma dieta assim? Salva para conferir antes da próxima.\n\nReferências:\nGarthe I. et al. Int J Sport Nutr Exerc Metab, 2011. doi:10.1123/ijsnem.21.2.97\nSardeli AV. et al. Nutrients, 2018. doi:10.3390/nu10040423\n\n#emagrecimento #dieta #treinodeforca #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Dieta rápida demais **leva seu músculo** junto.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-28/acervo-4.jpg",
+   "foco": "center 30%"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Segunda você corta tudo. Quinta está **sem força**.",
+   "texto": "Café preto, salada no almoço e quase nada à noite. No treino de quinta a carga de sempre parece o dobro, e no sábado a fome vence a vontade."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O erro",
+   "titulo": "Achar que quanto mais rápido a balança cai, **melhor**.",
+   "texto": "Você mede a dieta pelo número da manhã. Se caiu muito, comemora. Só que a balança não separa a gordura do músculo que foi embora junto."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "0,7%",
+   "unidade": "por semana",
+   "titulo": "foi o ritmo que **preservou a massa magra**.",
+   "texto": "Atletas de elite com 4 treinos de força por semana emagreceram em dois ritmos, 0,7% ou 1,4% do peso por semana. No grupo lento a massa magra subiu. No rápido, ficou igual.",
+   "fonte": "Garthe et al., Int J Sport Nutr Exerc Metab (2011)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Os autores recomendaram **o ritmo lento**.",
+   "texto": "Para quem quer manter massa magra e força, a orientação do estudo foi mirar a perda de 0,7% do peso por semana. Eram atletas jovens, então use como referência, nunca como meta fixa.",
+   "fonte": "Garthe et al., Int J Sport Nutr Exerc Metab (2011)"
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "93,5%",
+   "titulo": "da perda de massa magra da dieta **foi evitada** com força.",
+   "texto": "Uma meta-análise com idosos com obesidade comparou dieta sozinha com dieta e treino de força. A gordura caiu de forma parecida nos dois grupos, e a força segurou o músculo.",
+   "fonte": "Sardeli et al., Nutrients (2018)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "Nesta semana",
+   "titulo": "Três ajustes para **esta semana**.",
+   "texto": "Corte pouco e mantenha o corte por semanas. Mantenha os treinos de força pesados, sem trocar tudo por cardio. Pese-se uma vez por semana, sempre no mesmo dia."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "Se a carga cai, o corte **está grande demais**.",
+   "texto": "**A força no treino é o termômetro da dieta.** Olhe a carga dos exercícios principais a cada duas semanas. Mantida ou subindo, o ritmo está bom."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "A carga é o **termômetro** da dieta.",
+   "texto": "Todo aluno registra a carga em cada treino. Se ela cai durante a dieta, a gente reduz o corte e revê a comida com o nutricionista. Emagrecer devagar deixa o músculo no lugar.",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-21/acervo-4.jpg",
+   "foco": "center 40%"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Antes da próxima dieta, **confere isto**.",
+   "texto": "Ritmo lento, força mantida e balança uma vez por semana. Três sinais para conferir antes de começar o corte.",
+   "cta": "Salva para a sua **próxima dieta**."
+  }
+ ]
+}
