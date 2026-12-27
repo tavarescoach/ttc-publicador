@@ -58,8 +58,8 @@
    "tipo": "capa",
    "fundo": "marinho",
    "titulo": "Dieta rápida demais **leva seu músculo** junto.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-28/acervo-4.jpg",
-   "foco": "center 30%"
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-4.jpg",
+   "foco": "center 25%"
   },
   {
    "tipo": "texto_foto",
@@ -80,8 +80,8 @@
    "fundo": "preto",
    "rotulo": "O que a ciência mostra",
    "numero": "0,7%",
-   "unidade": "por semana",
-   "titulo": "foi o ritmo que **preservou a massa magra**.",
+   "unidade": "",
+   "titulo": "do peso por semana foi o ritmo que **preservou a massa magra**.",
    "texto": "Atletas de elite com 4 treinos de força por semana emagreceram em dois ritmos, 0,7% ou 1,4% do peso por semana. No grupo lento a massa magra subiu. No rápido, ficou igual.",
    "fonte": "Garthe et al., Int J Sport Nutr Exerc Metab (2011)"
   },
@@ -94,11 +94,10 @@
    "fonte": "Garthe et al., Int J Sport Nutr Exerc Metab (2011)"
   },
   {
-   "tipo": "numero",
+   "tipo": "texto_foto",
    "fundo": "preto",
    "rotulo": "O que a ciência mostra",
-   "numero": "93,5%",
-   "titulo": "da perda de massa magra da dieta **foi evitada** com força.",
+   "titulo": "A força evitou **93,5%** da perda de músculo da dieta.",
    "texto": "Uma meta-análise com idosos com obesidade comparou dieta sozinha com dieta e treino de força. A gordura caiu de forma parecida nos dois grupos, e a força segurou o músculo.",
    "fonte": "Sardeli et al., Nutrients (2018)"
   },
