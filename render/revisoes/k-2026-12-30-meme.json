@@ -1,13 +1,16 @@
 {
  "id": "k-2026-12-30-meme",
  "data": "2026-12-30",
- "fotos": [],
- "decisao": "precisa",
- "problemas": [
-  "A foto do slide 1 não baixou."
+ "fotos": [
+  {
+   "slide": 1,
+   "hash": "f86b7df4838e8dc3"
+  }
  ],
+ "decisao": "agendado",
+ "problemas": [],
  "atencao": [],
  "avisos": [],
  "quando": "2026-12-30T23:00:00+00:00",
- "revisado_em": "2026-12-27T15:32-03:00"
+ "revisado_em": "2026-12-27T15:34-03:00"
 }
