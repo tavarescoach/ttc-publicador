@@ -4,19 +4,22 @@
  "fotos": [
   {
    "slide": 1,
-   "hash": "008830e1696b6660"
+   "hash": "d79395ad87a787ab"
   },
   {
    "slide": 9,
-   "hash": "0b13392979514b2b"
+   "hash": "34303031e6c4f0bc"
   }
  ],
- "decisao": "agendado",
- "problemas": [],
+ "decisao": "precisa",
+ "problemas": [
+  "Slide 9: foto já usada em v2-2026-12-20-estatico. Troque por outra foto da pessoa ou do acervo.",
+  "Slide 9: a mesma imagem já saiu em v2-2026-12-20-estatico. Troque por outra foto."
+ ],
  "atencao": [],
  "avisos": [
   "Estudo 10.3390/nu10040423: não deu para ler o resumo agora (HTTP Error 429: Too Many Requests)."
  ],
- "quando": "2026-12-29T12:00:00-03:00",
- "revisado_em": "2026-12-27T15:32-03:00"
+ "quando": "2026-12-29T15:00:00+00:00",
+ "revisado_em": "2026-12-28T20:58-03:00"
 }
