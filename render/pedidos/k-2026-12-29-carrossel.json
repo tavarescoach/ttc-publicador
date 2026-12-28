@@ -58,8 +58,12 @@
    "tipo": "capa",
    "fundo": "marinho",
    "titulo": "Dieta rápida demais **leva seu músculo** junto.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-01/acervo-4.jpg",
-   "foco": "center 25%"
+   "foto": "https://images.unsplash.com/photo-1606335542817-8ac3209c8be9?w=2160&q=85&fm=jpg",
+   "foco": "60% 35%",
+   "banco": "unsplash",
+   "pagina_origem": "https://unsplash.com/photos/man-in-black-shorts-and-green-nike-basketball-shoes-doing-exercise-AtdV93HiBYg",
+   "foto_brief": "Músculo em esforço: homem forte treinando em academia.",
+   "foto_motivo": "Barra fixa com braços e abdômen em esforço: mostra o músculo que a dieta rápida leva embora. Antes: Luan na neve de snowboard."
   },
   {
    "tipo": "texto_foto",
@@ -121,8 +125,9 @@
    "rotulo": "O que eu faço com meus alunos",
    "titulo": "A carga é o **termômetro** da dieta.",
    "texto": "Todo aluno registra a carga em cada treino. Se ela cai durante a dieta, a gente reduz o corte e revê a comida com o nutricionista. Emagrecer devagar deixa o músculo no lugar.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-21/acervo-4.jpg",
-   "foco": "center 40%"
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-11-03/foto-pessoal.jpg",
+   "foco": "center 30%",
+   "foto_motivo": "Luan suado depois do treino: liga o slide 'com meus alunos' ao treino. Antes: Luan passeando em Lisboa."
   },
   {
    "tipo": "cta",

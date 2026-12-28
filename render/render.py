@@ -132,7 +132,7 @@ def main():
     if v2:
         estatico = True
         slides = p["slides"] = [{
-            "tipo": "estatico_v2", "etiqueta": ETIQUETAS.get(p.get("funcao"), ""),
+            "tipo": "estatico_v2", "etiqueta": (p.get("etiqueta") or p.get("palavra_chave") or ETIQUETAS.get(p.get("funcao"), "")).upper(),  # Direção de Arte v1: palavra do tema, não a função
             "linhas_brancas": p.get("frase_branca") or "", "linha_vermelha": p.get("frase_vermelha") or "",
             # titulo: a frase inteira, para a revisão ler o gancho de uma vez
             "titulo": " ".join(x for x in (p.get("frase_branca"), p.get("frase_vermelha")) if x).replace("\n", " "),

@@ -1,5 +1,8 @@
 # Stories do @tavarescoach — como planejar e entregar
 
+> **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
+
+
 > **Vale primeiro (25/12/2026): STORY ÚNICO (v4).** Substitui o arco de 5 telas do bloco v3 abaixo. O resto do v3 (visual, foto do assunto, banco de fotos, palavra do dia) continua valendo.
 >
 > **Por quê:** o arco de 5 telas dividia uma ideia em pedaços; nenhuma tela valia a parada sozinha e o público (e o próprio Luan) passava sem ler.

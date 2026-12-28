@@ -1,5 +1,8 @@
 # Diretrizes de conteúdo v2 (decididas pelo Luan em 02/11/2026)
 
+> **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
+
+
 Valem para toda sessão que escolhe notícia, escreve ou monta arte do @tavarescoach (Radar, Estúdio, Pacote do ciclo).
 Onde conflitarem com `marca.md`, `carrossel.md`, `ciclo.md` ou a skill `copy-social-ttc`, valem estas.
 Cópia no Project: `claude/diretrizes-conteudo-v2.md`.

@@ -1,5 +1,8 @@
 # Direção de criação — Carrossel "decodificado" com identidade LT
 
+> **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
+
+
 Padrão aprovado pelo Luan em 17/10/2026: ESTRUTURA e ESTÉTICA do estudo dos carrosséis do @brandsdecoded__
 (skill "carrossel-decodificado-ttc", modelo Canva DAHYRWWZ43I) com a IDENTIDADE LT (logo LT, fundo escuro,
 vermelho só no detalhe, CTA "MÉTODO"). Nunca copiar logo, nome, frases ou layout de outra marca.

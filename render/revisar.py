@@ -379,6 +379,7 @@ FORMATOS_SEM_CARROSSEL = {"foto", "meme", "reels", "estatico", "estatico_v2", "d
 HORA_ESTATICO = 7  # 09h e 11h: mediana 82 de alcance (auditoria de 05/12/2026)
 HORA_NOITE = 18  # carrossel a partir daqui é o "carrossel da noite", fora da grade desde 05/12/2026
 CONVITE_SECO = re.compile(r"^(?:e\s+)?(?:me\s+)?manda\s+\S+\s+no\s+direct[.!]?$", re.I)
+FOTO_BANCO = re.compile(r"^https://images\.(?:unsplash|pexels)\.com/")  # Direção de Arte v1 (28/12/2026)
 FOTO_LUAN = re.compile(r"(?:^drive:[\w-]+$|/midia/\d{4}-\d{2}-\d{2}/(?:acervo-\d+|foto-pessoal)\.jpg$)")
 ID_CARROSSEL_CICLO = re.compile(r"^k-\d{4}-\d{2}-\d{2}-carrossel$")
 
@@ -422,7 +423,10 @@ def revisar_auditoria_1205(p, legenda, q):
     # 1. estático com o Luan, às 07h
     if formato == "estatico_v2":
         foto = str(p.get("foto") or "")
-        if foto and not FOTO_LUAN.search(foto):
+        if foto and FOTO_BANCO.search(foto):
+            if not (p.get("foto_brief") and p.get("foto_motivo")):
+                out.append("Estático com foto de banco sem `foto_brief` e `foto_motivo` (diretrizes/arte.md).")
+        elif foto and not FOTO_LUAN.search(foto):
             out.append("Estático sem foto do Luan: use uma foto do acervo dele com o rosto visível "
                        "(midia/<dia>/acervo-N.jpg, foto-pessoal.jpg ou drive:<id>), nunca foto de banco.")
         elif foto:

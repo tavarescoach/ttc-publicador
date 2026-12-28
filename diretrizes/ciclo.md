@@ -1,5 +1,8 @@
 # Ciclo temático de 3 dias (especificação aprovada em 24/10/2026)
 
+> **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
+
+
 ## Decisões do Luan (25/12/2026): Linha Editorial v4 (valem sobre o resto deste arquivo)
 - Desde o ciclo de 28/12/2026 o tema do ciclo é um **objetivo do público** (`diretrizes/temas.md`), escolhido por
   rodízio em `ciclo/escolher.py` (`"modo": "objetivos"` em `ciclo/config.json`). A pontuação por notícias da seção 1

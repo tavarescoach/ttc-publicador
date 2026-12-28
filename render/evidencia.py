@@ -317,7 +317,8 @@ def revisar_evidencia(p, conferir=conferir_estudo):
     if capa.get("pessoa") or capa.get("foto_reproducao") or p.get("pessoa"):
         problemas.append("Formato Evidência não usa famoso: tire `pessoa`/`foto_reproducao` da capa e use foto do Luan.")
     foto = str(capa.get("foto_url") or capa.get("foto") or "")
-    if capa.get("tipo") == "capa" and not (MIDIA in foto or foto.startswith("drive:")):
+    banco = foto.startswith(("https://images.unsplash.com/", "https://images.pexels.com/")) and capa.get("foto_motivo")
+    if capa.get("tipo") == "capa" and not (MIDIA in foto or foto.startswith("drive:") or banco):  # banco: diretrizes/arte.md
         problemas.append("Capa do Formato Evidência sem foto do Luan do acervo (URL do bucket `midia` ou drive:<id>).")
 
     # o leitor entra no slide 2; slide 9 = o que eu faço, com o Luan

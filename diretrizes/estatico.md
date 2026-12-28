@@ -1,5 +1,8 @@
 # Estático v2: publicação de valor individual (26/11/2026)
 
+> **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
+
+
 Decisão do Luan em 26/11/2026. Substitui o "estático das 7h com foto do famoso como gancho do carrossel".
 Doc completo (com o banco de frases) no Project: `claude/estatico-v2.md`.
 
