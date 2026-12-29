@@ -1,37 +1,48 @@
 {
- "atualizado_em": "2026-12-28T14:32:40-03:00",
+ "atualizado_em": "2026-12-29T14:29:40-03:00",
  "em_alta": [
   {
    "assunto": "alcool-beber-menos",
    "tema": "saude",
-   "canais": 6,
+   "canais": 4,
    "nota_max": 82,
    "titulos": [
     "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
     "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
-    "Ressaca ou intolerância ao álcool? Saiba como diferenciar"
+    "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care"
    ]
   },
   {
    "assunto": "onda-calor-saude",
    "tema": "saude",
-   "canais": 5,
+   "canais": 4,
    "nota_max": 70,
    "titulos": [
     "Por que o calor rouba horas de sono – e como dormir melhor em dias quentes",
-    "Como ondas de calor podem afetar o sono e a saúde",
-    "Calor perto de 40 ºC: hidratação e sombra ajudam a reduzir riscos ao corpo"
+    "Calor perto de 40 ºC: hidratação e sombra ajudam a reduzir riscos ao corpo",
+    "Por que o calor aumenta o estresse? A resposta vai além do desconforto térmico"
    ]
   },
   {
-   "assunto": "trump-lei-chips-ia",
-   "tema": "tecnologia",
+   "assunto": "glp1-massa-nutrientes",
+   "tema": "saude",
    "canais": 3,
-   "nota_max": 5,
+   "nota_max": 74,
    "titulos": [
-    "Trump will not sign China AI chip bill but will let it become law",
-    "Trump says he will not veto bill to toughen controls on AI chip exports",
-    "Soja Cai após Trump Alertar Que Lei sobre Chips Prejudicaria Relações entre EUA e China"
+    "Dose de caneta que tira tanta fome que treino e proteína desandam",
+    "Usar canetas para emagrecer pode levar à falta de nutrientes?",
+    "After Losing 110 lbs via a GLP-1, Camryn Manheim Says: ‘I’m Still a Fat Girl at Heart’ (Exclusive)"
+   ]
+  },
+  {
+   "assunto": "coracao-festas",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 70,
+   "titulos": [
+    "Síndrome do coração de festa: excesso de álcool aumenta risco de arritmia",
+    "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
+    "Be vigilant for end-of-year heart attack spike, NHS warns"
    ]
   }
  ],
@@ -58,6 +69,13 @@
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
   },
   {
+   "titulo": "MC Carol comemora avanço na autoestima após perder mais de 65 kg: 'Grande vitória'",
+   "canal": "Globo",
+   "assunto": "mc-carol-autoestima",
+   "nota": 80,
+   "gancho": "MC Carol mostrou os braços no palco pela primeira vez. E você?"
+  },
+  {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
    "canal": "Sua referência",
    "assunto": "frio-calor-recuperacao",
@@ -79,11 +97,11 @@
    "gancho": "A meta-análise mais recente sobre séries por semana cabe em um gráfico."
   },
   {
-   "titulo": "\"Tenho hérnia, vou esperar a dor passar\": o que a evidência diz",
-   "canal": "Instagram",
-   "assunto": "dor-hernia-treino-forca",
-   "nota": 80,
-   "gancho": "Tenho hérnia. Vou esperar a dor passar. Quantas vezes você já disse isso?"
+   "titulo": "Retrospectiva 2026: as transformações dos famosos que deram o que falar; confira!",
+   "canal": "Globo",
+   "assunto": "transformacoes-famosos-2026",
+   "nota": 78,
+   "gancho": "2026 dos famosos: 131 kg a menos, bisturi aos 60. E o seu?"
   },
   {
    "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
@@ -91,13 +109,6 @@
    "assunto": "exercicio-dieta-longevidade",
    "nota": 76,
    "gancho": "Você cuida do prato e falta no treino? Olha essa conta."
-  },
-  {
-   "titulo": "Quem tem a pegada mais forte? Desafio de força na mão",
-   "canal": "Instagram",
-   "assunto": "sono-forca-muscular",
-   "nota": 76,
-   "gancho": "Quem segura mais tempo na barra: você ou seu sócio?"
   },
   {
    "titulo": "Mulher de 73 anos levanta 107 kg no levantamento terra",
