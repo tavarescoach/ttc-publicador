@@ -2802,5 +2802,177 @@
    "29596307"
   ],
   "pacote_em": "2026-12-27T15:30-03:00"
+ },
+ {
+  "id": "c-2026-12-31",
+  "inicio": "2026-12-31",
+  "fim": "2027-01-02",
+  "tema": "Sair do platô",
+  "sigla": "PLA",
+  "excluidos": [
+   "FOR",
+   "BAR"
+  ],
+  "regra": "rodízio: fora os objetivos dos últimos 4 ciclos; persona da vez: thiago; usado há mais tempo; confere com o calendário editorial",
+  "fotos": [
+   {
+    "dia": "2026-12-31",
+    "quando": "2026-12-31T20:00:00-03:00",
+    "arquivo": "2026-12-31/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2026-12-31.jpg",
+    "drive_id": "1IA5NRfvXZ4mYeU-xkGMZFqrp0H3cu7mu",
+    "nome": "IMG_4635.JPEG"
+   },
+   {
+    "dia": "2027-01-01",
+    "quando": "2027-01-01T20:00:00-03:00",
+    "arquivo": "2027-01-01/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2027-01-01.jpg",
+    "drive_id": "1kWIShmWR7sas8vkdSllwUJWFHRPStGAx",
+    "nome": "IMG_0729.JPEG"
+   },
+   {
+    "dia": "2027-01-02",
+    "quando": "2027-01-02T20:00:00-03:00",
+    "arquivo": "2027-01-02/foto-pessoal.jpg",
+    "previa": "ciclos/fotos/2027-01-02.jpg",
+    "drive_id": "1kTVs9e3BWISnng1vSQBRZxaLiqIs0ZtU",
+    "nome": "IMG_0747.JPEG"
+   }
+  ],
+  "acervo": [
+   {
+    "arquivo": "2026-12-31/acervo-1.jpg",
+    "previa": "ciclos/fotos/2026-12-31-acervo-1.jpg",
+    "drive_id": "1i66yFVpSoKe0Wd_H_kDHyfQJifWZnS1V",
+    "nome": "IMG_0586.JPEG"
+   },
+   {
+    "arquivo": "2026-12-31/acervo-2.jpg",
+    "previa": "ciclos/fotos/2026-12-31-acervo-2.jpg",
+    "drive_id": "1wJCv4U_fNMnKpnkSigxmSUQzkZgNOSXm",
+    "nome": "IMG_8472.JPEG"
+   },
+   {
+    "arquivo": "2026-12-31/acervo-3.jpg",
+    "previa": "ciclos/fotos/2026-12-31-acervo-3.jpg",
+    "drive_id": "1tpwP_SWqRz84iRphDgEMGbnXepPqKnQ6",
+    "nome": "IMG_3923.JPEG"
+   },
+   {
+    "arquivo": "2026-12-31/acervo-4.jpg",
+    "previa": "ciclos/fotos/2026-12-31-acervo-4.jpg",
+    "drive_id": "1FyFWG7R-uFbs9oG47HfdoWjCLepkVxpI",
+    "nome": "IMG_0004.JPEG"
+   }
+  ],
+  "escolhido_em": "2026-12-30T15:11-03:00",
+  "status": "escolhido",
+  "modo": "objetivos",
+  "persona": "thiago",
+  "estudos": [
+   {
+    "pmid": "30153194",
+    "doi": "10.1249/MSS.0000000000001764",
+    "titulo": "Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men",
+    "revista": "Med Sci Sports Exerc",
+    "ano": "2019",
+    "primeiro_autor": "Schoenfeld BJ",
+    "tipos": [
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/30153194/"
+   },
+   {
+    "pmid": "33497853",
+    "doi": "10.1016/j.jshs.2021.01.007",
+    "titulo": "Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis",
+    "revista": "J Sport Health Sci",
+    "ano": "2022",
+    "primeiro_autor": "Grgic J",
+    "tipos": [
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/33497853/"
+   },
+   {
+    "pmid": "38286426",
+    "doi": "10.1055/a-2256-5857",
+    "titulo": "Effects of Resistance Training Overload Progression Protocols on Strength and Muscle Mass",
+    "revista": "Int J Sports Med",
+    "ano": "2024",
+    "primeiro_autor": "Chaves TS",
+    "tipos": [
+     "Randomized Controlled Trial"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/38286426/"
+   },
+   {
+    "pmid": "27433992",
+    "doi": "10.1080/02640414.2016.1210197",
+    "titulo": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis",
+    "revista": "J Sports Sci",
+    "ano": "2017",
+    "primeiro_autor": "Schoenfeld BJ",
+    "tipos": [
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+   },
+   {
+    "pmid": "37385345",
+    "doi": "10.1016/j.jshs.2023.06.005",
+    "titulo": "The influence of resistance exercise training prescription variables on skeletal muscle mass, strength, and physical function in healthy adults: An umbrella review",
+    "revista": "J Sport Health Sci",
+    "ano": "2024",
+    "primeiro_autor": "Mcleod JC",
+    "tipos": [
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/37385345/"
+   },
+   {
+    "pmid": "39074168",
+    "doi": "10.1519/JSC.0000000000004862",
+    "titulo": "The Effect of Creatine Supplementation on Resistance Training-Based Changes to Body Composition: A Systematic Review and Meta-analysis",
+    "revista": "J Strength Cond Res",
+    "ano": "2024",
+    "primeiro_autor": "Desai I",
+    "tipos": [
+     "Systematic Review",
+     "Meta-Analysis"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/39074168/"
+   },
+   {
+    "pmid": "35044672",
+    "doi": "10.1007/s40279-021-01636-1",
+    "titulo": "Effects of Periodization on Strength and Muscle Hypertrophy in Volume-Equated Resistance Training Programs: A Systematic Review and Meta-analysis",
+    "revista": "Sports Med",
+    "ano": "2022",
+    "primeiro_autor": "Moesgaard L",
+    "tipos": [
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/35044672/"
+   },
+   {
+    "pmid": "39405023",
+    "doi": "10.1007/s40279-024-02123-z",
+    "titulo": "Effects of Resistance Training Volume on Physical Function, Lean Body Mass and Lower-Body Muscle Hypertrophy and Strength in Older Adults: A Systematic Review and Network Meta-analysis of 151 Randomised Trials",
+    "revista": "Sports Med",
+    "ano": "2025",
+    "primeiro_autor": "Radaelli R",
+    "tipos": [
+     "Systematic Review",
+     "Network Meta-Analysis"
+    ],
+    "link": "https://pubmed.ncbi.nlm.nih.gov/39405023/"
+   }
+  ]
  }
 ]
