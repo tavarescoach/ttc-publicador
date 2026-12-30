@@ -40,13 +40,13 @@ A foto precisa acertar a emoção e mais uma das outras duas. Se não acertar, t
 
 ## 4. Cota: foto própria × banco
 - **Meta da semana no feed: 60% foto do Luan, 40% banco** (até 8 das 21 peças).
-- Sempre foto do Luan: foto pessoal das 20h, meme, slide "o que eu faço com meus alunos" e Dor → Movimento.
+- Sempre foto do Luan: foto pessoal das 20h, meme e Dor → Movimento. No slide "o que eu faço com meus alunos", foto do Luan de treino ou TTC; sem ela, banco só de objeto (6.1).
 - Estático e capa de carrossel: vence a foto que cumpre as três checagens. Primeiro o acervo; se nenhuma foto dele passar, use banco.
 - Nunca as duas peças da manhã e do meio-dia com banco no mesmo dia, a menos que o acervo não tenha nada coerente para o tema.
 
 ## 5. O que fica proibido
 - Foto de viagem, neve, deserto, monumento, casaco ou pôr do sol fora das 20h (a não ser que o tema seja viagem).
-- Sorriso em dor, erro ou crença.
+- Sorriso em dor, erro, crença ou objeção.
 - Banco que finge ser o Luan, o TTC ou um aluno.
 - Banco com marca ou logo visível, corpo irreal de "fitspo", pose sensual, ou mulher como enfeite (o público principal é Rafael e Thiago).
 - Banco de Unsplash+ (`plus.unsplash.com`): é pago. Só fotos gratuitas de `images.unsplash.com` ou `images.pexels.com`.
