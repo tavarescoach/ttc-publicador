@@ -327,7 +327,8 @@ def revisar_evidencia(p, conferir=conferir_estudo):
     if len(slides) >= 9:
         s9 = slides[8]
         f9 = str(s9.get("foto_url") or s9.get("foto") or "")
-        if s9.get("tipo") != "texto_foto" or MIDIA not in f9:
+        objeto_banco = f9.startswith(("https://images.unsplash.com/", "https://images.pexels.com/")) and s9.get("foto_motivo")
+        if s9.get("tipo") != "texto_foto" or not (MIDIA in f9 or objeto_banco):  # banco só de objeto, sem pessoa (diretrizes/arte.md)
             problemas.append("Slide 9 (o que eu faço com meus alunos) precisa ser `texto_foto` com foto do Luan do acervo.")
     return problemas, avisos
 

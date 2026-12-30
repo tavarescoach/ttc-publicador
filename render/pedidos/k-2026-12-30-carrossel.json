@@ -69,8 +69,12 @@
    "tipo": "capa",
    "fundo": "marinho",
    "titulo": "O que eu faria para perder a barriga **sem perder músculo**.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-04/foto-pessoal.jpg",
-   "foco": "center 30%"
+   "foto": "https://images.pexels.com/photos/35306856/pexels-photo-35306856.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 40%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/close-up-of-barbell-on-gym-floor-35306856/",
+   "foto_brief": "Treino de força: barra e anilha em academia escura.",
+   "foto_motivo": "Barra carregada no chão escuro: a força que segura o músculo enquanto a barriga sai. Antes: Luan numa rua da França."
   },
   {
    "tipo": "texto_foto",
@@ -130,8 +134,12 @@
    "rotulo": "O que eu faço com meus alunos",
    "titulo": "Avaliação, plano na agenda e **reavaliação**.",
    "texto": "Primeiro, avalio a composição, as cargas e os horários reais da sua semana. Depois, monto três treinos que cabem na agenda, com versão curta para viagem. A cada mês, reavalio cintura e carga.",
-   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-04/acervo-1.jpg",
-   "foco": "center 35%"
+   "foto": "https://images.pexels.com/photos/8154264/pexels-photo-8154264.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 35%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/a-dumbbell-and-clipboard-8154264/",
+   "foto_brief": "Plano de treino: prancheta e halter, sem pessoa.",
+   "foto_motivo": "Prancheta com halter: avaliação e plano na agenda, sem fingir que é aluno. Antes: Luan de jaqueta no Atacama."
   },
   {
    "tipo": "cta",

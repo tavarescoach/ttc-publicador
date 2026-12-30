@@ -1,0 +1,128 @@
+{
+ "_doc": "Fotos de banco já conferidas (gratuitas, sem marca visível). Use antes de buscar outra. Não repita a mesma em 30 dias (veja 'usada_em'). Regras: diretrizes/arte.md.",
+ "fotos": [
+  {
+   "url": "https://images.pexels.com/photos/34341284/pexels-photo-34341284.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/elegant-green-watch-on-businessman-s-wrist-34341284/",
+   "descricao": "Pulso de terno olhando relógio, fundo escuro, sem rosto",
+   "objetivos": [
+    "AGD"
+   ],
+   "funcoes": [
+    "objecao",
+    "dor"
+   ],
+   "usada_em": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/35306856/pexels-photo-35306856.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/close-up-of-barbell-on-gym-floor-35306856/",
+   "descricao": "Barra com anilha no chão de academia escura",
+   "objetivos": [
+    "CAR",
+    "PLA",
+    "BAR"
+   ],
+   "funcoes": [
+    "valor",
+    "crenca"
+   ],
+   "usada_em": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/8154264/pexels-photo-8154264.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/a-dumbbell-and-clipboard-8154264/",
+   "descricao": "Prancheta em branco e halter, sem pessoa (serve para 'o que eu faço')",
+   "objetivos": [
+    "todos"
+   ],
+   "funcoes": [
+    "valor",
+    "objecao"
+   ],
+   "usada_em": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/14623701/pexels-photo-14623701.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/shirtless-man-sitting-on-bench-at-gym-14623701/",
+   "descricao": "Homem exausto sentado no banco da academia, toalha no pescoço, cabeça baixa",
+   "objetivos": [
+    "PLA",
+    "ENE",
+    "BAR"
+   ],
+   "funcoes": [
+    "dor",
+    "erro"
+   ],
+   "usada_em": []
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1634463278803-f9f71890e67d?w=2160&q=85&fm=jpg",
+   "pagina": "https://unsplash.com/photos/a-man-holding-his-stomach-with-his-hands-J6g_szOtMF4",
+   "descricao": "Mãos apertando a barriga, camiseta verde-água",
+   "objetivos": [
+    "BAR"
+   ],
+   "funcoes": [
+    "dor",
+    "erro",
+    "crenca"
+   ],
+   "usada_em": [
+    "2026-12-29"
+   ]
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1739430548261-ccb06b55501c?w=2160&q=85&fm=jpg",
+   "pagina": "https://unsplash.com/photos/a-man-sitting-on-the-ground-in-a-gym-7a2ep_yk4Oo",
+   "descricao": "Homem fazendo abdominal com anilha em academia escura",
+   "objetivos": [
+    "BAR"
+   ],
+   "funcoes": [
+    "erro",
+    "crenca"
+   ],
+   "usada_em": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1606335542817-8ac3209c8be9?w=2160&q=85&fm=jpg",
+   "pagina": "https://unsplash.com/photos/man-in-black-shorts-and-green-nike-basketball-shoes-doing-exercise-AtdV93HiBYg",
+   "descricao": "Homem na barra fixa, braços e abdômen em esforço",
+   "objetivos": [
+    "CAR",
+    "BAR"
+   ],
+   "funcoes": [
+    "valor",
+    "crenca"
+   ],
+   "usada_em": [
+    "2026-12-29"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/31501097/pexels-photo-31501097.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/elegant-man-checking-time-on-wristwatch-31501097/",
+   "descricao": "Homem de terno olhando o relógio, fundo escuro, rosto sério",
+   "objetivos": [
+    "AGD",
+    "ENE"
+   ],
+   "funcoes": [
+    "objecao",
+    "dor"
+   ],
+   "usada_em": []
+  }
+ ]
+}

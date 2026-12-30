@@ -317,6 +317,13 @@ def revisar(p, cortes=None, fotos_falharam=None, agora=None, hashes=None, checag
                 problemas.append("Capa sem foto: a capa precisa de rosto (famoso, Luan ou aluno autorizado).")
             elif not banco:
                 problemas += _licenca_foto(capa, "da capa")
+        # Direção de Arte v1: capa e slide "o que eu faço" coerentes com a frase
+        if capa:
+            pa, aa = revisar_arte(capa.get("foto_url") or capa.get("foto"), "da capa", None, capa.get("foto_motivo"))
+            problemas += pa; avisos += aa
+        if len(slides) >= 9 and slides[8].get("tipo") == "texto_foto":
+            pa, aa = revisar_arte(slides[8].get("foto_url") or slides[8].get("foto"), "do slide 9", None, slides[8].get("foto_motivo"))
+            problemas += pa; avisos += aa
         # slide "o que eu faço" com foto do Luan (diretrizes/carrossel.md v2)
         if not any(MIDIA in (s.get("foto_url") or s.get("foto") or "") for s in slides):
             avisos.append("Sem foto do Luan do acervo (slide \"o que eu faço\").")
@@ -470,6 +477,34 @@ REFERENCIA_OUTRO_POST = r"\bveja\b|\bàs 1\dh|\bno próximo post\b|\bcontinua (?
 PRAZO = r"\b\d+\s*(?:dias?|semanas?|meses|m[eê]s)\b"
 
 
+# Direção de Arte v1 (diretrizes/arte.md, 28/12/2026; checagem automática desde 29/12/2026)
+CONTEXTO_FERIAS = {"praia", "viagem", "natureza", "evento", "restaurante"}
+EXPRESSAO_ALEGRE = {"rindo", "sorrindo"}
+FUNCAO_TENSA = {"dor", "erro", "crenca", "objecao"}
+
+
+def revisar_arte(foto, onde, funcao=None, motivo=None):
+    """Foto coerente com a frase: nada de viagem/praia fora das 20h, nada de sorriso em dor/erro/crença/objeção,
+    e toda foto de banco com foto_motivo. Devolve (problemas, avisos)."""
+    out, av = [], []
+    foto = str(foto or "")
+    if not foto:
+        return out, av
+    if FOTO_BANCO.search(foto):
+        if not motivo:
+            out.append(f"Foto de banco {onde} sem `foto_motivo` (diretrizes/arte.md).")
+        return out, av
+    tg = _tags_da_foto(foto)
+    if not tg or not tg.get("contexto"):
+        av.append(f"Foto {onde} sem etiqueta de contexto no acervo: confira se combina com a frase (diretrizes/arte.md).")
+        return out, av
+    if tg.get("contexto") in CONTEXTO_FERIAS:
+        out.append(f"Foto {onde} é de {tg['contexto']} ({tg.get('nota', '')[:60]}): fora das 20h, use foto de treino, TTC, rotina ou banco coerente (diretrizes/arte.md).")
+    if funcao in FUNCAO_TENSA and tg.get("expressao") in EXPRESSAO_ALEGRE:
+        out.append(f"Foto {onde} com o Luan {tg['expressao']} num post de {funcao}: a emoção da foto precisa ser a da frase (diretrizes/arte.md).")
+    return out, av
+
+
 def revisar_estatico_v2(p, legenda):
     """Estático v2 (diretrizes/estatico.md, 26/11/2026): uma ideia completa, da ficha da persona, sem famoso."""
     out, av = [], []
@@ -496,6 +531,8 @@ def revisar_estatico_v2(p, legenda):
         out.append("Estático v2 não usa famoso: a foto da pessoa vai para a capa do carrossel.")
     if re.search(r"\w+,\s+\w+.*\be\b", _txt(p.get("frase_branca"))):
         av.append("A frase pode ter duas ideias (vírgula e \"e\"); confira.")
+    pa, aa = revisar_arte(p.get("foto"), "do estático", p.get("funcao"), p.get("foto_motivo"))
+    out += pa; av += aa
     return out, av
 
 

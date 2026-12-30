@@ -1,4 +1,4 @@
-# Direção de Arte v1 (28/12/2026)
+# Direção de Arte v1 (28/12/2026, atualizada em 29/12/2026)
 
 Vale para todo post de feed do @tavarescoach (estático, carrossel, Dor → Movimento, capa de reels) e para o story das 13h.
 Ganha das regras de foto antigas quando houver conflito (inclusive a regra 1 da auditoria de 05/12: "estático só com foto do Luan").
@@ -59,6 +59,19 @@ A foto precisa acertar a emoção e mais uma das outras duas. Se não acertar, t
 - Prefira formato vertical ou quadrado, com o assunto no centro ou no terço superior (o texto fica no terço inferior).
 - Não é preciso crédito na arte. Guarde `pagina_origem`.
 
+## 6.1 Onde achar a foto de banco (atualizado em 29/12/2026)
+1. **Primeiro `acervo/banco.json`:** fotos já conferidas, com objetivo, função e datas de uso. Não repita uma foto usada nos últimos 30 dias. Ao usar, acrescente a data em `usada_em`.
+2. **Se nada servir, Pexels:** busque em `https://www.pexels.com/search/<termo em inglês>/?orientation=portrait`. O endereço da foto é `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2160`, com o ID do fim do link `/photo/...-<ID>/`. Ignore os "Sponsored Photos" (iStock, pago). Confira a foto antes de usar e acrescente-a ao `banco.json`.
+3. O site unsplash.com recusa robôs; fotos do Unsplash só pelo endereço `images.unsplash.com` de uma foto já conhecida.
+4. Slide 9 ("o que eu faço com meus alunos"): se não houver foto do Luan de treino ou TTC, use banco **só de objeto** (prancheta, anilha, caderno de carga), nunca outra pessoa no lugar do Luan.
+
+## 6.2 Checagem automática (render/revisar.py, desde 29/12/2026)
+A revisão barra, no estático, na capa e no slide 9:
+- foto do acervo etiquetada como praia, viagem, natureza, evento ou restaurante;
+- Luan rindo ou sorrindo em post de dor, erro, crença ou objeção;
+- foto de banco sem `foto_motivo`.
+Foto do acervo sem etiqueta de contexto gera aviso. Hoje são 160 fotos sem contexto: o robô "Listar acervo" deve etiquetar essas fotos primeiro.
+
 ## 7. Campos do pedido (obrigatórios em toda foto de estático e capa)
 ```json
 "foto": "URL",
@@ -80,6 +93,11 @@ A revisão barra estático com foto de banco sem `foto_brief` e `foto_motivo`.
 - **@sarriamatheus:** a dor aparece no corpo da pessoa na foto, não só no texto (base do Dor → Movimento).
 - **@tavarescoachtrainingcenter:** carrosséis com foto em fade para o marinho (padrão de 27/11).
 - **Jeff Nippard:** o rosto do autor aparece onde há experiência pessoal; a ciência é explicada com imagem do próprio assunto.
+
+## 12. Onde estávamos errando (29/12/2026)
+- Os posts de 30/12 foram escritos em 27/12, antes destas regras, e ninguém revisou as fotos da fila já pronta.
+- As regras pediam coerência, mas a revisão automática não conferia: foto de viagem passava sem alerta.
+- Não havia lista de fotos de banco nem caminho para buscá-las, então o robô voltava ao acervo de viagem.
 
 ## 10. Fotos que faltam no acervo (sessão no TTC, 4K, luz clara)
 Sério ou cansado: no espelho de lado com camisa justa, mão na barriga, subindo na balança, medindo a cintura, deitado no chão depois do abdominal, mão na lombar, mão no joelho, sentado no banco olhando o celular.
