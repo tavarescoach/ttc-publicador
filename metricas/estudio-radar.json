@@ -1,25 +1,14 @@
 {
- "atualizado_em": "2026-12-29T14:29:40-03:00",
+ "atualizado_em": "2026-12-30T14:24:02-03:00",
  "em_alta": [
-  {
-   "assunto": "alcool-beber-menos",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 82,
-   "titulos": [
-    "Why Does Drinking Even One Beer Make Me Feel Awful Now?",
-    "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
-    "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care"
-   ]
-  },
   {
    "assunto": "onda-calor-saude",
    "tema": "saude",
    "canais": 4,
-   "nota_max": 70,
+   "nota_max": 66,
    "titulos": [
-    "Por que o calor rouba horas de sono – e como dormir melhor em dias quentes",
-    "Calor perto de 40 ºC: hidratação e sombra ajudam a reduzir riscos ao corpo",
+    "São Silvestre antecipa largada devido à onda de calor em SP; veja horários e alterações no trânsito",
+    "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
     "Por que o calor aumenta o estresse? A resposta vai além do desconforto térmico"
    ]
   },
@@ -35,14 +24,25 @@
    ]
   },
   {
-   "assunto": "coracao-festas",
-   "tema": "saude",
+   "assunto": "retrospectiva-2026-saude",
+   "tema": "ciencia",
    "canais": 3,
-   "nota_max": 70,
+   "nota_max": 68,
    "titulos": [
-    "Síndrome do coração de festa: excesso de álcool aumenta risco de arritmia",
-    "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
-    "Be vigilant for end-of-year heart attack spike, NHS warns"
+    "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027",
+    "Our Favorite Fitness Tips of 2026",
+    "10 Nutrition Tips for 2027"
+   ]
+  },
+  {
+   "assunto": "morte-goleiro-diogenes",
+   "tema": "esporte",
+   "canais": 3,
+   "nota_max": 15,
+   "titulos": [
+    "Morre o goleiro Diógenes, do Santos, após tragédia em lancha que matou a mãe e o filho",
+    "Diógenes assumiu a titularidade do Santos após lesão de Gabriel Brazão",
+    "Corpo de Diógenes, Goleiro do Santos, É Encontrado após Acidente em Búzios"
    ]
   }
  ],
@@ -69,13 +69,6 @@
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
   },
   {
-   "titulo": "MC Carol comemora avanço na autoestima após perder mais de 65 kg: 'Grande vitória'",
-   "canal": "Globo",
-   "assunto": "mc-carol-autoestima",
-   "nota": 80,
-   "gancho": "MC Carol mostrou os braços no palco pela primeira vez. E você?"
-  },
-  {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
    "canal": "Sua referência",
    "assunto": "frio-calor-recuperacao",
@@ -95,6 +88,13 @@
    "assunto": "ciencia-treino-forca",
    "nota": 80,
    "gancho": "A meta-análise mais recente sobre séries por semana cabe em um gráfico."
+  },
+  {
+   "titulo": "15 dias sem treinar: o que acontece com o corpo? Veja um treino de 20 minutos para as férias",
+   "canal": "Estadão Saúde",
+   "assunto": "destreino-ferias",
+   "nota": 78,
+   "gancho": "Vai ficar 15 dias sem treinar? Seu músculo aguenta mais do que você acha."
   },
   {
    "titulo": "Retrospectiva 2026: as transformações dos famosos que deram o que falar; confira!",
