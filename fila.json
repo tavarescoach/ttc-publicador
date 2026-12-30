@@ -6922,5 +6922,104 @@
     "status": "cancelado",
     "origem": "painel",
     "tema": "BAR"
+  },
+  {
+    "id": "k-2027-01-01-carrossel",
+    "quando": "2027-01-01T15:00:00+00:00",
+    "tipo": "CARROSSEL",
+    "arquivos": [
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-1.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-2.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-3.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-4.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-5.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-6.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-7.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-8.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-9.png",
+      "2027-01-01/k-2027-01-01-carrossel/carrossel-10.png"
+    ],
+    "legenda": "Treinar até a falha em toda série pode estar segurando o seu platô.\n\nUma meta-análise com 15 estudos em adultos jovens não encontrou diferença significativa na força entre ir até a falha e parar antes. Quando o volume não era igualado, parar antes deu mais força. Em quem já treinava, a falha teve um efeito pequeno a favor do músculo (Grgic et al., 2022).\n\nVocê conhece a cena. Série boa só quando a barra não sobe, recuperação lenta e a mesma carga na semana seguinte.\n\nCom meus alunos, a maioria das séries para perto do limite e a falha fica para momentos escolhidos.\n\nVocê treina até a falha em toda série? Salva para conferir no próximo treino.\n\nReferência:\nGrgic J. et al. J Sport Health Sci, 2022. doi:10.1016/j.jshs.2021.01.007\n\n#plato #treinodeforca #musculacao #personaltrainer #copacabana",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
+  },
+  {
+    "id": "v2-2027-01-01-estatico",
+    "quando": "2027-01-01T10:00:00+00:00",
+    "tipo": "IMAGEM",
+    "arquivos": [
+      "2027-01-01/v2-2027-01-01-estatico/estatico.png"
+    ],
+    "legenda": "Treino novo todo janeiro é o caminho mais curto para chegar a dezembro no mesmo platô.\n\nVocê promete que agora vai. Baixa uma planilha nova, muda a divisão, troca os exercícios. Em março, a carga é a mesma do ano passado.\n\nO corpo evolui quando o mesmo movimento fica um pouco mais pesado ou ganha repetições ao longo das semanas (Plotkin et al., 2022). Cada troca zera essa conta.\n\nNa promessa deste ano, escreva o que você vai repetir no treino, e não o que vai mudar.\n\nMe manda PLATÔ no direct que eu te digo quais exercícios manter no seu treino deste ano.\n\n#plato #treinodeforca #anonovo #tavarescoach",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
+  },
+  {
+    "id": "v2-2027-01-02-estatico",
+    "quando": "2027-01-02T10:00:00+00:00",
+    "tipo": "IMAGEM",
+    "arquivos": [
+      "2027-01-02/v2-2027-01-02-estatico/estatico.png"
+    ],
+    "legenda": "Carga que sobe devagar e sempre vale mais que qualquer treino milagroso de janeiro.\n\nNa academia, quase ninguém anota. Cada treino vira o treino do humor do dia, e a barra fica com o mesmo peso por meses.\n\nPlanos de treino diferentes funcionam para ganhar força em comparação com não treinar, e os que mais aumentaram a força usaram cargas altas (Currier et al., 2023). Para a carga ficar alta, ela precisa subir aos poucos.\n\nNesta semana, escolha um exercício e suba uma repetição ou um pouco de carga em relação à semana passada.\n\nMe manda CARGA no direct que eu te digo como montar a progressão do seu treino.\n\n#treinodeforca #progressaodecarga #plato #tavarescoach",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
+  },
+  {
+    "id": "v2-2026-12-31-estatico",
+    "quando": "2026-12-31T10:00:00+00:00",
+    "tipo": "IMAGEM",
+    "arquivos": [
+      "2026-12-31/v2-2026-12-31-estatico/estatico.png"
+    ],
+    "legenda": "Platô é treinar firme há anos e ver no espelho o mesmo corpo de quando começou.\n\nVocê vai à academia quase todo dia, sua a camisa e sai cansado. Mas se alguém pergunta quanto você pegou no agachamento na semana passada, a resposta é um chute.\n\nO corpo se adapta ao que já faz. Quando carga e repetições ficam iguais por meses, o estímulo também fica igual, e a mudança para.\n\nNo treino de hoje, anote a carga e as repetições de cada exercício. É assim que você descobre onde está parado.\n\nMe manda PLATÔ no direct que eu te digo o que olhar primeiro nas suas anotações.\n\n#plato #treinodeforca #musculacao #tavarescoach",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
+  },
+  {
+    "id": "k-2026-12-31-carrossel",
+    "quando": "2026-12-31T15:00:00+00:00",
+    "tipo": "CARROSSEL",
+    "arquivos": [
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-1.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-2.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-3.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-4.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-5.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-6.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-7.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-8.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-9.png",
+      "2026-12-31/k-2026-12-31-carrossel/carrossel-10.png"
+    ],
+    "legenda": "Platô raramente se resolve com o treino novo do vídeo da semana.\n\nNum estudo de 8 semanas com pessoas que treinavam pernas havia pelo menos 1 ano, um grupo subiu a carga e o outro subiu as repetições, sempre no mesmo exercício. Os dois ganharam força e músculo, e os autores concluíram que as duas progressões funcionam (Plotkin et al., 2022).\n\nVocê conhece a cena. O corpo para, você troca tudo e a carga volta para o começo.\n\nCom meus alunos, nenhum treino muda antes de eu olhar o histórico. Primeiro sobe um número, carga ou repetição.\n\nQual exercício está parado há mais tempo no seu treino? Manda para quem treina há anos no mesmo lugar.\n\nReferência:\nPlotkin D. et al. PeerJ, 2022. doi:10.7717/peerj.14142\n\n#plato #treinodeforca #progressaodecarga #personaltrainer #copacabana",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
+  },
+  {
+    "id": "k-2027-01-02-carrossel",
+    "quando": "2027-01-02T15:00:00+00:00",
+    "tipo": "CARROSSEL",
+    "arquivos": [
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-1.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-2.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-3.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-4.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-5.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-6.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-7.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-8.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-9.png",
+      "2027-01-02/k-2027-01-02-carrossel/carrossel-10.png"
+    ],
+    "legenda": "Se o seu treino está no platô, eu faria só três coisas em 2027.\n\nMantenha os mesmos exercícios básicos por semanas. Suba uma repetição ou um pouco de carga quando fechar as séries. E pare perto da falha, sem chegar nela em toda série.\n\nCada passo tem estudo por trás. Subir carga ou repetições funcionou em quem já treinava (Plotkin et al., 2022). Para força, as cargas mais altas ganharam (Currier et al., 2023). E a falha não foi necessária para ganhar força e tamanho (Grgic et al., 2022).\n\nTreino de graça você já encontra. O que falta é saber o que repetir e quando subir, e conferir isso na carga anotada a cada duas semanas.\n\nQual exercício está parado há mais tempo no seu treino? Me manda MÉTODO no direct que eu te digo por onde começar a sua progressão.\n\nReferências:\nPlotkin D. et al. PeerJ, 2022. doi:10.7717/peerj.14142\nCurrier BS. et al. Br J Sports Med, 2023. doi:10.1136/bjsports-2023-106807\nGrgic J. et al. J Sport Health Sci, 2022. doi:10.1016/j.jshs.2021.01.007\n\n#plato #treinodeforca #progressaodecarga #personaltrainer #copacabana",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "Sair do platô"
   }
 ]
