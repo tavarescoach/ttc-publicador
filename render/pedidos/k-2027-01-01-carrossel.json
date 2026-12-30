@@ -1,0 +1,132 @@
+{
+ "formato": "carrossel",
+ "id": "k-2027-01-01-carrossel",
+ "data": "2027-01-01",
+ "quando": "2027-01-01T12:00:00-03:00",
+ "tema": "Sair do platô",
+ "funil": "meio",
+ "pauta": "A ciência: treinar até a falha em toda série não é necessário para ganhar força e músculo; parar antes ajuda a progredir",
+ "persona": "thiago",
+ "palavra_chave": "platô",
+ "pauta_evidencia": {
+  "objetivo": "PLA",
+  "dia_ciclo": 2,
+  "persona": "thiago",
+  "cena": "Série boa só quando a barra não sobe mais, recuperação lenta e a mesma carga na semana seguinte",
+  "erro": "Treinar sempre até a falha, sem descanso nem progressão",
+  "vilao": "a crença de que só o treino que destrói faz o músculo crescer",
+  "aplicacao": [
+   "Pare uma ou duas repetições antes da falha na maioria das séries",
+   "Deixe a falha para a última série do exercício",
+   "Anote carga e repetições para saber se subiu"
+  ],
+  "criterio": "carga ou repetições subindo a cada duas semanas",
+  "guia": "Com os alunos, a maioria das séries termina perto do limite e a falha fica para momentos escolhidos; a carga anotada mostra se a dose está certa",
+  "pedido": "salvar"
+ },
+ "evidencia": [
+  {
+   "doi": "10.1016/j.jshs.2021.01.007",
+   "pmid": "33497853",
+   "primeiro_autor": "Grgic J",
+   "ano": 2022,
+   "revista": "J Sport Health Sci",
+   "tipo": "meta-análise",
+   "populacao": "adultos jovens (15 estudos)",
+   "resultado": "Sem diferença significativa na força entre treinar até a falha e parar antes. Com volume não igualado, parar antes favoreceu a força; em treinados, a falha teve efeito pequeno a favor da hipertrofia. A falha não parece necessária para ganhar força e tamanho.",
+   "trecho": "Fifteen studies were included in the review. Training to muscle failure does not seem to be required for gains in strength and muscle size."
+  }
+ ],
+ "gatilhos": [
+  "especificidade",
+  "quebra_de_padrao"
+ ],
+ "legenda": "Treinar até a falha em toda série pode estar segurando o seu platô.\n\nUma meta-análise com 15 estudos em adultos jovens não encontrou diferença significativa na força entre ir até a falha e parar antes. Quando o volume não era igualado, parar antes deu mais força. Em quem já treinava, a falha teve um efeito pequeno a favor do músculo (Grgic et al., 2022).\n\nVocê conhece a cena. Série boa só quando a barra não sobe, recuperação lenta e a mesma carga na semana seguinte.\n\nCom meus alunos, a maioria das séries para perto do limite e a falha fica para momentos escolhidos.\n\nVocê treina até a falha em toda série? Salva para conferir no próximo treino.\n\nReferência:\nGrgic J. et al. J Sport Health Sci, 2022. doi:10.1016/j.jshs.2021.01.007\n\n#plato #treinodeforca #musculacao #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Você treina até a falha em **toda série**?",
+   "foto": "https://images.pexels.com/photos/14623705/pexels-photo-14623705.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 30%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/man-lifting-barbell-at-gym-14623705/",
+   "foto_brief": "Homem comum em esforço na barra, rosto sério e concentrado, academia real; nada de sorriso nem corpo de catálogo.",
+   "foto_motivo": "Homem de camiseta preta fazendo rosca com barra, rosto fechado no esforço: a série levada ao limite da capa (emoção de erro, esforço + cena de academia). Acervo do ciclo sem foto de treino."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "A última repetição **sempre no limite**.",
+   "texto": "Você só considera a série boa quando a barra não sobe mais. Sai do treino destruído, demora para recuperar e, na semana seguinte, a carga continua a mesma."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O erro",
+   "titulo": "Achar que só a falha **faz o músculo** crescer.",
+   "texto": "Você mede o treino pelo cansaço. Se não chegou ao limite, parece que não valeu. Só que chegar ao limite toda vez cobra recuperação, e a carga deixa de subir."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "15",
+   "unidade": "estudos",
+   "titulo": "compararam a falha com **parar antes**.",
+   "texto": "Uma meta-análise reuniu esses estudos, feitos com adultos jovens. Na força, não houve diferença significativa entre ir até a falha e encerrar a série antes dela.",
+   "fonte": "Grgic et al., J Sport Health Sci (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Com volume livre, parar antes **deu mais força**.",
+   "texto": "Nos estudos em que o volume não era igualado, quem parou antes da falha ganhou mais força. Uma explicação provável é sobrar energia para mais séries bem feitas.",
+   "fonte": "Grgic et al., J Sport Health Sci (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Para quem já treina, a falha **tem seu lugar**.",
+   "texto": "Em quem já treinava, ir até a falha teve um efeito pequeno a favor do músculo. Mesmo assim, os autores concluíram que a falha não parece necessária para ganhar força e tamanho.",
+   "fonte": "Grgic et al., J Sport Health Sci (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "Nesta semana",
+   "titulo": "Três ajustes para **esta semana**.",
+   "texto": "Pare uma ou duas repetições antes da falha na maioria das séries. Deixe a falha para a última série do exercício, se quiser. Anote carga e repetições para saber se subiu."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "A carga subiu? **O esforço está certo**.",
+   "texto": "**Sair destruído do treino não mede evolução.** A cada duas semanas, compare carga e repetições. Subindo, o esforço está na dose certa para você."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Cada série tem **uma meta** de repetições.",
+   "texto": "Com meus alunos, a maioria das séries termina perto do limite, e a falha fica para momentos escolhidos. A carga anotada mostra na semana seguinte se a dose está certa.",
+   "foto": "https://images.pexels.com/photos/8155101/pexels-photo-8155101.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 45%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/gym-equipments-and-a-clipboard-8155101/",
+   "foto_brief": "Objeto de planejamento de treino (prancheta, anilha), sem pessoa.",
+   "foto_motivo": "Prancheta com anilhas e roda de abdômen, sem pessoa: a meta de cada série anotada. Sem foto do Luan de treino livre no ciclo, banco só de objeto (diretrizes/arte.md 6.1)."
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Antes do próximo treino, **confere isto**.",
+   "texto": "Parar antes da falha, falha só na última série e carga anotada. Três ajustes para tirar o seu treino do lugar.",
+   "cta": "Salva para o seu **próximo treino**."
+  }
+ ]
+}

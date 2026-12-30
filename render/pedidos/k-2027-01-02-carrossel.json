@@ -1,0 +1,154 @@
+{
+ "formato": "carrossel",
+ "id": "k-2027-01-02-carrossel",
+ "data": "2027-01-02",
+ "quando": "2027-01-02T12:00:00-03:00",
+ "tema": "Sair do platô",
+ "funil": "fundo",
+ "pauta": "A solução: mesmos exercícios, um número subindo, falha com moderação e carga anotada; convite para o método",
+ "persona": "thiago",
+ "palavra_chave": "platô",
+ "pauta_evidencia": {
+  "objetivo": "PLA",
+  "dia_ciclo": 3,
+  "persona": "thiago",
+  "cena": "Treino de graça no YouTube salvo no celular e a barra com o mesmo peso há meses",
+  "erro": "Trocar de treino toda semana seguindo vídeo do momento",
+  "vilao": "o hábito de montar o treino pelo vídeo da semana",
+  "aplicacao": [
+   "Mantenha os mesmos exercícios básicos por semanas",
+   "Suba uma repetição ou um pouco de carga quando fechar todas as séries",
+   "Pare uma ou duas repetições antes da falha na maioria das séries"
+  ],
+  "criterio": "carga ou repetições subindo em pelo menos um dos três exercícios principais a cada duas semanas",
+  "guia": "Avaliação, progressão montada por exercício e revisão semanal da carga anotada, no TTC ou online",
+  "pedido": "metodo"
+ },
+ "objecao": "Tem treino de graça no YouTube",
+ "evidencia": [
+  {
+   "doi": "10.1136/bjsports-2023-106807",
+   "primeiro_autor": "Currier BS",
+   "ano": 2023,
+   "revista": "Br J Sports Med",
+   "tipo": "revisão sistemática com meta-análise em rede",
+   "populacao": "adultos saudáveis",
+   "resultado": "Todos os planos de treino de força melhoraram força e hipertrofia em comparação com não treinar. Para força, as prescrições com carga alta (acima de 80% de 1RM) ganharam.",
+   "trecho": "Higher-load (>80% of single repetition maximum) prescriptions maximised strength gains. All RTx promoted strength and hypertrophy compared with no exercise."
+  },
+  {
+   "doi": "10.7717/peerj.14142",
+   "pmid": "36199287",
+   "primeiro_autor": "Plotkin D",
+   "ano": 2022,
+   "revista": "PeerJ",
+   "tipo": "ensaio randomizado",
+   "populacao": "adultos com pelo menos 1 ano de treino de pernas",
+   "resultado": "Em 8 semanas, um grupo subiu a carga e o outro subiu as repetições no mesmo exercício. Os dois ganharam força e músculo; a força favoreceu levemente a carga e o músculo da coxa, as repetições. Os autores concluíram que as duas progressões funcionam.",
+   "trecho": "Forty-three participants with at least 1 year of consistent lower body resistance training experience were randomly assigned to one of two experimental, parallel groups ... over an 8-week study period"
+  },
+  {
+   "doi": "10.1016/j.jshs.2021.01.007",
+   "pmid": "33497853",
+   "primeiro_autor": "Grgic J",
+   "ano": 2022,
+   "revista": "J Sport Health Sci",
+   "tipo": "meta-análise",
+   "populacao": "adultos jovens (15 estudos)",
+   "resultado": "Sem diferença significativa na força entre treinar até a falha e parar antes. Com volume não igualado, parar antes favoreceu a força; em treinados, a falha teve efeito pequeno a favor da hipertrofia. A falha não parece necessária para ganhar força e tamanho.",
+   "trecho": "Fifteen studies were included in the review. Training to muscle failure does not seem to be required for gains in strength and muscle size."
+  }
+ ],
+ "gatilhos": [
+  "autoridade",
+  "identificacao"
+ ],
+ "legenda": "Se o seu treino está no platô, eu faria só três coisas em 2027.\n\nMantenha os mesmos exercícios básicos por semanas. Suba uma repetição ou um pouco de carga quando fechar as séries. E pare perto da falha, sem chegar nela em toda série.\n\nCada passo tem estudo por trás. Subir carga ou repetições funcionou em quem já treinava (Plotkin et al., 2022). Para força, as cargas mais altas ganharam (Currier et al., 2023). E a falha não foi necessária para ganhar força e tamanho (Grgic et al., 2022).\n\nTreino de graça você já encontra. O que falta é saber o que repetir e quando subir, e conferir isso na carga anotada a cada duas semanas.\n\nQual exercício está parado há mais tempo no seu treino? Me manda MÉTODO no direct que eu te digo por onde começar a sua progressão.\n\nReferências:\nPlotkin D. et al. PeerJ, 2022. doi:10.7717/peerj.14142\nCurrier BS. et al. Br J Sports Med, 2023. doi:10.1136/bjsports-2023-106807\nGrgic J. et al. J Sport Health Sci, 2022. doi:10.1016/j.jshs.2021.01.007\n\n#plato #treinodeforca #progressaodecarga #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Como eu tiraria o seu treino **do platô**.",
+   "foto": "https://images.pexels.com/photos/3112004/pexels-photo-3112004.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "40% 40%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/grayscale-photo-of-man-standing-beside-barbell-3112004/",
+   "foto_brief": "Barra carregada no chão, alguém pronto para treinar, academia escura; concentração, sem rosto sorrindo.",
+   "foto_motivo": "Homem de pé diante da barra carregada, em preto e branco: o próximo treino que tira o platô (emoção de valor, concentração + cena de barra). Acervo do ciclo sem foto de treino."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Você treina firme e a barra **pesa o mesmo**.",
+   "texto": "Treino de graça no YouTube você já tem, salvo no celular. O que falta é saber o que repetir, o que subir e quando mudar, sem recomeçar do zero a cada vídeo."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O erro",
+   "titulo": "Montar o treino pelo **vídeo da semana**.",
+   "texto": "Cada conteúdo novo vira uma mudança no seu treino. O exercício muda antes de a carga subir, e você nunca descobre o que estava funcionando."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "80%",
+   "unidade": "",
+   "titulo": "da carga máxima ou mais **deu mais força**.",
+   "texto": "Uma revisão comparou planos de treino de força em adultos saudáveis. Todos melhoraram força e músculo contra não treinar, e na força venceram as cargas altas.",
+   "fonte": "Currier et al., Br J Sports Med (2023)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Subir carga ou repetição, **os dois funcionam**.",
+   "texto": "Em 8 semanas, quem já treinava evoluiu subindo a carga ou subindo as repetições, no mesmo exercício. O que importa é que um número suba.",
+   "fonte": "Plotkin et al., PeerJ (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Parar antes da falha **não atrapalha**.",
+   "texto": "Numa meta-análise de 15 estudos, ir até a falha não foi necessário para ganhar força e tamanho. Dá para treinar pesado e chegar inteiro ao próximo treino.",
+   "fonte": "Grgic et al., J Sport Health Sci (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "Nesta semana",
+   "titulo": "O plano das **próximas semanas**.",
+   "texto": "Mantenha os mesmos exercícios básicos por semanas. Suba uma repetição ou um pouco de carga quando fechar todas as séries. Pare uma ou duas repetições antes da falha na maioria delas."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "Nenhum número subiu? **Hora de ajustar**.",
+   "texto": "**Evolução sem acaso é carga anotada.** A cada duas semanas, compare os três exercícios principais. Subiu em pelo menos um, o plano está funcionando."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Avaliação, plano e **ajuste toda semana**.",
+   "texto": "Com meus alunos, começo pela avaliação e monto a progressão de cada exercício. Toda semana eu olho a carga anotada e decido o que sobe, no TTC ou online.",
+   "foto": "https://images.pexels.com/photos/8154268/pexels-photo-8154268.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 40%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/clipboard-and-dumbbell-8154268/",
+   "foto_brief": "Objeto de planejamento de treino (prancheta, halter), sem pessoa.",
+   "foto_motivo": "Prancheta e halter sobre fundo neutro, sem pessoa: o plano montado para cada aluno. Sem foto do Luan de treino livre no ciclo, banco só de objeto (diretrizes/arte.md 6.1)."
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Quer o plano **do seu treino**?",
+   "texto": "Me conta há quanto tempo você treina e qual exercício está parado. Eu te digo por onde começar, no TTC, em Copacabana, ou online.",
+   "cta": "Me manda **MÉTODO** no direct."
+  }
+ ]
+}

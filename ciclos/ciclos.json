@@ -2867,7 +2867,7 @@
    }
   ],
   "escolhido_em": "2026-12-30T15:11-03:00",
-  "status": "escolhido",
+  "status": "pacote_pronto",
   "modo": "objetivos",
   "persona": "thiago",
   "estudos": [
@@ -2973,6 +2973,26 @@
     ],
     "link": "https://pubmed.ncbi.nlm.nih.gov/39405023/"
    }
-  ]
+  ],
+  "pecas": [
+   "v2-2026-12-31-estatico",
+   "k-2026-12-31-carrossel",
+   "v2-2027-01-01-estatico",
+   "k-2027-01-01-carrossel",
+   "v2-2027-01-02-estatico",
+   "k-2027-01-02-carrossel"
+  ],
+  "estudos_usados": [
+   "36199287",
+   "33497853",
+   "10.1136/bjsports-2023-106807"
+  ],
+  "calendario": {
+   "2026-12-31": "reel: Platô: qual foi a sua carga semana passada?",
+   "2027-01-01": "reel: A promessa de Ano Novo que dura",
+   "2027-01-02": "Projeto 40tão às 20h (episódio)"
+  },
+  "nota_pacote": "Sem peça às 20h: reel do Luan em 31/12 e 01/01 e episódio do 40tão em 02/01 (calendário editorial). Acervo do ciclo só com praia, viagem, bar e jiu-jitsu: fotos de banco (Pexels) nas capas de 01/01 e 02/01, nos estáticos e nos slides 'o que eu faço' (só objeto); a foto do TTC de 31/12 foi para a capa de 31/12.",
+  "pacote_em": "2026-12-30T15:45-03:00"
  }
 ]

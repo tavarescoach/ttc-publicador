@@ -1,0 +1,131 @@
+{
+ "formato": "carrossel",
+ "id": "k-2026-12-31-carrossel",
+ "data": "2026-12-31",
+ "quando": "2026-12-31T12:00:00-03:00",
+ "tema": "Sair do platô",
+ "funil": "meio",
+ "pauta": "O problema: trocar de treino toda semana zera a progressão; subir carga ou repetições no mesmo exercício funciona",
+ "persona": "thiago",
+ "palavra_chave": "platô",
+ "pauta_evidencia": {
+  "objetivo": "PLA",
+  "dia_ciclo": 1,
+  "persona": "thiago",
+  "cena": "Treina quase todo dia há anos, a mesma carga no supino e o espelho repetindo a foto do ano passado",
+  "erro": "Trocar de treino toda semana seguindo vídeo do momento",
+  "vilao": "a crença de que treino novo é o que faz o corpo mudar",
+  "aplicacao": [
+   "Escolha três exercícios básicos e mantenha por semanas",
+   "Anote carga e repetições em cada treino",
+   "Suba uma repetição ou um pouco de carga quando fechar todas as séries"
+  ],
+  "criterio": "carga ou repetições subindo em pelo menos um dos três exercícios a cada quatro semanas",
+  "guia": "Todo aluno tem carga e repetições registradas por exercício; antes de trocar o treino, o Luan olha o histórico e escolhe o que sobe",
+  "pedido": "enviar"
+ },
+ "evidencia": [
+  {
+   "doi": "10.7717/peerj.14142",
+   "pmid": "36199287",
+   "primeiro_autor": "Plotkin D",
+   "ano": 2022,
+   "revista": "PeerJ",
+   "tipo": "ensaio randomizado",
+   "populacao": "adultos com pelo menos 1 ano de treino de pernas",
+   "resultado": "Em 8 semanas, um grupo subiu a carga e o outro subiu as repetições no mesmo exercício. Os dois ganharam força e músculo; a força favoreceu levemente a carga e o músculo da coxa, as repetições. Os autores concluíram que as duas progressões funcionam.",
+   "trecho": "Forty-three participants with at least 1 year of consistent lower body resistance training experience were randomly assigned to one of two experimental, parallel groups ... over an 8-week study period"
+  }
+ ],
+ "gatilhos": [
+  "especificidade",
+  "identificacao"
+ ],
+ "calendario": "reel do dia: Platô: qual foi a sua carga semana passada? (mesma palavra e mesma fonte)",
+ "legenda": "Platô raramente se resolve com o treino novo do vídeo da semana.\n\nNum estudo de 8 semanas com pessoas que treinavam pernas havia pelo menos 1 ano, um grupo subiu a carga e o outro subiu as repetições, sempre no mesmo exercício. Os dois ganharam força e músculo, e os autores concluíram que as duas progressões funcionam (Plotkin et al., 2022).\n\nVocê conhece a cena. O corpo para, você troca tudo e a carga volta para o começo.\n\nCom meus alunos, nenhum treino muda antes de eu olhar o histórico. Primeiro sobe um número, carga ou repetição.\n\nQual exercício está parado há mais tempo no seu treino? Manda para quem treina há anos no mesmo lugar.\n\nReferência:\nPlotkin D. et al. PeerJ, 2022. doi:10.7717/peerj.14142\n\n#plato #treinodeforca #progressaodecarga #personaltrainer #copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "marinho",
+   "titulo": "Treina há anos e o corpo **parou de mudar**?",
+   "foto": "https://txiszakrpssubgvzpdcx.supabase.co/storage/v1/object/public/midia/2026-12-31/foto-pessoal.jpg",
+   "foco": "50% 30%",
+   "foto_brief": "Luan sério na academia, olhando o espelho; nada de sorriso nem viagem.",
+   "foto_motivo": "Selfie do Luan no espelho do TTC, rosto sério: a cena do espelho do platô, com a emoção de quem confere o corpo (Direção de Arte v1)."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "A cena",
+   "titulo": "Você treina quase todo dia e **sai suado**.",
+   "texto": "Mesmo treino há meses, a mesma carga no supino, o mesmo peso no agachamento. O espelho repete a foto do ano passado, e você não sabe o que mudar."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O erro",
+   "titulo": "Trocar de treino toda semana **atrás do vídeo** novo.",
+   "texto": "Quando o corpo não responde, você muda tudo: outro exercício, outra divisão, outro perfil para seguir. A cada troca, a carga volta para o começo e nada se acumula."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "numero": "8",
+   "unidade": "semanas",
+   "titulo": "no mesmo exercício, com **um número subindo**.",
+   "texto": "Um estudo dividiu em dois grupos pessoas que treinavam pernas havia pelo menos 1 ano. Um grupo subia a carga. O outro subia as repetições, com a carga igual.",
+   "fonte": "Plotkin et al., PeerJ (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Os dois grupos **ganharam força** e músculo.",
+   "texto": "Quem subiu a carga teve leve vantagem na força. Quem subiu as repetições, leve vantagem no músculo da coxa. Os autores concluíram que as duas progressões funcionam.",
+   "fonte": "Plotkin et al., PeerJ (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que a ciência mostra",
+   "titulo": "Ninguém trocou de exercício **para evoluir**.",
+   "texto": "Os dois grupos repetiram o mesmo movimento do começo ao fim do estudo e mudaram um número só: a carga ou as repetições. Valia para quem já treinava, e não para iniciantes.",
+   "fonte": "Plotkin et al., PeerJ (2022)"
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "marinho",
+   "rotulo": "Nesta semana",
+   "titulo": "Três passos para **sair do lugar**.",
+   "texto": "Escolha três exercícios básicos e mantenha por semanas. Anote carga e repetições em cada treino. Suba uma repetição ou um pouco de carga quando fechar todas as séries."
+  },
+  {
+   "tipo": "insight",
+   "fundo": "claro",
+   "rotulo": "Como avaliar",
+   "titulo": "Se a anotação não muda, **o corpo também não**.",
+   "texto": "**Seu caderno mostra o platô antes do espelho.** A cada quatro semanas, compare carga e repetições dos três exercícios. Subiu em pelo menos um, você saiu do lugar."
+  },
+  {
+   "tipo": "texto_foto",
+   "fundo": "preto",
+   "rotulo": "O que eu faço com meus alunos",
+   "titulo": "Todo treino tem **número anotado**.",
+   "texto": "Cada aluno tem carga e repetições registradas por exercício. Antes de trocar o treino, eu olho o histórico e escolho o que sobe na semana: a carga ou a repetição.",
+   "foto": "https://images.pexels.com/photos/8155100/pexels-photo-8155100.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "foco": "50% 45%",
+   "banco": "pexels",
+   "pagina_origem": "https://www.pexels.com/photo/gym-equipments-on-the-floor-8155100/",
+   "foto_brief": "Objeto de registro de treino (prancheta, anilha), sem pessoa.",
+   "foto_motivo": "Prancheta com halteres e anilhas, sem pessoa: o registro de carga do slide. Sem foto do Luan de treino livre no ciclo, banco só de objeto (diretrizes/arte.md 6.1)."
+  },
+  {
+   "tipo": "cta",
+   "fundo": "marinho",
+   "titulo": "Conhece alguém **no mesmo treino** há anos?",
+   "texto": "Ele não precisa de um treino novo. Precisa de um número que suba. Esse resumo mostra por onde começar.",
+   "cta": "Manda para quem **treina há anos** no mesmo lugar."
+  }
+ ]
+}

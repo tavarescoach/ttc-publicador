@@ -61,7 +61,9 @@
     "dor",
     "erro"
    ],
-   "usada_em": []
+   "usada_em": [
+    "2026-12-31"
+   ]
   },
   {
    "url": "https://images.unsplash.com/photo-1634463278803-f9f71890e67d?w=2160&q=85&fm=jpg",
@@ -123,6 +125,115 @@
     "dor"
    ],
    "usada_em": []
+  },
+  {
+   "url": "https://images.pexels.com/photos/16976089/pexels-photo-16976089.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/man-in-cap-and-hoodie-at-gym-16976089/",
+   "descricao": "Homem de boné e moletom apoiado na barra, mão no rosto, pensativo, academia escura (horizontal)",
+   "objetivos": [
+    "PLA",
+    "CAR"
+   ],
+   "funcoes": [
+    "erro",
+    "crenca",
+    "dor"
+   ],
+   "usada_em": [
+    "2027-01-01"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/14623705/pexels-photo-14623705.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/man-lifting-barbell-at-gym-14623705/",
+   "descricao": "Homem de camiseta preta e boné vermelho fazendo rosca com barra, rosto sério, parede de tijolo",
+   "objetivos": [
+    "PLA",
+    "CAR"
+   ],
+   "funcoes": [
+    "erro",
+    "valor"
+   ],
+   "usada_em": [
+    "2027-01-01"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/703012/pexels-photo-703012.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/man-holding-black-barbell-703012/",
+   "descricao": "Mãos encaixando anilha na barra no chão da academia, sem rosto (pessoas ao fundo)",
+   "objetivos": [
+    "PLA",
+    "CAR"
+   ],
+   "funcoes": [
+    "valor"
+   ],
+   "usada_em": [
+    "2027-01-02"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/3112004/pexels-photo-3112004.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/grayscale-photo-of-man-standing-beside-barbell-3112004/",
+   "descricao": "Preto e branco: homem de pé diante da barra carregada, caixa com a palavra STRONG, sem rosto",
+   "objetivos": [
+    "PLA",
+    "CAR"
+   ],
+   "funcoes": [
+    "valor",
+    "crenca"
+   ],
+   "usada_em": [
+    "2027-01-02"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/8155100/pexels-photo-8155100.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/gym-equipments-on-the-floor-8155100/",
+   "descricao": "Prancheta em branco, halteres, anilhas, corda e garrafa sobre piso de concreto, sem pessoa (serve para 'o que eu faço')",
+   "objetivos": [
+    "todos"
+   ],
+   "funcoes": [
+    "valor",
+    "objecao"
+   ],
+   "usada_em": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/8155101/pexels-photo-8155101.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/gym-equipments-and-a-clipboard-8155101/",
+   "descricao": "Prancheta em branco, anilhas, corda e garrafa sobre concreto, sem pessoa (serve para 'o que eu faço')",
+   "objetivos": [
+    "todos"
+   ],
+   "funcoes": [
+    "valor",
+    "objecao"
+   ],
+   "usada_em": [
+    "2027-01-01"
+   ]
+  },
+  {
+   "url": "https://images.pexels.com/photos/8154268/pexels-photo-8154268.jpeg?auto=compress&cs=tinysrgb&w=2160",
+   "pagina": "https://www.pexels.com/photo/clipboard-and-dumbbell-8154268/",
+   "descricao": "Prancheta em branco e halter amarelo sobre concreto, sem pessoa (serve para 'o que eu faço')",
+   "objetivos": [
+    "todos"
+   ],
+   "funcoes": [
+    "valor",
+    "objecao"
+   ],
+   "usada_em": [
+    "2027-01-02"
+   ]
   }
  ]
 }
