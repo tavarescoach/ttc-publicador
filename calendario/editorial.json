@@ -1,0 +1,122 @@
+{
+ "_doc": "Calendário editorial do @tavarescoach (29/12/2026). Fonte: docs do Project mes-1-conteudo-e-retomada.md (ciclos) e reels-semana-N.md (reels do Luan às 20h). O robô 'Ciclo temático' usa o objetivo planejado do ciclo; o 'Pacote do ciclo' liga estático, story e legendas ao reel do dia (PIPELINE.md, CICLO pacote, bloco 'Calendário editorial'). Atualize a cada semana nova de reels.",
+ "ciclos": [
+  {
+   "inicio": "2026-12-28",
+   "objetivo": "BAR"
+  },
+  {
+   "inicio": "2026-12-31",
+   "objetivo": "PLA"
+  },
+  {
+   "inicio": "2027-01-03",
+   "objetivo": "AGD"
+  },
+  {
+   "inicio": "2027-01-06",
+   "objetivo": "DOR"
+  },
+  {
+   "inicio": "2027-01-09",
+   "objetivo": "EXA"
+  },
+  {
+   "inicio": "2027-01-12",
+   "objetivo": "CAR"
+  },
+  {
+   "inicio": "2027-01-15",
+   "objetivo": "ENE"
+  },
+  {
+   "inicio": "2027-01-18",
+   "objetivo": "LON"
+  }
+ ],
+ "dias": [
+  {
+   "data": "2026-12-28",
+   "reel": {
+    "titulo": "Abdominal toda noite e a barriga igual",
+    "objetivo": "BAR",
+    "tipo": "objetivo",
+    "palavra": "barriga",
+    "pedido": "enviar",
+    "fontes": [
+     "doi:10.1519/JSC.0b013e31827e8681",
+     "doi:10.1371/journal.pone.0056415"
+    ]
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "reel": {
+    "titulo": "Dieta rápida leva o seu músculo",
+    "objetivo": "BAR",
+    "tipo": "objetivo",
+    "palavra": "dieta",
+    "pedido": "salvar",
+    "fontes": [
+     "doi:10.1123/ijsnem.21.2.97",
+     "doi:10.3945/ajcn.115.119339"
+    ]
+   }
+  },
+  {
+   "data": "2026-12-30",
+   "reel": {
+    "titulo": "A sua creatina é boa?",
+    "objetivo": "CAR",
+    "tipo": "marca_produto",
+    "assunto": "creatina",
+    "palavra": "creatina",
+    "pedido": "salvar",
+    "formato": "b-roll com a voz do Luan (doc creatina-broll-e-leitura.md)",
+    "fontes": [
+     "Anvisa, análise de 41 creatinas (23/04/2025)",
+     "doi:10.1186/s12970-017-0173-z",
+     "doi:10.3390/nu14051035",
+     "doi:10.1016/j.nut.2022.111791"
+    ],
+    "regras": "sem marca, sem dose (dose é com o nutricionista), nada de 'queima' ou 'seca'"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "reel": {
+    "titulo": "Platô: qual foi a sua carga semana passada?",
+    "objetivo": "PLA",
+    "tipo": "marca_produto",
+    "assunto": "registrar a carga (app ou caderno)",
+    "palavra": "platô",
+    "pedido": "salvar",
+    "fontes": [
+     "doi:10.7717/peerj.14142"
+    ]
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "reel": {
+    "titulo": "A promessa de Ano Novo que dura",
+    "objetivo": "AGD",
+    "tipo": "objetivo_data",
+    "assunto": "promessa de Ano Novo escrita como começar, não parar",
+    "palavra": "promessa",
+    "pedido": "enviar",
+    "fontes": [
+     "doi:10.1371/journal.pone.0234097"
+    ]
+   }
+  },
+  {
+   "data": "2027-01-02",
+   "fim_de_semana": "Projeto 40tão às 20h (episódio), no lugar do reel"
+  },
+  {
+   "data": "2027-01-03",
+   "fim_de_semana": "Projeto 40tão às 20h (episódio), no lugar do reel"
+  }
+ ]
+}

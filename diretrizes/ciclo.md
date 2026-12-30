@@ -1,5 +1,7 @@
 # Ciclo temático de 3 dias (especificação aprovada em 24/10/2026)
 
+> **Calendário editorial (29/12/2026):** `calendario/editorial.json` define o objetivo planejado de cada ciclo (vale sobre o rodízio) e o reel do Luan de cada dia útil. O pacote liga estático, story e legendas ao reel (PIPELINE.md, CICLO pacote).
+
 > **Foto e arte: siga `diretrizes/arte.md` (Direção de Arte v1, 28/12/2026).** Ela ganha das regras de foto deste arquivo quando houver conflito: três checagens (tema, emoção, cena), cota 60% Luan / 40% banco, `foto_brief` e `foto_motivo` em todo pedido, etiqueta com a palavra do tema.
 
 

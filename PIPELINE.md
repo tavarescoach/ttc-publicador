@@ -208,6 +208,18 @@ Cada pauta, carrossel, reels e story leva um campo `tema` com um valor exato da 
 
 ## CICLO pacote (tarefa agendada "Pacote do ciclo", todo dia 15h07)
 
+> **Calendário editorial (29/12/2026): leia `calendario/editorial.json` antes de escrever.** Para cada dia do ciclo:
+> - **Dia com reel do Luan** (seg a sex, 20h): o feed conversa com o reel. O **story das 13h** é sobre o assunto do reel
+>   (mesma palavra, mesmas fontes, sem citar horário nem "assista"). O **estático das 7h** usa o assunto do reel quando o
+>   reel é `marca_produto` ou `objetivo_data` (ex.: 30/12 creatina; 01/01 promessa de Ano Novo), com outro ângulo que vale
+>   sozinho; quando o reel é do objetivo do ciclo, o estático segue a escada do ciclo e pode usar o mesmo estudo.
+>   O **carrossel das 12h** segue o objetivo do ciclo; se o reel do dia for do mesmo objetivo, use os mesmos estudos do
+>   reel (`fontes`) para não haver números diferentes no mesmo dia.
+> - **Às 20h de dia útil com reel, não crie foto pessoal nem meme**: o reel ocupa o horário (3 posts no feed). A foto
+>   pessoal e o meme vão para o 20h do fim de semana só se não houver episódio do 40tão.
+> - Nunca contradiga o reel: mesmas regras (sem marca, sem dose, saúde com fonte) e a mesma palavra-chave.
+> - Registre em `ciclos/ciclos.json` (`calendario`: {<dia>: "reel: <título>"}) o que foi ligado.
+
 > **Desde o ciclo de 28/12/2026 (Linha Editorial v4), estas regras valem sobre os passos 2 e 3 abaixo:**
 > - Leia `diretrizes/evidencia.md` e `diretrizes/temas.md` no lugar de `protagonista.md`. O ciclo traz `tema`
 >   (objetivo), `persona` e `estudos` (candidatos da PubMed). Não há `famosos`: não busque notícia nem pessoa conhecida.

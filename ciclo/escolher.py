@@ -181,6 +181,21 @@ def escolher_objetivo(ciclos, cfg):
     return sigla, persona, regra + "; usado há mais tempo"
 
 
+CALENDARIO = os.path.join(RAIZ, "calendario", "editorial.json")
+
+
+def objetivo_do_calendario(inicio, cfg):
+    """Objetivo planejado para o ciclo em calendario/editorial.json (29/12/2026). None se não houver."""
+    try:
+        cal = json.load(open(CALENDARIO, encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    for c in cal.get("ciclos", []):
+        if c.get("inicio") == inicio and c.get("objetivo") in cfg["objetivos"]:
+            return c["objetivo"]
+    return None
+
+
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
@@ -305,6 +320,13 @@ def main(argv):
     v4 = cfg.get("modo") == "objetivos"
     if v4:  # Linha Editorial v4: objetivo do público por rodízio, sem notícia nem famoso
         sigla, persona, regra = escolher_objetivo(ciclos, cfg)
+        planejado = objetivo_do_calendario(inicio.isoformat(), cfg)
+        if planejado and planejado != sigla:  # o calendário editorial manda (reels gravados pelo Luan)
+            pers = cfg.get("personas_objetivo", {}).get(planejado, [persona])
+            persona = persona if persona in pers else pers[0]
+            sigla, regra = planejado, f"calendário editorial (rodízio indicava {sigla})"
+        elif planejado:
+            regra += "; confere com o calendário editorial"
         pts, base, bonus = {}, {sigla: []}, {}
         estudos = buscar_estudos(sigla, cfg, ciclos, hoje)
     else:
