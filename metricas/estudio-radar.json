@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-30T14:24:02-03:00",
+ "atualizado_em": "2026-12-31T14:40:00-03:00",
  "em_alta": [
   {
-   "assunto": "onda-calor-saude",
-   "tema": "saude",
-   "canais": 4,
-   "nota_max": 66,
+   "assunto": "ciberataques-ia",
+   "tema": "tecnologia",
+   "canais": 5,
+   "nota_max": 8,
    "titulos": [
-    "São Silvestre antecipa largada devido à onda de calor em SP; veja horários e alterações no trânsito",
-    "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
-    "Por que o calor aumenta o estresse? A resposta vai além do desconforto térmico"
+    "Spain's football federation says it suffered a cyberattack",
+    "Google says cutting-edge AI code stolen in Christmas hack",
+    "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research"
    ]
   },
   {
@@ -24,6 +24,39 @@
    ]
   },
   {
+   "assunto": "metas-saude-2027",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 72,
+   "titulos": [
+    "Os 3 hábitos de saúde que os brasileiros mais querem mudar em 2027, segundo pesquisa",
+    "What I learned from the world’s healthiest people. (It’s not what you think)",
+    "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn"
+   ]
+  },
+  {
+   "assunto": "onda-calor-saude",
+   "tema": "saude",
+   "canais": 3,
+   "nota_max": 70,
+   "titulos": [
+    "São Silvestre sob calor intenso: como o corpo reage ao exercício em altas temperaturas e quais sinais de alerta não ignorar",
+    "São Silvestre antecipa largada devido à onda de calor em SP; veja horários e alterações no trânsito",
+    "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer"
+   ]
+  },
+  {
+   "assunto": "alzheimer-diagnostico",
+   "tema": "ciencia",
+   "canais": 3,
+   "nota_max": 68,
+   "titulos": [
+    "New dementia study shows women’s resilience to brain aging could be delaying diagnosis",
+    "New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests",
+    "Perda de olfato pode anteceder Alzheimer e Parkinson em anos"
+   ]
+  },
+  {
    "assunto": "retrospectiva-2026-saude",
    "tema": "ciencia",
    "canais": 3,
@@ -31,18 +64,7 @@
    "titulos": [
     "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027",
     "Our Favorite Fitness Tips of 2026",
-    "10 Nutrition Tips for 2027"
-   ]
-  },
-  {
-   "assunto": "morte-goleiro-diogenes",
-   "tema": "esporte",
-   "canais": 3,
-   "nota_max": 15,
-   "titulos": [
-    "Morre o goleiro Diógenes, do Santos, após tragédia em lancha que matou a mãe e o filho",
-    "Diógenes assumiu a titularidade do Santos após lesão de Gabriel Brazão",
-    "Corpo de Diógenes, Goleiro do Santos, É Encontrado após Acidente em Búzios"
+    "10 Nutrition Lessons to Carry Into the New Year"
    ]
   }
  ],
@@ -67,6 +89,13 @@
    "assunto": "longevidade-mainstream",
    "nota": 82,
    "gancho": "A medicina da longevidade chegou ao executivo. Força continua no topo da lista."
+  },
+  {
+   "titulo": "Nicolas Prattes corre sua primeira São Silvestre após nascimento do filho, Rio",
+   "canal": "Globo",
+   "assunto": "sao-silvestre-2026",
+   "nota": 80,
+   "gancho": "Nicolas Prattes virou pai e correu a São Silvestre. E a sua desculpa?"
   },
   {
    "titulo": "Hot vs. Cold Exposure: Which Is Better for Muscle Recovery?",
@@ -97,11 +126,11 @@
    "gancho": "Vai ficar 15 dias sem treinar? Seu músculo aguenta mais do que você acha."
   },
   {
-   "titulo": "Retrospectiva 2026: as transformações dos famosos que deram o que falar; confira!",
-   "canal": "Globo",
-   "assunto": "transformacoes-famosos-2026",
-   "nota": 78,
-   "gancho": "2026 dos famosos: 131 kg a menos, bisturi aos 60. E o seu?"
+   "titulo": "O corpo sente 15 dias sem treinar? Veja o que acontece e confira um treino de 20 minutos para as fér",
+   "canal": "Estadão Saúde",
+   "assunto": "destreino-ferias",
+   "nota": 76,
+   "gancho": "15 dias sem treinar: o que você perde e o que volta rápido"
   },
   {
    "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
@@ -109,13 +138,6 @@
    "assunto": "exercicio-dieta-longevidade",
    "nota": 76,
    "gancho": "Você cuida do prato e falta no treino? Olha essa conta."
-  },
-  {
-   "titulo": "Mulher de 73 anos levanta 107 kg no levantamento terra",
-   "canal": "Instagram",
-   "assunto": "forca-envelhecimento",
-   "nota": 76,
-   "gancho": "73 anos, 107 kg no terra. Qual é a sua desculpa?"
   }
  ]
 }
