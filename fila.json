@@ -7024,5 +7024,17 @@
     "status": "pendente",
     "origem": "painel",
     "tema": "Sair do platô"
+  },
+  {
+    "id": "2026-12-31-st-1300",
+    "quando": "2026-12-31T16:00:00+00:00",
+    "tipo": "STORY",
+    "arquivos": [
+      "2026-12-31/story-1300.png"
+    ],
+    "legenda": "Palavra do dia: PLATÔ",
+    "status": "pendente",
+    "origem": "painel",
+    "tema": "PLA"
   }
 ]
