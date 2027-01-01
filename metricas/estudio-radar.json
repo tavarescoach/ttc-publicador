@@ -1,37 +1,26 @@
 {
- "atualizado_em": "2026-12-31T14:40:00-03:00",
+ "atualizado_em": "2027-01-01T14:35:00-03:00",
  "em_alta": [
-  {
-   "assunto": "ciberataques-ia",
-   "tema": "tecnologia",
-   "canais": 5,
-   "nota_max": 8,
-   "titulos": [
-    "Spain's football federation says it suffered a cyberattack",
-    "Google says cutting-edge AI code stolen in Christmas hack",
-    "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research"
-   ]
-  },
-  {
-   "assunto": "glp1-massa-nutrientes",
-   "tema": "saude",
-   "canais": 3,
-   "nota_max": 74,
-   "titulos": [
-    "Dose de caneta que tira tanta fome que treino e proteína desandam",
-    "Usar canetas para emagrecer pode levar à falta de nutrientes?",
-    "After Losing 110 lbs via a GLP-1, Camryn Manheim Says: ‘I’m Still a Fat Girl at Heart’ (Exclusive)"
-   ]
-  },
   {
    "assunto": "metas-saude-2027",
    "tema": "saude",
-   "canais": 3,
+   "canais": 6,
    "nota_max": 72,
    "titulos": [
     "Os 3 hábitos de saúde que os brasileiros mais querem mudar em 2027, segundo pesquisa",
-    "What I learned from the world’s healthiest people. (It’s not what you think)",
-    "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn"
+    "Metas de 2027 diferentes: o que seu corpo te deixa viver",
+    "‘I feel cursed’: my attempt to follow all of Australia’s diet and exercise guidelines for one week"
+   ]
+  },
+  {
+   "assunto": "ressaca-ano-novo",
+   "tema": "saude",
+   "canais": 4,
+   "nota_max": 66,
+   "titulos": [
+    "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+    "Receitinhas contra a ressaca viralizam, mas será que funcionam mesmo?",
+    "Why your hangover might feel especially bad - and food swaps to try today"
    ]
   },
   {
@@ -57,14 +46,14 @@
    ]
   },
   {
-   "assunto": "retrospectiva-2026-saude",
-   "tema": "ciencia",
+   "assunto": "ia-medicina",
+   "tema": "tecnologia",
    "canais": 3,
-   "nota_max": 68,
+   "nota_max": 38,
    "titulos": [
-    "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027",
-    "Our Favorite Fitness Tips of 2026",
-    "10 Nutrition Lessons to Carry Into the New Year"
+    "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+    "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+    "CT scans on asymptomatic patients are not the best use of resources | Letter"
    ]
   }
  ],
@@ -126,18 +115,18 @@
    "gancho": "Vai ficar 15 dias sem treinar? Seu músculo aguenta mais do que você acha."
   },
   {
-   "titulo": "O corpo sente 15 dias sem treinar? Veja o que acontece e confira um treino de 20 minutos para as fér",
-   "canal": "Estadão Saúde",
-   "assunto": "destreino-ferias",
-   "nota": 76,
-   "gancho": "15 dias sem treinar: o que você perde e o que volta rápido"
-  },
-  {
    "titulo": "Exercício pesa mais que dieta na longevidade, diz revisão",
    "canal": "Instagram",
    "assunto": "exercicio-dieta-longevidade",
    "nota": 76,
    "gancho": "Você cuida do prato e falta no treino? Olha essa conta."
+  },
+  {
+   "titulo": "Mulher de 73 anos levanta 107 kg no levantamento terra",
+   "canal": "Instagram",
+   "assunto": "forca-envelhecimento",
+   "nota": 76,
+   "gancho": "73 anos, 107 kg no terra. Qual é a sua desculpa?"
   }
  ]
 }
