@@ -1,0 +1,19 @@
+{
+ "data": "2027-01-02",
+ "ensaio": false,
+ "modelo": "v3",
+ "avisos": [],
+ "stories": [
+  {
+   "id": "2027-01-02-st-1300",
+   "tela": "unico",
+   "quando": "2027-01-02T13:00:00-03:00",
+   "arquivo": "2027-01-02/story-1300.png",
+   "decisao": "agendado",
+   "texto": null,
+   "problemas": [],
+   "foto": "joelho-descida-step.jpg",
+   "partes": null
+  }
+ ]
+}
